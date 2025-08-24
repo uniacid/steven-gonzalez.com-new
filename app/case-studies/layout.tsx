@@ -9,13 +9,38 @@ export default function CaseStudyLayout({
     <article className="py-12">
       <div className="max-w-4xl mx-auto px-8">
         {/* Breadcrumb Navigation */}
-        <nav className="flex items-center text-sm text-muted-foreground mb-8">
-          <Link 
-            href="/case-studies" 
-            className="flex items-center gap-2 hover:text-foreground transition-colors"
-          >
-            ← Back to Case Studies
-          </Link>
+        <nav className="flex items-center text-sm text-muted-foreground mb-8" aria-label="Breadcrumb">
+          <ol className="flex items-center space-x-2">
+            <li>
+              <Link 
+                href="/" 
+                className="hover:text-foreground transition-colors"
+              >
+                Home
+              </Link>
+            </li>
+            <li className="flex items-center">
+              <span className="mx-2">/</span>
+              <Link 
+                href="/case-studies" 
+                className="hover:text-foreground transition-colors"
+              >
+                Case Studies
+              </Link>
+            </li>
+            <li className="flex items-center">
+              <span className="mx-2">/</span>
+              <span className="text-foreground font-medium">Current Study</span>
+            </li>
+          </ol>
+          <div className="ml-auto">
+            <Link 
+              href="/case-studies" 
+              className="flex items-center gap-1 hover:text-foreground transition-colors"
+            >
+              ← Back to all studies
+            </Link>
+          </div>
         </nav>
 
         {/* Case Study Content */}

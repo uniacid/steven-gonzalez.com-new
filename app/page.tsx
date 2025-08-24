@@ -1,6 +1,7 @@
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/Card'
 import { CTAButton, DownloadButton, ContactButton } from '@/components/CTAButton'
 import { SkillBadge } from '@/components/SkillBadge'
+import { getFeaturedCaseStudies } from '@/lib/case-studies'
 import Image from 'next/image'
 import type { Metadata } from 'next'
 
@@ -33,6 +34,8 @@ export const metadata: Metadata = {
 }
 
 export default function Home() {
+  const featuredCaseStudies = getFeaturedCaseStudies()
+  
   return (
     <div className="relative min-h-screen">
       {/* Background Elements */}
@@ -93,7 +96,7 @@ export default function Home() {
             {/* Enhanced CTA buttons with better hierarchy */}
             <div className="text-center animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
               <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-6 sm:gap-8">
-                <CTAButton href="/case-studies/test-mdx" variant="primary" size="lg" className="btn-primary-modern px-8 py-4 text-lg font-semibold">
+                <CTAButton href="/case-studies" variant="primary" size="lg" className="btn-primary-modern px-8 py-4 text-lg font-semibold">
                   <svg className="mr-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
@@ -260,51 +263,59 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <div className="space-y-6">
-                  <div className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50">
-                    <div className="flex items-start justify-between mb-3">
-                      <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
-                        Promenade POS Integration
-                      </h4>
-                      <span className="text-sm bg-gradient-to-r from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 px-3 py-1.5 rounded-full font-semibold border border-success-200 dark:border-success-800/30">
-                        Enterprise
-                      </span>
-                    </div>
-                    <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
-                      GraphQL APIs, Stripe reader integration, checkout optimization for high-volume retail environment
-                    </p>
-                    <div className="flex flex-wrap gap-3">
-                      <SkillBadge skill="PHP" level="secondary" />
-                      <SkillBadge skill="GraphQL" level="secondary" />
-                      <SkillBadge skill="Stripe" level="secondary" />
-                    </div>
-                  </div>
-                  
-                  <div className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50">
-                    <div className="flex items-start justify-between mb-3">
-                      <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
-                        LexisNexis Risk Platform
-                      </h4>
-                      <span className="text-sm bg-gradient-to-r from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 px-3 py-1.5 rounded-full font-semibold border border-accent-200 dark:border-accent-800/30">
-                        Government
-                      </span>
-                    </div>
-                    <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
-                      Government fraud detection system, Angular frontend, Laravel APIs with secure cloud deployment
-                    </p>
-                    <div className="flex flex-wrap gap-3">
-                      <SkillBadge skill="Angular" level="secondary" />
-                      <SkillBadge skill="Laravel" level="secondary" />
-                      <SkillBadge skill="GovCloud" level="secondary" />
-                    </div>
-                  </div>
+                  {featuredCaseStudies.slice(0, 2).map((caseStudy, index) => {
+                    const getCategoryInfo = (caseStudy: typeof caseStudy) => {
+                      if (caseStudy.team.toLowerCase().includes('government')) {
+                        return { label: 'Government', style: 'from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 border-accent-200 dark:border-accent-800/30' }
+                      }
+                      if (caseStudy.team.toLowerCase().includes('enterprise') || caseStudy.team.toLowerCase().includes('platform')) {
+                        return { label: 'Enterprise', style: 'from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 border-success-200 dark:border-success-800/30' }
+                      }
+                      return { label: 'B2B', style: 'from-primary-100 to-primary-200 text-primary-700 dark:from-primary-900/20 dark:to-primary-800/20 dark:text-primary-400 border-primary-200 dark:border-primary-800/30' }
+                    }
+
+                    const categoryInfo = getCategoryInfo(caseStudy)
+                    const shortDescription = caseStudy.problem.length > 120 ? caseStudy.problem.substring(0, 120) + '...' : caseStudy.problem
+
+                    return (
+                      <CTAButton 
+                        key={caseStudy.slug}
+                        href={`/case-studies/${caseStudy.slug}`}
+                        variant="ghost"
+                        className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50 w-full text-left h-auto"
+                      >
+                        <div className="flex items-start justify-between mb-3">
+                          <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
+                            {caseStudy.title.replace(' — ', ' - ')}
+                          </h4>
+                          <span className={`text-sm bg-gradient-to-r ${categoryInfo.style} px-3 py-1.5 rounded-full font-semibold border flex-shrink-0 ml-4`}>
+                            {categoryInfo.label}
+                          </span>
+                        </div>
+                        <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
+                          {shortDescription}
+                        </p>
+                        <div className="flex flex-wrap gap-3">
+                          {caseStudy.stack.slice(0, 3).map(tech => (
+                            <SkillBadge key={tech} skill={tech} level="secondary" />
+                          ))}
+                          {caseStudy.stack.length > 3 && (
+                            <span className="text-sm text-neutral-500 dark:text-neutral-400 px-2 py-1">
+                              +{caseStudy.stack.length - 3} more
+                            </span>
+                          )}
+                        </div>
+                      </CTAButton>
+                    )
+                  })}
                 </div>
               </CardContent>
               <CardFooter>
-                <CTAButton href="/case-studies/test-mdx" variant="outline" className="w-full btn-secondary-modern group-hover:bg-primary-50 dark:group-hover:bg-primary-900/10 transition-colors">
+                <CTAButton href="/case-studies" variant="outline" className="w-full btn-secondary-modern group-hover:bg-primary-50 dark:group-hover:bg-primary-900/10 transition-colors">
                   <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                  View Detailed Case Studies
+                  View All Case Studies ({featuredCaseStudies.length + 2} Total)
                 </CTAButton>
               </CardFooter>
             </Card>

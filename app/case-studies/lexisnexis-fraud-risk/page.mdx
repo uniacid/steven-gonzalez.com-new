@@ -1,7 +1,9 @@
-export const metadata = {
-  title: 'Case Study: LexisNexis Fraud/Risk Platform Delivery | Steven Gonzalez',
-  description: 'Government fraud and risk platforms required new feature delivery at high velocity while maintaining stability across legacy and modern stacks.',
-}
+import { generateCaseStudyPageMetadata } from '@/lib/case-study-metadata'
+import { CaseStudyStructuredData } from '@/lib/case-study-metadata'
+
+export const metadata = generateCaseStudyPageMetadata('lexisnexis-fraud-risk')
+
+<CaseStudyStructuredData slug="lexisnexis-fraud-risk" />
 
 <CaseMeta 
   title="LexisNexis Fraud/Risk Platform Delivery"

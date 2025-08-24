@@ -10,6 +10,7 @@ const navigationItems = [
   { name: 'About', href: '/about' },
   { name: 'Experience', href: '/experience' },
   { name: 'Skills', href: '/skills' },
+  { name: 'Case Studies', href: '/case-studies' },
   { name: 'Contact', href: '/contact' },
 ]
 
