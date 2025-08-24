@@ -15,7 +15,7 @@ describe('CTAButton Components', () => {
     
     const button = screen.getByRole('button', { name: 'Click me' })
     expect(button).toBeInTheDocument()
-    expect(button).toHaveClass('bg-foreground', 'text-background')
+    expect(button).toHaveClass('bg-primary-600', 'text-white')
   })
 
   it('renders CTAButton as link when href provided', () => {

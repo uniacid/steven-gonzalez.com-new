@@ -1,7 +1,37 @@
+import React from 'react'
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/Card'
 import { CTAButton, DownloadButton, ContactButton } from '@/components/CTAButton'
 import { SkillBadge } from '@/components/SkillBadge'
 import Image from 'next/image'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  metadataBase: new URL('https://steven-gonzalez.com'),
+  title: 'Steven Gonzalez - Senior Full-Stack Engineer | PHP, TypeScript, GraphQL',
+  description: 'Senior Full-Stack Engineer with 10+ years experience. Specialized in PHP, TypeScript, GraphQL, Laravel, React, and Next.js. Building reliable checkout/POS systems and scaling legacy stacks.',
+  keywords: 'Steven Gonzalez, Full-Stack Engineer, PHP, TypeScript, GraphQL, Laravel, React, Next.js, Web Development, Senior Developer',
+  authors: [{ name: 'Steven Gonzalez' }],
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://steven-gonzalez.com',
+    siteName: 'Steven Gonzalez Portfolio',
+    title: 'Steven Gonzalez - Senior Full-Stack Engineer',
+    description: 'Senior Full-Stack Engineer with 10+ years experience. Expert in PHP, TypeScript, GraphQL, Laravel, React, and Next.js.',
+    images: [
+      {
+        url: '/images/headshot.svg',
+        width: 160,
+        height: 160,
+        alt: 'Steven Gonzalez - Senior Full-Stack Engineer',
+      }
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+  },
+  robots: 'index, follow',
+}
 
 export default function Home() {
   return (
