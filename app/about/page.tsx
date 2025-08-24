@@ -157,15 +157,15 @@ export default function About() {
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      React & Node.js Development
+                      PHP & Laravel Architecture
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      Python & Backend Systems
+                      TypeScript & React Development
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      Cloud Infrastructure & DevOps
+                      API Design & GraphQL
                     </li>
                   </ul>
                 </div>
@@ -230,8 +230,8 @@ export default function About() {
                   <div>
                     <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Professional Focus</h4>
                     <p className="leading-relaxed">
-                      Currently working on high-performance POS and checkout systems, focusing on reliability, 
-                      scalability, and user experience in mission-critical applications.
+                      Currently focused on building modern web applications with React and Node.js, developing 
+                      scalable backend systems, and implementing cloud-native solutions for growing businesses.
                     </p>
                   </div>
                   <div>
