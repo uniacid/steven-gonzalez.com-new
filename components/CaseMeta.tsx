@@ -1,3 +1,5 @@
+import React from 'react'
+
 interface CaseMetaProps {
   title: string
   dateRange: string
