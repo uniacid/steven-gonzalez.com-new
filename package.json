@@ -7,6 +7,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "export": "next build",
+    "deploy:cpanel": "next build && echo 'Static files ready in ./out directory for cPanel upload'",
     "lint": "next lint",
     "test": "jest",
     "test:watch": "jest --watch",

@@ -6,11 +6,16 @@ import rehypeHighlight from 'rehype-highlight'
 const nextConfig = {
   reactStrictMode: true,
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
-  // Standard configuration for bolt.net compatibility
+  // Configuration for static export to cPanel
+  output: 'export',
+  trailingSlash: true,
   swcMinify: true,
   images: {
+    unoptimized: true, // Required for static export
     domains: [],
   },
+  // Ensure all routes are pre-rendered at build time
+  generateBuildId: () => 'build',
 }
 
 const withMDX = createMDX({
