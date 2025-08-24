@@ -1,5 +1,3 @@
-import React from 'react'
-
 interface SkillBadgeProps {
   skill: string
   level?: 'primary' | 'secondary'

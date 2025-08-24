@@ -1,4 +1,3 @@
-import React from 'react'
 import { Card, CardHeader, CardContent, CardFooter } from '@/components/Card'
 import { CTAButton, DownloadButton, ContactButton } from '@/components/CTAButton'
 import { SkillBadge } from '@/components/SkillBadge'
