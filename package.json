@@ -9,7 +9,11 @@
     "start": "next start",
     "lint": "next lint",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "lighthouse": "node scripts/lighthouse-audit.js",
+    "lighthouse:ci": "npm run build && npm start & sleep 10 && npm run lighthouse && kill %1",
+    "perf:audit": "npm run lighthouse",
+    "perf:test": "npm run test -- __tests__/performance"
   },
   "keywords": [],
   "author": "",
