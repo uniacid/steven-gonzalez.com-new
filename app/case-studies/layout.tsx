@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { CTAButton } from '@/components/CTAButton'
 
 export default function CaseStudyLayout({
   children,
@@ -56,7 +57,7 @@ export default function CaseStudyLayout({
                 </Link>
               </div>
             </div>
-          </div>
+          </nav>
 
           {/* Case Study Content */}
           <div className="prose-custom max-w-none animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
@@ -103,9 +104,5 @@ export default function CaseStudyLayout({
         </div>
       </article>
     </div>
-          </div>
-        </footer>
-      </div>
-    </article>
   )
 }
