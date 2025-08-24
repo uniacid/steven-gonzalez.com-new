@@ -23,16 +23,16 @@ export function CTAButton({
   const baseClasses = 'inline-flex items-center justify-center font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md'
   
   const variantClasses = {
-    primary: 'bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500 dark:bg-primary-500 dark:hover:bg-primary-600',
-    secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200 focus:ring-gray-500 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700',
-    outline: 'border border-gray-300 bg-transparent text-gray-700 hover:bg-gray-50 focus:ring-primary-500 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800',
-    ghost: 'text-gray-700 hover:bg-gray-100 focus:ring-primary-500 dark:text-gray-300 dark:hover:bg-gray-800'
+    primary: 'bg-gradient-to-r from-primary-600 via-primary-500 to-primary-600 text-white hover:from-primary-700 hover:via-primary-600 hover:to-primary-700 focus:ring-primary-500 shadow-soft hover:shadow-glow dark:from-primary-500 dark:via-primary-400 dark:to-primary-500 dark:hover:from-primary-600 dark:hover:via-primary-500 dark:hover:to-primary-600',
+    secondary: 'bg-gradient-to-r from-neutral-100 via-white to-neutral-100 text-neutral-900 hover:from-neutral-200 hover:via-neutral-100 hover:to-neutral-200 focus:ring-neutral-500 border border-neutral-200/50 shadow-soft hover:shadow-soft-lg dark:from-neutral-800 dark:via-neutral-700 dark:to-neutral-800 dark:text-neutral-100 dark:hover:from-neutral-700 dark:hover:via-neutral-600 dark:hover:to-neutral-700 dark:border-neutral-600/50',
+    outline: 'border border-neutral-300 bg-white/80 backdrop-blur-sm text-neutral-700 hover:bg-neutral-50 focus:ring-primary-500 shadow-soft hover:shadow-soft-lg dark:border-neutral-600 dark:bg-neutral-900/80 dark:text-neutral-300 dark:hover:bg-neutral-800',
+    ghost: 'text-neutral-700 hover:bg-neutral-100/80 backdrop-blur-sm focus:ring-primary-500 rounded-2xl dark:text-neutral-300 dark:hover:bg-neutral-800/80'
   }
 
   const sizeClasses = {
-    sm: 'h-8 px-3 text-sm',
-    md: 'h-10 px-4',
-    lg: 'h-12 px-6 text-lg'
+    sm: 'h-9 px-4 text-sm rounded-xl',
+    md: 'h-11 px-6 rounded-xl',
+    lg: 'h-14 px-8 text-lg rounded-2xl'
   }
 
   const classes = cn(

@@ -34,62 +34,66 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div className="py-12 px-8">
+    <div className="relative min-h-screen">
+      {/* Background Elements */}
+      <div className="absolute inset-0 mesh-gradient opacity-60" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.1),transparent_50%)] dark:bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.05),transparent_50%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(6,182,212,0.1),transparent_50%)] dark:bg-[radial-gradient(circle_at_70%_80%,rgba(6,182,212,0.05),transparent_50%)]" />
+      
+      <div className="relative py-12 px-8">
       <div className="max-w-7xl mx-auto">
         {/* Hero Section */}
-        <section className="relative py-16 lg:py-24 mb-24">
-          {/* Background gradient for visual depth */}
-          <div className="absolute inset-0 bg-gradient-to-b from-primary-50/30 to-transparent dark:from-primary-900/10 dark:to-transparent pointer-events-none" />
-          
-          <div className="relative">
+        <section className="relative py-20 lg:py-32 mb-32">
+          <div className="relative animate-fade-in-up">
             {/* Professional headshot with enhanced styling */}
-            <div className="text-center mb-12">
+            <div className="text-center mb-16">
               <div className="relative inline-block">
-                <div className="absolute inset-0 bg-primary-500/10 rounded-full blur-2xl scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-500/20 via-accent-500/20 to-primary-500/20 rounded-full blur-3xl scale-125 animate-pulse-gentle" />
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-400/10 to-accent-400/10 rounded-full blur-2xl scale-110" />
                 <Image
                   src="/images/headshot.svg"
                   alt="Steven Gonzalez"
                   width={160}
                   height={160}
-                  className="relative rounded-full mx-auto border-4 border-white dark:border-gray-800 shadow-xl"
+                  className="relative rounded-full mx-auto border-4 border-white/80 dark:border-neutral-800/80 shadow-soft-lg backdrop-blur-sm"
                 />
               </div>
             </div>
             
             {/* Main heading with enhanced typography */}
-            <div className="text-center mb-8">
-              <h1 className="font-display font-bold tracking-tight text-5xl md:text-6xl lg:text-7xl xl:text-8xl mb-4 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 dark:from-gray-100 dark:via-white dark:to-gray-100 bg-clip-text text-transparent">
+            <div className="text-center mb-12">
+              <h1 className="font-display font-black tracking-tight text-6xl md:text-7xl lg:text-8xl xl:text-9xl mb-6 text-gradient-primary animate-fade-in-up">
                 Steven Gonzalez
               </h1>
-              <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto rounded-full" />
+              <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle" />
             </div>
             
             {/* Enhanced subtitle with better visual hierarchy */}
-            <div className="text-center mb-8">
-              <p className="text-xl md:text-2xl font-medium text-gray-700 dark:text-gray-300 mb-3 max-w-3xl mx-auto">
+            <div className="text-center mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+              <p className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gradient-accent mb-4 max-w-4xl mx-auto">
                 Senior Full-Stack Engineer
               </p>
-              <div className="flex flex-wrap justify-center items-center gap-2 md:gap-3 text-lg text-primary-600 dark:text-primary-400 font-medium">
+              <div className="flex flex-wrap justify-center items-center gap-3 md:gap-4 text-xl lg:text-2xl text-primary-600 dark:text-primary-400 font-semibold">
                 <span>PHP</span>
-                <span className="text-gray-400">•</span>
+                <span className="text-neutral-400 animate-pulse">•</span>
                 <span>TypeScript</span>
-                <span className="text-gray-400">•</span>
+                <span className="text-neutral-400 animate-pulse">•</span>
                 <span>GraphQL</span>
               </div>
             </div>
             
             {/* Enhanced description with better typography */}
-            <div className="text-center mb-12">
-              <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-4xl mx-auto">
+            <div className="text-center mb-16 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+              <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-5xl mx-auto font-light">
                 I build reliable checkout/POS systems, scale legacy stacks, and mentor teams to deliver 
                 high-performance web applications with modern development practices.
               </p>
             </div>
 
             {/* Enhanced CTA buttons with better hierarchy */}
-            <div className="text-center">
-              <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4 sm:gap-6">
-                <CTAButton href="/case-studies/test-mdx" variant="primary" size="lg" className="transform hover:scale-105 transition-transform duration-200">
+            <div className="text-center animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+              <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-6 sm:gap-8">
+                <CTAButton href="/case-studies/test-mdx" variant="primary" size="lg" className="btn-primary-modern px-8 py-4 text-lg font-semibold">
                   <svg className="mr-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
@@ -100,29 +104,29 @@ export default function Home() {
                   filename="Resume" 
                   variant="outline" 
                   size="lg"
-                  className="transform hover:scale-105 transition-transform duration-200"
+                  className="btn-secondary-modern px-8 py-4 text-lg font-semibold"
                 />
                 <ContactButton 
                   type="linkedin" 
                   value="https://linkedin.com/in/stevengonzalez" 
                   variant="ghost" 
                   size="lg"
-                  className="transform hover:scale-105 transition-transform duration-200"
+                  className="interactive-hover px-8 py-4 text-lg font-semibold rounded-2xl"
                 />
               </div>
               
               {/* Subtle achievement indicators */}
-              <div className="mt-12 flex flex-wrap justify-center items-center gap-6 text-sm text-gray-500 dark:text-gray-400">
+              <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-base text-neutral-500 dark:text-neutral-400">
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-success-500 rounded-full" />
+                  <div className="w-3 h-3 bg-success-500 rounded-full animate-pulse-gentle shadow-glow" />
                   <span>10+ Years Experience</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-success-500 rounded-full" />
+                  <div className="w-3 h-3 bg-success-500 rounded-full animate-pulse-gentle shadow-glow" style={{ animationDelay: '0.5s' }} />
                   <span>50+ Projects Delivered</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-success-500 rounded-full" />
+                  <div className="w-3 h-3 bg-success-500 rounded-full animate-pulse-gentle shadow-glow" style={{ animationDelay: '1s' }} />
                   <span>Team Leadership</span>
                 </div>
               </div>
@@ -131,28 +135,25 @@ export default function Home() {
         </section>
 
         {/* Skills Preview */}
-        <section className="relative py-16 mb-20">
-          {/* Section background with subtle pattern */}
-          <div className="absolute inset-0 bg-gradient-to-r from-gray-50/50 to-white/50 dark:from-gray-900/50 dark:to-gray-800/50" />
-          
+        <section className="relative py-20 mb-24">
           <div className="relative">
-            <div className="text-center mb-12">
-              <h2 className="font-display font-semibold tracking-tight text-3xl lg:text-4xl mb-4">Core Technologies</h2>
-              <p className="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+            <div className="text-center mb-16 animate-fade-in-up">
+              <h2 className="font-display font-bold tracking-tight text-4xl lg:text-5xl xl:text-6xl mb-6 text-gradient-primary">Core Technologies</h2>
+              <p className="text-neutral-600 dark:text-neutral-400 text-xl lg:text-2xl max-w-3xl mx-auto font-light">
                 Expertise in modern web technologies and full-stack development
               </p>
-              <div className="h-0.5 w-16 bg-primary-500 mx-auto mt-4 rounded-full" />
+              <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto mt-6 rounded-full shadow-glow" />
             </div>
             
             {/* Enhanced skill badges with categories */}
             <div className="max-w-5xl mx-auto">
-              <div className="grid gap-8 md:gap-12">
+              <div className="grid gap-12 md:gap-16">
                 {/* Primary Technologies */}
-                <div>
-                  <h3 className="font-display font-medium text-xl text-center mb-6 text-gray-700 dark:text-gray-300">
+                <div className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+                  <h3 className="font-display font-semibold text-2xl lg:text-3xl text-center mb-8 text-neutral-700 dark:text-neutral-300">
                     Primary Stack
                   </h3>
-                  <div className="flex flex-wrap justify-center gap-3 md:gap-4">
+                  <div className="flex flex-wrap justify-center gap-4 md:gap-6">
                     <SkillBadge skill="PHP 8" level="primary" />
                     <SkillBadge skill="TypeScript" level="primary" />
                     <SkillBadge skill="GraphQL" level="primary" />
@@ -163,11 +164,11 @@ export default function Home() {
                 </div>
                 
                 {/* Supporting Technologies */}
-                <div>
-                  <h3 className="font-display font-medium text-xl text-center mb-6 text-gray-700 dark:text-gray-300">
+                <div className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+                  <h3 className="font-display font-semibold text-2xl lg:text-3xl text-center mb-8 text-neutral-700 dark:text-neutral-300">
                     Additional Expertise
                   </h3>
-                  <div className="flex flex-wrap justify-center gap-3 md:gap-4">
+                  <div className="flex flex-wrap justify-center gap-4 md:gap-6">
                     <SkillBadge skill="Vue.js" level="secondary" />
                     <SkillBadge skill="Angular" level="secondary" />
                     <SkillBadge skill="MySQL" level="secondary" />
@@ -182,30 +183,30 @@ export default function Home() {
         </section>
 
         {/* Featured Content Section */}
-        <section className="py-16">
-          <div className="text-center mb-16">
-            <h2 className="font-display font-semibold tracking-tight text-3xl lg:text-4xl mb-4">
+        <section className="py-20">
+          <div className="text-center mb-20 animate-fade-in-up">
+            <h2 className="font-display font-bold tracking-tight text-4xl lg:text-5xl xl:text-6xl mb-6 text-gradient-primary">
               Recent Work & Progress
             </h2>
-            <p className="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+            <p className="text-neutral-600 dark:text-neutral-400 text-xl lg:text-2xl max-w-3xl mx-auto font-light">
               Current portfolio development and featured case studies showcasing technical expertise
             </p>
-            <div className="h-0.5 w-16 bg-primary-500 mx-auto mt-4 rounded-full" />
+            <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto mt-6 rounded-full shadow-glow" />
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
             {/* Progress Card with enhanced design */}
-            <Card variant="elevated" padding="lg" className="group hover:shadow-2xl transition-all duration-300 border-l-4 border-l-success-500">
+            <Card variant="elevated" padding="lg" className="card-modern group card-hover-subtle border-l-4 border-l-success-500 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
               <CardHeader>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="p-2 bg-success-100 dark:bg-success-900/20 rounded-lg">
+                  <div className="p-3 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/20 dark:to-success-800/20 rounded-xl shadow-soft">
                     <svg className="h-6 w-6 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-display font-semibold tracking-tight text-2xl">Portfolio Development</h3>
-                    <p className="text-success-600 dark:text-success-400 font-medium">
+                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl">Portfolio Development</h3>
+                    <p className="text-success-600 dark:text-success-400 font-semibold text-lg">
                       Phase 1: Foundation & Scaffold — Complete ✅
                     </p>
                   </div>
@@ -213,27 +214,27 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <div className="space-y-4">
-                  <div className="flex items-center gap-3 p-3 bg-success-50 dark:bg-success-900/10 rounded-lg">
+                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
                     <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-sm font-medium">Next.js 15 + TypeScript Foundation</span>
+                    <span className="text-base font-medium">Next.js 15 + TypeScript Foundation</span>
                   </div>
-                  <div className="flex items-center gap-3 p-3 bg-success-50 dark:bg-success-900/10 rounded-lg">
+                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
                     <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-sm font-medium">Tailwind CSS Design System</span>
+                    <span className="text-base font-medium">Tailwind CSS Design System</span>
                   </div>
-                  <div className="flex items-center gap-3 p-3 bg-success-50 dark:bg-success-900/10 rounded-lg">
+                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
                     <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-sm font-medium">MDX Infrastructure & Theme System</span>
+                    <span className="text-base font-medium">MDX Infrastructure & Theme System</span>
                   </div>
-                  <div className="flex items-center gap-3 p-3 bg-success-50 dark:bg-success-900/10 rounded-lg">
+                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
                     <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-sm font-medium">Responsive Layout Components</span>
+                    <span className="text-base font-medium">Responsive Layout Components</span>
                   </div>
                 </div>
               </CardContent>
               <CardFooter>
-                <div className="bg-primary-50 dark:bg-primary-900/20 p-4 rounded-lg">
-                  <p className="text-sm font-medium text-primary-700 dark:text-primary-300">
+                <div className="bg-gradient-to-r from-primary-50 to-primary-100/50 dark:from-primary-900/20 dark:to-primary-800/20 p-6 rounded-xl border border-primary-200/50 dark:border-primary-800/30">
+                  <p className="text-base font-semibold text-primary-700 dark:text-primary-300">
                     🚀 Ready for Phase 2: Core Pages & Content
                   </p>
                 </div>
@@ -241,17 +242,17 @@ export default function Home() {
             </Card>
 
             {/* Case Studies Card with enhanced design */}
-            <Card variant="outlined" padding="lg" className="group hover:shadow-2xl transition-all duration-300 border-l-4 border-l-primary-500">
+            <Card variant="outlined" padding="lg" className="card-modern group card-hover-subtle border-l-4 border-l-primary-500 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
               <CardHeader>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="p-2 bg-primary-100 dark:bg-primary-900/20 rounded-lg">
+                  <div className="p-3 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-xl shadow-soft">
                     <svg className="h-6 w-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                     </svg>
                   </div>
                   <div>
-                    <h3 className="font-display font-semibold tracking-tight text-2xl">Featured Case Studies</h3>
-                    <p className="text-gray-600 dark:text-gray-400">
+                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl">Featured Case Studies</h3>
+                    <p className="text-neutral-600 dark:text-neutral-400 text-lg">
                       Real-world projects demonstrating technical expertise
                     </p>
                   </div>
@@ -259,38 +260,38 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <div className="space-y-6">
-                  <div className="group/item border border-gray-200 dark:border-gray-700 rounded-xl p-5 hover:border-primary-300 dark:hover:border-primary-600 transition-colors">
+                  <div className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50">
                     <div className="flex items-start justify-between mb-3">
-                      <h4 className="font-semibold text-lg text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300">
+                      <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
                         Promenade POS Integration
                       </h4>
-                      <span className="text-xs bg-success-100 text-success-700 dark:bg-success-900/20 dark:text-success-400 px-2 py-1 rounded-full font-medium">
+                      <span className="text-sm bg-gradient-to-r from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 px-3 py-1.5 rounded-full font-semibold border border-success-200 dark:border-success-800/30">
                         Enterprise
                       </span>
                     </div>
-                    <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
+                    <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
                       GraphQL APIs, Stripe reader integration, checkout optimization for high-volume retail environment
                     </p>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-3">
                       <SkillBadge skill="PHP" level="secondary" />
                       <SkillBadge skill="GraphQL" level="secondary" />
                       <SkillBadge skill="Stripe" level="secondary" />
                     </div>
                   </div>
                   
-                  <div className="group/item border border-gray-200 dark:border-gray-700 rounded-xl p-5 hover:border-primary-300 dark:hover:border-primary-600 transition-colors">
+                  <div className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50">
                     <div className="flex items-start justify-between mb-3">
-                      <h4 className="font-semibold text-lg text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300">
+                      <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
                         LexisNexis Risk Platform
                       </h4>
-                      <span className="text-xs bg-accent-100 text-accent-700 dark:bg-accent-900/20 dark:text-accent-400 px-2 py-1 rounded-full font-medium">
+                      <span className="text-sm bg-gradient-to-r from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 px-3 py-1.5 rounded-full font-semibold border border-accent-200 dark:border-accent-800/30">
                         Government
                       </span>
                     </div>
-                    <p className="text-sm text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
+                    <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
                       Government fraud detection system, Angular frontend, Laravel APIs with secure cloud deployment
                     </p>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-3">
                       <SkillBadge skill="Angular" level="secondary" />
                       <SkillBadge skill="Laravel" level="secondary" />
                       <SkillBadge skill="GovCloud" level="secondary" />
@@ -299,7 +300,7 @@ export default function Home() {
                 </div>
               </CardContent>
               <CardFooter>
-                <CTAButton href="/case-studies/test-mdx" variant="outline" className="w-full group-hover:bg-primary-50 dark:group-hover:bg-primary-900/10 transition-colors">
+                <CTAButton href="/case-studies/test-mdx" variant="outline" className="w-full btn-secondary-modern group-hover:bg-primary-50 dark:group-hover:bg-primary-900/10 transition-colors">
                   <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
@@ -309,6 +310,7 @@ export default function Home() {
             </Card>
           </div>
         </section>
+      </div>
       </div>
     </div>
   )
