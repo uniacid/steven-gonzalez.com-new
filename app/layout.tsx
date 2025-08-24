@@ -5,14 +5,14 @@ import { ThemeProvider } from '@/components/ThemeProvider'
 import { Navigation } from '@/components/Navigation'
 import { Footer } from '@/components/Footer'
 
-const inter = Inter({ 
+const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
   display: 'swap',
   weight: ['400', '500', '600', '700'],
 })
 
-const spaceGrotesk = Space_Grotesk({ 
+const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   variable: '--font-space-grotesk',
   display: 'swap',
@@ -21,7 +21,7 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: 'Steven Gonzalez - Senior Full-Stack Engineer',
-  description: 'Senior Full-Stack Engineer specializing in PHP, TypeScript, and GraphQL. Building reliable checkout/POS systems and scaling legacy stacks.',
+  description: 'Senior Full-Stack Engineer specializing in React, PHP, Node.js, and Python. Building scalable web applications and modern user experiences.',
 }
 
 export default function RootLayout({

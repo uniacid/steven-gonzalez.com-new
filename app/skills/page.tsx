@@ -40,8 +40,8 @@ function ProficiencyIndicator({ level, years }: ProficiencyIndicatorProps) {
           <div
             key={bar}
             className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
-              bar <= config.bars 
-                ? `${config.color} shadow-glow` 
+              bar <= config.bars
+                ? `${config.color} shadow-glow`
                 : 'bg-neutral-200 dark:bg-neutral-700'
             }`}
             aria-hidden="true"
@@ -65,11 +65,11 @@ interface SkillCardProps {
 }
 
 function SkillCard({ skill }: SkillCardProps) {
-  const testId = skill.level === 'expert' ? 'expert-skill' : 
+  const testId = skill.level === 'expert' ? 'expert-skill' :
                 skill.level === 'advanced' ? 'advanced-skill' : 'skill-item'
 
   return (
-    <div 
+    <div
       className="card-modern p-6 shadow-soft hover:shadow-soft-lg transition-all duration-500 card-hover-subtle group hover:border-primary-300 dark:hover:border-primary-600"
       data-testid={testId}
     >
@@ -87,8 +87,8 @@ function SkillCard({ skill }: SkillCardProps) {
         <ProficiencyIndicator level={skill.level} years={skill.years} />
       </div>
       <div className="mt-4">
-        <SkillBadge 
-          skill={skill.name} 
+        <SkillBadge
+          skill={skill.name}
           level={skill.level === 'expert' || skill.level === 'advanced' ? 'primary' : 'secondary'}
           data-testid="skill-badge"
         />
@@ -99,82 +99,76 @@ function SkillCard({ skill }: SkillCardProps) {
 
 const skillsData: SkillCategory[] = [
   {
-    name: 'Backend Development',
-    icon: '🔧',
-    description: 'Server-side technologies and frameworks for robust application architecture',
-    skills: [
-      {
-        name: 'PHP',
-        level: 'expert',
-        years: 10,
-        description: 'Advanced object-oriented programming, design patterns, and modern PHP 8+ features'
-      },
-      {
-        name: 'Laravel',
-        level: 'expert', 
-        years: 8,
-        description: 'Eloquent ORM, Artisan commands, queue management, and API development'
-      },
-      {
-        name: 'Node.js',
-        level: 'advanced',
-        years: 6,
-        description: 'Express.js, async/await patterns, microservices architecture'
-      },
-      {
-        name: 'GraphQL',
-        level: 'advanced',
-        years: 4,
-        description: 'Schema design, resolvers, Apollo Server, and performance optimization'
-      },
-      {
-        name: 'RESTful APIs',
-        level: 'expert',
-        years: 10,
-        description: 'API design, versioning, authentication, rate limiting, and documentation'
-      }
-    ]
-  },
-  {
     name: 'Frontend Development',
     icon: '🎨',
     description: 'Modern client-side technologies and user interface frameworks',
     skills: [
       {
-        name: 'TypeScript',
-        level: 'expert',
-        years: 7,
-        description: 'Advanced types, generics, decorators, and strict configuration'
-      },
-      {
         name: 'React',
         level: 'expert',
-        years: 8,
-        description: 'Hooks, Context API, performance optimization, and testing'
-      },
-      {
-        name: 'Next.js',
-        level: 'advanced',
-        years: 5,
-        description: 'SSR, SSG, API routes, middleware, and performance optimization'
-      },
-      {
-        name: 'Vue.js',
-        level: 'advanced',
         years: 6,
-        description: 'Composition API, Vuex, Vue Router, and component architecture'
-      },
-      {
-        name: 'Angular',
-        level: 'intermediate',
-        years: 4,
-        description: 'Component architecture, services, RxJS, and Angular CLI'
+        description: 'Hooks, Context API, performance optimization, and component architecture'
       },
       {
         name: 'JavaScript (ES6+)',
         level: 'expert',
-        years: 10,
+        years: 8,
         description: 'Modern JavaScript features, async programming, and DOM manipulation'
+      },
+      {
+        name: 'TypeScript',
+        level: 'advanced',
+        years: 5,
+        description: 'Type safety, interfaces, generics, and strict configuration'
+      },
+      {
+        name: 'Vue.js',
+        level: 'advanced',
+        years: 4,
+        description: 'Composition API, Vuex, Vue Router, and component architecture'
+      },
+      {
+        name: 'Next.js',
+        level: 'intermediate',
+        years: 3,
+        description: 'SSR, SSG, API routes, and performance optimization'
+      }
+    ]
+  },
+  {
+    name: 'Backend Development',
+    icon: '🔧',
+    description: 'Server-side technologies and frameworks for robust application architecture',
+    skills: [
+      {
+        name: 'Node.js',
+        level: 'expert',
+        years: 6,
+        description: 'Express.js, async/await patterns, RESTful APIs, and microservices'
+      },
+      {
+        name: 'Python',
+        level: 'advanced',
+        years: 4,
+        description: 'FastAPI, Django, data processing, and automation scripts'
+      },
+      {
+        name: 'Express.js',
+        level: 'advanced',
+        years: 5,
+        description: 'RESTful APIs, middleware, authentication, and server-side logic'
+      },
+      {
+        name: 'PHP',
+        level: 'intermediate',
+        years: 3,
+        description: 'Object-oriented programming, MVC patterns, and web development'
+      },
+      {
+        name: 'RESTful APIs',
+        level: 'expert',
+        years: 6,
+        description: 'API design, versioning, authentication, rate limiting, and documentation'
       }
     ]
   },
@@ -184,34 +178,34 @@ const skillsData: SkillCategory[] = [
     description: 'Data storage, modeling, and optimization across various database systems',
     skills: [
       {
-        name: 'MySQL',
+        name: 'MongoDB',
         level: 'expert',
-        years: 10,
-        description: 'Query optimization, indexing, stored procedures, and replication'
+        years: 6,
+        description: 'Document modeling, aggregation pipelines, indexing, and performance tuning'
       },
       {
         name: 'PostgreSQL',
         level: 'advanced',
-        years: 6,
-        description: 'Advanced queries, JSON operations, and performance tuning'
+        years: 4,
+        description: 'Advanced queries, JSON operations, and performance optimization'
       },
       {
         name: 'Redis',
         level: 'advanced',
-        years: 5,
-        description: 'Caching strategies, pub/sub patterns, and session management'
+        years: 4,
+        description: 'Caching strategies, session management, and pub/sub patterns'
       },
       {
-        name: 'MongoDB',
+        name: 'MySQL',
         level: 'intermediate',
         years: 3,
-        description: 'Document modeling, aggregation pipelines, and indexing'
+        description: 'Query optimization, stored procedures, and database design'
       },
       {
         name: 'Database Design',
         level: 'expert',
-        years: 10,
-        description: 'Normalization, relationships, migration strategies, and optimization'
+        years: 6,
+        description: 'Schema design, relationships, migration strategies, and optimization'
       }
     ]
   },
@@ -221,40 +215,34 @@ const skillsData: SkillCategory[] = [
     description: 'Infrastructure, deployment, and cloud technologies for scalable applications',
     skills: [
       {
-        name: 'Docker',
-        level: 'advanced',
-        years: 6,
-        description: 'Containerization, Docker Compose, multi-stage builds, and optimization'
-      },
-      {
         name: 'AWS',
         level: 'advanced',
-        years: 5,
-        description: 'EC2, S3, RDS, Lambda, CloudFormation, and auto-scaling'
+        years: 4,
+        description: 'EC2, S3, Lambda, CloudFormation, and serverless architecture'
+      },
+      {
+        name: 'Docker',
+        level: 'advanced',
+        years: 4,
+        description: 'Containerization, Docker Compose, multi-stage builds, and optimization'
       },
       {
         name: 'Linux/Unix',
         level: 'advanced',
-        years: 10,
+        years: 5,
         description: 'Command line, shell scripting, system administration, and server management'
       },
       {
-        name: 'Nginx',
-        level: 'advanced',
-        years: 8,
-        description: 'Web server configuration, load balancing, and reverse proxy setup'
-      },
-      {
         name: 'CI/CD',
-        level: 'advanced',
-        years: 6,
-        description: 'Jenkins, GitHub Actions, automated testing, and deployment pipelines'
+        level: 'intermediate',
+        years: 3,
+        description: 'GitHub Actions, automated testing, and deployment pipelines'
       },
       {
-        name: 'Kubernetes',
+        name: 'Nginx',
         level: 'intermediate',
-        years: 2,
-        description: 'Container orchestration, deployments, services, and basic cluster management'
+        years: 3,
+        description: 'Web server configuration, reverse proxy setup, and load balancing'
       }
     ]
   },
@@ -264,28 +252,34 @@ const skillsData: SkillCategory[] = [
     description: 'Testing frameworks, quality assurance, and code reliability practices',
     skills: [
       {
-        name: 'PHPUnit',
-        level: 'expert',
-        years: 8,
-        description: 'Unit testing, mocking, test-driven development, and coverage analysis'
-      },
-      {
         name: 'Jest',
         level: 'advanced',
-        years: 6,
-        description: 'JavaScript testing, snapshot testing, and React Testing Library'
+        years: 5,
+        description: 'JavaScript testing, unit tests, integration tests, and mocking'
+      },
+      {
+        name: 'React Testing Library',
+        level: 'advanced',
+        years: 4,
+        description: 'Component testing, user interaction testing, and accessibility testing'
       },
       {
         name: 'Cypress',
         level: 'intermediate',
-        years: 3,
+        years: 2,
         description: 'End-to-end testing, visual testing, and API testing'
+      },
+      {
+        name: 'PyTest',
+        level: 'intermediate',
+        years: 2,
+        description: 'Python testing framework, fixtures, and test automation'
       },
       {
         name: 'Code Quality',
         level: 'expert',
-        years: 10,
-        description: 'ESLint, PHPStan, code reviews, and maintaining coding standards'
+        years: 6,
+        description: 'ESLint, Prettier, code reviews, and maintaining coding standards'
       }
     ]
   },
@@ -297,26 +291,69 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Git',
         level: 'expert',
-        years: 10,
+        years: 8,
         description: 'Advanced Git workflows, branching strategies, and conflict resolution'
       },
       {
         name: 'VS Code',
         level: 'expert',
-        years: 8,
+        years: 6,
         description: 'Extensions, debugging, snippets, and workspace optimization'
       },
       {
         name: 'Webpack/Vite',
         level: 'advanced',
-        years: 5,
+        years: 4,
         description: 'Build optimization, code splitting, and development workflow'
       },
       {
-        name: 'Postman/API Testing',
+        name: 'Postman',
         level: 'advanced',
-        years: 7,
-        description: 'API documentation, automated testing, and collection management'
+        years: 5,
+        description: 'API testing, documentation, and collection management'
+      },
+      {
+        name: 'Figma',
+        level: 'intermediate',
+        years: 3,
+        description: 'Design collaboration, prototyping, and design system implementation'
+      }
+    ]
+  },
+  {
+    name: 'Additional Skills',
+    icon: '🚀',
+    description: 'Complementary technologies and methodologies',
+    skills: [
+      {
+        name: 'Agile/Scrum',
+        level: 'advanced',
+        years: 6,
+        description: 'Sprint planning, daily standups, retrospectives, and iterative development'
+      },
+      {
+        name: 'GraphQL',
+        level: 'intermediate',
+        years: 2,
+        description: 'Schema design, resolvers, and API optimization'
+      },
+      {
+        name: 'Tailwind CSS',
+        level: 'intermediate',
+        years: 3,
+        description: 'Utility-first CSS, responsive design, and component styling'
+      },
+      {
+        name: 'Responsive Design',
+        level: 'advanced',
+        years: 6,
+        description: 'Mobile-first design, CSS Grid, Flexbox, and cross-browser compatibility'
+      },
+      {
+        name: 'Performance Optimization',
+        level: 'advanced',
+        years: 5,
+        description: 'Code splitting, lazy loading, caching strategies, and Core Web Vitals'
       }
     ]
   }
@@ -334,8 +371,8 @@ export default function Skills() {
     }))
   ]
 
-  const filteredCategories = activeFilter === 'all' 
-    ? skillsData 
+  const filteredCategories = activeFilter === 'all'
+    ? skillsData
     : skillsData.filter(cat => cat.name.toLowerCase().replace(/\s+/g, '-') === activeFilter)
 
   return (
@@ -344,7 +381,7 @@ export default function Skills() {
       <div className="absolute inset-0 mesh-gradient opacity-40" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,rgba(59,130,246,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_30%_40%,rgba(59,130,246,0.04),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_60%,rgba(6,182,212,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_70%_60%,rgba(6,182,212,0.04),transparent_50%)]" />
-      
+
       <main className="relative py-16 px-8">
         <div className="max-w-8xl mx-auto">
         {/* Page Header */}
@@ -354,10 +391,10 @@ export default function Skills() {
           </h1>
           <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
           <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-5xl mx-auto mb-12 font-light">
-            A comprehensive overview of my technical competencies across full-stack development, 
-            ranging from expert-level proficiency in core technologies to emerging skills I continue to develop.
+            A comprehensive overview of my technical competencies in modern web development,
+            ranging from expert-level proficiency in React and Node.js to emerging technologies I continue to explore.
           </p>
-          
+
           {/* Skills Summary Stats */}
           <div className="flex flex-wrap justify-center gap-8 text-base text-neutral-600 dark:text-neutral-400">
             <div className="flex items-center gap-3">
@@ -366,7 +403,7 @@ export default function Skills() {
             </div>
             <div className="flex items-center gap-3">
               <div className="w-4 h-4 bg-gradient-to-r from-success-500 to-success-600 rounded-full shadow-glow animate-pulse-gentle" style={{ animationDelay: '0.5s' }} />
-              <span className="font-medium">30+ Technologies</span>
+              <span className="font-medium">25+ Technologies</span>
             </div>
             <div className="flex items-center gap-3">
               <div className="w-4 h-4 bg-gradient-to-r from-accent-500 to-accent-600 rounded-full shadow-glow animate-pulse-gentle" style={{ animationDelay: '1s' }} />
@@ -401,7 +438,7 @@ export default function Skills() {
             <div key={category.name} data-testid="skill-category" className="mb-12 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
               {/* Category Header */}
               <div className="text-center mb-12">
-                <div 
+                <div
                   className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-3xl mb-6 shadow-soft"
                   data-testid="category-icon"
                 >

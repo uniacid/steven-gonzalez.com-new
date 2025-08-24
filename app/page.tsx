@@ -35,14 +35,14 @@ export const metadata: Metadata = {
 
 export default function Home() {
   const featuredCaseStudies = getFeaturedCaseStudies()
-  
+
   return (
     <div className="relative min-h-screen">
       {/* Background Elements */}
       <div className="absolute inset-0 mesh-gradient opacity-60" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.1),transparent_50%)] dark:bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.05),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(6,182,212,0.1),transparent_50%)] dark:bg-[radial-gradient(circle_at_70%_80%,rgba(6,182,212,0.05),transparent_50%)]" />
-      
+
       <div className="relative py-12 px-8">
       <div className="max-w-7xl mx-auto">
         {/* Hero Section */}
@@ -62,7 +62,7 @@ export default function Home() {
                 />
               </div>
             </div>
-            
+
             {/* Main heading with enhanced typography */}
             <div className="text-center mb-12">
               <h1 className="font-display font-black tracking-tight text-6xl md:text-7xl lg:text-8xl xl:text-9xl mb-6 text-gradient-primary animate-fade-in-up">
@@ -70,26 +70,26 @@ export default function Home() {
               </h1>
               <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle" />
             </div>
-            
+
             {/* Enhanced subtitle with better visual hierarchy */}
             <div className="text-center mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
               <p className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gradient-accent mb-4 max-w-4xl mx-auto">
                 Senior Full-Stack Engineer
               </p>
               <div className="flex flex-wrap justify-center items-center gap-3 md:gap-4 text-xl lg:text-2xl text-primary-600 dark:text-primary-400 font-semibold">
-                <span>PHP</span>
+                <span>React</span>
                 <span className="text-neutral-400 animate-pulse">•</span>
-                <span>TypeScript</span>
+                <span>Node.js</span>
                 <span className="text-neutral-400 animate-pulse">•</span>
-                <span>GraphQL</span>
+                <span>Python</span>
               </div>
             </div>
-            
+
             {/* Enhanced description with better typography */}
             <div className="text-center mb-16 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
               <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-5xl mx-auto font-light">
-                I build reliable checkout/POS systems, scale legacy stacks, and mentor teams to deliver 
-                high-performance web applications with modern development practices.
+                I build scalable web applications, develop robust APIs, and create seamless user experiences
+                using modern technologies and best practices in full-stack development.
               </p>
             </div>
 
@@ -102,22 +102,22 @@ export default function Home() {
                   </svg>
                   View Case Studies
                 </CTAButton>
-                <DownloadButton 
-                  href="/steven-gonzalez-resume.pdf" 
-                  filename="Resume" 
-                  variant="outline" 
+                <DownloadButton
+                  href="/steven-gonzalez-resume.pdf"
+                  filename="Resume"
+                  variant="outline"
                   size="lg"
                   className="btn-secondary-modern px-8 py-4 text-lg font-semibold"
                 />
-                <ContactButton 
-                  type="linkedin" 
-                  value="https://linkedin.com/in/stevengonzalez" 
-                  variant="ghost" 
+                <ContactButton
+                  type="linkedin"
+                  value="https://linkedin.com/in/stevengonzalez"
+                  variant="ghost"
                   size="lg"
                   className="interactive-hover px-8 py-4 text-lg font-semibold rounded-2xl"
                 />
               </div>
-              
+
               {/* Subtle achievement indicators */}
               <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-base text-neutral-500 dark:text-neutral-400">
                 <div className="flex items-center gap-2">
@@ -147,7 +147,7 @@ export default function Home() {
               </p>
               <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto mt-6 rounded-full shadow-glow" />
             </div>
-            
+
             {/* Enhanced skill badges with categories */}
             <div className="max-w-5xl mx-auto">
               <div className="grid gap-12 md:gap-16">
@@ -157,27 +157,34 @@ export default function Home() {
                     Primary Stack
                   </h3>
                   <div className="flex flex-wrap justify-center gap-4 md:gap-6">
-                    <SkillBadge skill="React" level="primary" />
+                    <SkillBadge skill="PHP" level="primary" />
                     <SkillBadge skill="Node.js" level="primary" />
                     <SkillBadge skill="Python" level="primary" />
                     <SkillBadge skill="JavaScript" level="primary" />
                     <SkillBadge skill="TypeScript" level="primary" />
                     <SkillBadge skill="React" level="primary" />
+                    <SkillBadge skill="Angular" level="primary" />
+                    <SkillBadge skill="GraphQL" level="primary" />
                   </div>
                 </div>
-                
+
                 {/* Supporting Technologies */}
                 <div className="animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
                   <h3 className="font-display font-semibold text-2xl lg:text-3xl text-center mb-8 text-neutral-700 dark:text-neutral-300">
                     Additional Expertise
                   </h3>
                   <div className="flex flex-wrap justify-center gap-4 md:gap-6">
-                    <SkillBadge skill="PHP" level="secondary" />
                     <SkillBadge skill="Laravel" level="secondary" />
+                    <SkillBadge skill="Symfony" level="secondary" />
+                    <SkillBadge skill="Magento" level="secondary" />
+                    <SkillBadge skill="Express.js" level="secondary" />
+                    <SkillBadge skill="Flask" level="secondary" />
                     <SkillBadge skill="Vue.js" level="secondary" />
                     <SkillBadge skill="Next.js" level="secondary" />
+                    <SkillBadge skill="Redis" level="secondary" />
                     <SkillBadge skill="MySQL" level="secondary" />
                     <SkillBadge skill="PostgreSQL" level="secondary" />
+                    <SkillBadge skill="MongoDB" level="secondary" />
                     <SkillBadge skill="Docker" level="secondary" />
                     <SkillBadge skill="AWS" level="secondary" />
                   </div>
@@ -280,7 +287,7 @@ export default function Home() {
                     const shortDescription = caseStudy.problem.length > 120 ? caseStudy.problem.substring(0, 120) + '...' : caseStudy.problem
 
                     return (
-                      <CTAButton 
+                      <CTAButton
                         key={caseStudy.slug}
                         href={`/case-studies/${caseStudy.slug}`}
                         variant="ghost"

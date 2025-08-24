@@ -57,8 +57,8 @@ export function Footer() {
               </span>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4 max-w-md">
-              Senior Full-Stack Engineer specializing in PHP, TypeScript, and modern web technologies.
-              Building scalable solutions with over 10 years of experience in team leadership and enterprise development.
+              Senior Full-Stack Engineer specializing in React, Angular, VueJS, PHP, Node.js, and Python.
+              Building scalable solutions with 10+ years of experience in modern web development.
             </p>
             <p className="text-gray-500 dark:text-gray-500 text-sm">
               📍 Boca Raton, Florida | Remote Available

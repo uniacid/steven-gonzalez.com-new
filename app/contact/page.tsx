@@ -25,7 +25,7 @@ export default function Contact() {
     subject: '',
     message: ''
   })
-  
+
   const [errors, setErrors] = useState<FormErrors>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
@@ -61,7 +61,7 @@ export default function Contact() {
       ...prev,
       [name]: value
     }))
-    
+
     // Clear error when user starts typing
     if (errors[name as keyof FormErrors]) {
       setErrors(prev => ({
@@ -73,17 +73,17 @@ export default function Contact() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    
+
     if (!validateForm()) {
       return
     }
 
     setIsSubmitting(true)
-    
+
     try {
       // Simulate form submission - replace with actual implementation
       await new Promise(resolve => setTimeout(resolve, 1000))
-      
+
       setIsSubmitted(true)
       setFormData({ name: '', email: '', subject: '', message: '' })
     } catch (error) {
@@ -99,7 +99,7 @@ export default function Contact() {
       <div className="absolute inset-0 mesh-gradient opacity-40" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_40%_20%,rgba(59,130,246,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_40%_20%,rgba(59,130,246,0.04),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_60%_80%,rgba(6,182,212,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_60%_80%,rgba(6,182,212,0.04),transparent_50%)]" />
-      
+
       <main className="relative py-16 px-8">
         <div className="max-w-8xl mx-auto">
         {/* Page Header */}
@@ -109,11 +109,11 @@ export default function Contact() {
           </h1>
           <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
           <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-5xl mx-auto mb-12 font-light">
-            I&apos;m always excited to discuss new opportunities, interesting projects, and ways we can work together. 
-            Whether you&apos;re looking for technical leadership, full-stack development, or consulting services, 
+            I&apos;m always excited to discuss new opportunities, interesting projects, and ways we can work together.
+            Whether you&apos;re looking for full-stack development, React expertise, or backend API development,
             I&apos;d love to hear from you.
           </p>
-          
+
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center text-base text-neutral-600 dark:text-neutral-400">
             <div className="flex items-center gap-3">
               <div className="w-4 h-4 bg-gradient-to-r from-success-500 to-success-600 rounded-full animate-pulse-gentle shadow-glow" />
@@ -130,7 +130,7 @@ export default function Contact() {
             <h2 className="font-display font-bold text-3xl lg:text-4xl mb-10 text-gradient-primary">
               Get In Touch
             </h2>
-            
+
             <div className="space-y-8" data-testid="contact-grid">
               {/* Email */}
               <div className="card-modern p-8 shadow-soft hover:shadow-soft-lg transition-all duration-500 card-hover-subtle group" data-testid="contact-method">
@@ -145,8 +145,8 @@ export default function Contact() {
                     <p className="text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
                       Best for detailed project discussions and formal inquiries.
                     </p>
-                    <a 
-                      href="mailto:steven@steven-gonzalez.com" 
+                    <a
+                      href="mailto:steven@steven-gonzalez.com"
                       className="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-semibold transition-colors text-lg"
                     >
                       steven@steven-gonzalez.com
@@ -168,9 +168,9 @@ export default function Contact() {
                     <p className="text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
                       Connect professionally and view my complete career history.
                     </p>
-                    <a 
-                      href="https://linkedin.com/in/stevengonzalez" 
-                      target="_blank" 
+                    <a
+                      href="https://linkedin.com/in/stevengonzalez"
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-semibold transition-colors text-lg"
                     >
@@ -193,9 +193,9 @@ export default function Contact() {
                     <p className="text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
                       Explore my code samples and open source contributions.
                     </p>
-                    <a 
-                      href="https://github.com/stevengonzalez" 
-                      target="_blank" 
+                    <a
+                      href="https://github.com/stevengonzalez"
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="text-neutral-800 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 font-semibold transition-colors text-lg"
                     >
@@ -232,12 +232,13 @@ export default function Contact() {
                 Download Resume
               </h3>
               <p className="text-neutral-600 dark:text-neutral-400 mb-6 leading-relaxed">
-                Get a comprehensive overview of my experience, skills, and achievements.
+                I bring senior-level technical expertise in modern web development, with a proven track record
+                of delivering high-quality applications using React, PHP, Node.js, and Python.
               </p>
-              <DownloadButton 
-                href="/steven-gonzalez-resume.pdf" 
-                filename="Resume PDF" 
-                variant="primary" 
+              <DownloadButton
+                href="/steven-gonzalez-resume.pdf"
+                filename="Resume PDF"
+                variant="primary"
                 size="md"
                 className="btn-primary-modern mb-3"
               />
@@ -250,7 +251,7 @@ export default function Contact() {
             <h2 className="font-display font-bold text-3xl lg:text-4xl mb-10 text-gradient-primary">
               Send a Message
             </h2>
-            
+
             {isSubmitted ? (
               <div className="bg-gradient-to-r from-success-50/80 to-success-100/50 dark:from-success-900/20 dark:to-success-800/20 border border-success-200/50 dark:border-success-800/30 rounded-2xl p-12 text-center shadow-soft">
                 <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/40 dark:to-success-800/40 rounded-full mb-6 shadow-soft">
@@ -386,7 +387,7 @@ export default function Contact() {
                 {/* Privacy Notice */}
                 <div className="text-sm text-neutral-500 dark:text-neutral-500 border-t border-neutral-200/50 dark:border-neutral-700/50 pt-8">
                   <p>
-                    By sending this message, you agree that your contact information and message content may be stored 
+                    By sending this message, you agree that your contact information and message content may be stored
                     and used to respond to your inquiry. Your data will be handled with care and never shared with third parties.
                   </p>
                 </div>
@@ -413,7 +414,7 @@ export default function Contact() {
                   I typically respond to all business day inquiries within 24 hours.
                 </p>
               </div>
-              
+
               <div className="text-center group">
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-accent-100 to-accent-200 dark:from-accent-900/20 dark:to-accent-800/20 rounded-2xl mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
                   <svg className="w-8 h-8 text-accent-600 dark:text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -425,7 +426,7 @@ export default function Contact() {
                   I&apos;ll ask thoughtful questions to understand your project and needs.
                 </p>
               </div>
-              
+
               <div className="text-center group">
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/20 dark:to-success-800/20 rounded-2xl mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
                   <svg className="w-8 h-8 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">

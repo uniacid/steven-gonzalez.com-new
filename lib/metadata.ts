@@ -9,23 +9,23 @@ const TWITTER_HANDLE = '@steven_gonzalez'
 export function generateCaseStudyMetadata(caseStudy: CaseStudy): Metadata {
   // Optimize title for SEO - keep under 60 characters
   const maxTitleLength = 35 // Leave room for " | Steven Gonzalez" (20 chars)
-  const shortTitle = caseStudy.title.length > maxTitleLength 
-    ? caseStudy.title.substring(0, maxTitleLength).trim() + '...' 
+  const shortTitle = caseStudy.title.length > maxTitleLength
+    ? caseStudy.title.substring(0, maxTitleLength).trim() + '...'
     : caseStudy.title
   const title = `${shortTitle} | Steven Gonzalez`
-  const description = caseStudy.problem.length > 157 
+  const description = caseStudy.problem.length > 157
     ? caseStudy.problem.substring(0, 156) + '...'
     : caseStudy.problem
-  
+
   const url = `${SITE_URL}/case-studies/${caseStudy.slug}`
   const ogImageUrl = `${SITE_URL}/api/og/case-study/${caseStudy.slug}`
-  
+
   // Generate keywords from tech stack, role, and industry terms
   const baseKeywords = ['case study', 'software engineering', 'full-stack development']
   const techKeywords = caseStudy.stack.map(tech => tech.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim())
   const roleKeywords = caseStudy.role.toLowerCase().split(' ')
   const teamKeywords = caseStudy.team ? caseStudy.team.toLowerCase().split(/[•\s]+/).filter(Boolean) : []
-  
+
   const keywords = [...new Set([...baseKeywords, ...techKeywords, ...roleKeywords, ...teamKeywords])].join(', ')
 
   return {
@@ -35,7 +35,7 @@ export function generateCaseStudyMetadata(caseStudy: CaseStudy): Metadata {
     authors: [{ name: AUTHOR_NAME }],
     creator: AUTHOR_NAME,
     publisher: AUTHOR_NAME,
-    
+
     // Canonical URL
     alternates: {
       canonical: url
@@ -104,7 +104,7 @@ export function generateCaseStudiesIndexMetadata(): Metadata {
   const caseStudies = getCaseStudies()
   const allTechnologies = [...new Set(caseStudies.flatMap(cs => cs.stack))].slice(0, 15) // Limit for SEO
   const keywords = [
-    'case studies', 'software engineering portfolio', 'full-stack development', 
+    'case studies', 'software engineering portfolio', 'full-stack development',
     'technical leadership', 'enterprise applications', 'B2B solutions',
     ...allTechnologies.map(tech => tech.toLowerCase())
   ].join(', ')
@@ -165,7 +165,7 @@ export function generateCaseStudiesIndexMetadata(): Metadata {
 
 export function generateArticleStructuredData(caseStudy: CaseStudy) {
   const url = `${SITE_URL}/case-studies/${caseStudy.slug}`
-  
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',

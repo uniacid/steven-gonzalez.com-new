@@ -38,7 +38,7 @@ export default function About() {
       <div className="absolute inset-0 mesh-gradient opacity-40" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.04),transparent_50%)]" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(6,182,212,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_80%_70%,rgba(6,182,212,0.04),transparent_50%)]" />
-      
+
       <main className="relative py-16 px-8">
         <div className="max-w-6xl mx-auto">
         {/* Hero Section */}
@@ -48,8 +48,8 @@ export default function About() {
           </h1>
           <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
           <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-4xl mx-auto font-light">
-            Senior Full-Stack Engineer with over 10 years of experience building scalable web applications, 
-            leading development teams, and mentoring the next generation of developers.
+            Senior Full-Stack Engineer with 10+ years of experience building scalable web applications,
+            developing robust APIs, and creating exceptional user experiences across diverse industries.
           </p>
         </section>
 
@@ -70,7 +70,7 @@ export default function About() {
                     className="relative rounded-full mx-auto border-4 border-white/80 dark:border-neutral-800/80 shadow-soft-lg backdrop-blur-sm"
                   />
                 </div>
-                
+
                 {/* Quick Stats */}
                 <div className="card-modern p-6 shadow-soft hover:shadow-soft-lg transition-all duration-300">
                   <h3 className="font-display font-semibold text-xl mb-6 text-gradient-accent">
@@ -106,10 +106,10 @@ export default function About() {
                   >
                     Get In Touch
                   </CTAButton>
-                  <ContactButton 
-                    type="linkedin" 
-                    value="https://linkedin.com/in/stevengonzalez" 
-                    variant="outline" 
+                  <ContactButton
+                    type="linkedin"
+                    value="https://linkedin.com/in/stevengonzalez"
+                    variant="outline"
                     size="lg"
                     className="btn-secondary-modern"
                   />
@@ -125,24 +125,25 @@ export default function About() {
               <h2 id="professional-summary-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 Professional Summary
               </h2>
-              
+
               <div className="prose-custom max-w-none space-y-6">
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  I&apos;m a <strong>Senior Full-Stack Engineer</strong> with over 10 years of experience building scalable, 
-                  high-performance web applications. My expertise spans the entire technology stack, from database design 
+                  I&apos;m a <strong>Senior Full-Stack Engineer</strong> with over 10 years of experience building scalable,
+                  high-performance web applications. My expertise spans the entire technology stack, from database design
                   and server-side architecture to modern frontend frameworks and user experience optimization.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  Throughout my career, I&apos;ve specialized in <strong>PHP and TypeScript development</strong>, with deep 
-                  expertise in Laravel, React, and GraphQL. I&apos;ve successfully delivered complex projects for enterprises, 
-                  government agencies, and fast-growing startups, consistently focusing on code quality, performance, 
-                  and maintainability.
+                  Throughout my career, I&apos;ve specialized in <strong>PHP and TypeScript/GraphQL</strong>, with deep
+                  expertise in modern JavaScript frameworks <strong>(React, Angular, VueJS)</strong>, Node.js backend development <strong>(Express.js)</strong>,
+                  Python backend development <strong>(Flask, Django)</strong>, and cloud technologies <strong>(AWS, Docker, Kubernetes)</strong>. I&apos;ve
+                  successfully delivered projects for enterprises, government agencies, fast-growing startups, e-commerce, and technology companies, consistently focusing
+                  on code quality, performance, and user experience.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  As a technical leader, I&apos;ve guided development teams through challenging projects, established coding 
-                  standards, and mentored junior developers to help them grow in their careers. I believe in building 
+                  As a technical leader, I&apos;ve collaborated with cross-functional teams on challenging projects, contributed to
+                  technical architecture decisions, mentored junior developers, and helped establish best practices. I believe in building
                   solutions that not only meet today&apos;s requirements but can evolve and scale with future needs.
                 </p>
               </div>
@@ -157,37 +158,37 @@ export default function About() {
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      PHP & Laravel Architecture
+                      Database/API Design & GraphQL
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      TypeScript & React Development
+                      PHP & TypeScript/GraphQL
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      API Design & GraphQL
+                      React & Frontend Development
                     </li>
                   </ul>
                 </div>
-                
+
                 <div className="card-modern p-8 card-hover-subtle">
                   <h3 className="font-display font-semibold text-xl mb-6 text-gradient-accent">Leadership Areas</h3>
                   <ul className="space-y-3 text-neutral-700 dark:text-neutral-300">
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
-                      Technical Team Leadership
+                      Cross-functional Collaboration
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
-                      Developer Mentoring
+                      Code Review & Quality
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
-                      Architecture Planning
+                      Technical Problem Solving
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
-                      Process Optimization
+                      Agile Development
                     </li>
                   </ul>
                 </div>
@@ -199,25 +200,25 @@ export default function About() {
               <h2 id="personal-background-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 My Journey
               </h2>
-              
+
               <div className="prose-custom max-w-none space-y-6">
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  My passion for technology began early, but my professional journey started in earnest when I landed 
-                  my first development role at a digital agency in Phoenix. Working with small to medium businesses, 
-                  I quickly learned that great software isn&apos;t just about clean code—it&apos;s about understanding business 
+                  My passion for technology began early, but my professional journey started in earnest when I landed
+                  my first development role at a digital agency in Phoenix. Working with small to medium businesses,
+                  I quickly learned that great software isn&apos;t just about clean code—it&apos;s about understanding business
                   needs and delivering solutions that drive real value.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  Moving from agency work to startups and eventually enterprise environments, I&apos;ve had the privilege 
-                  of working across diverse industries—from e-commerce and retail to government and healthcare. Each 
-                  environment taught me something new about scalability, security, and the importance of building 
+                  Moving from agency work to startups and eventually enterprise environments, I&apos;ve had the privilege
+                  of working across diverse industries—from e-commerce and retail to government and healthcare. Each
+                  environment taught me something new about scalability, security, and the importance of building
                   systems that can adapt to changing requirements.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  What drives me most is the opportunity to solve complex problems while helping others grow. Whether 
-                  I&apos;m architecting a new system, debugging a critical issue, or mentoring a junior developer, I approach 
+                  What drives me most is the opportunity to solve complex problems while helping others grow. Whether
+                  I&apos;m architecting a new system, debugging a critical issue, or mentoring a junior developer, I approach
                   each challenge with curiosity and a commitment to continuous learning.
                 </p>
               </div>
@@ -230,14 +231,14 @@ export default function About() {
                   <div>
                     <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Professional Focus</h4>
                     <p className="leading-relaxed">
-                      Currently focused on building modern web applications with React and Node.js, developing 
-                      scalable backend systems, and implementing cloud-native solutions for growing businesses.
+                      Currently focused on building modern web applications with React and PHP or Node.js, developing
+                      Python-based backend services, and implementing scalable solutions for fintech, e-commerce, and technology companies.
                     </p>
                   </div>
                   <div>
                     <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Core Values</h4>
                     <p className="leading-relaxed">
-                      I believe in quality over speed, collaboration over competition, and that the best solutions 
+                      I believe in quality over speed, collaboration over competition, and that the best solutions
                       come from truly understanding the problems we&apos;re trying to solve.
                     </p>
                   </div>
@@ -250,7 +251,7 @@ export default function About() {
               <h2 id="philosophy-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 Professional Philosophy
               </h2>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="text-center p-8 card-modern card-hover-subtle group">
                   <div className="w-16 h-16 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
@@ -263,7 +264,7 @@ export default function About() {
                     Building solutions that are maintainable, scalable, and reliable from day one.
                   </p>
                 </div>
-                
+
                 <div className="text-center p-8 card-modern card-hover-subtle group">
                   <div className="w-16 h-16 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/20 dark:to-success-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
                     <svg className="w-8 h-8 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -275,7 +276,7 @@ export default function About() {
                     Investing in team development and knowledge sharing for long-term success.
                   </p>
                 </div>
-                
+
                 <div className="text-center p-8 card-modern card-hover-subtle group">
                   <div className="w-16 h-16 bg-gradient-to-br from-accent-100 to-accent-200 dark:from-accent-900/20 dark:to-accent-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
                     <svg className="w-8 h-8 text-accent-600 dark:text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -298,7 +299,7 @@ export default function About() {
             Let&apos;s Build Something Great Together
           </h2>
           <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Whether you&apos;re looking for a senior engineer to lead your development team, architect your next system, 
+            Whether you&apos;re looking for a senior engineer to lead your development team, architect your next system,
             or deliver a critical project, I&apos;d love to hear about your challenges and explore how we can work together.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
