@@ -37,7 +37,7 @@ describe('Home Page', () => {
       // Check for technologies in hero section context
       const heroSection = screen.getByText('Senior Full-Stack Engineer').closest('section')
       expect(heroSection).toHaveTextContent('PHP')
-      expect(heroSection).toHaveTextContent('TypeScript')  
+      expect(heroSection).toHaveTextContent('TypeScript')
       expect(heroSection).toHaveTextContent('GraphQL')
     })
 
@@ -70,7 +70,7 @@ describe('Home Page', () => {
     it('displays LinkedIn contact button', () => {
       const linkedinButton = screen.getByRole('link', { name: /linkedin/i })
       expect(linkedinButton).toBeInTheDocument()
-      expect(linkedinButton).toHaveAttribute('href', 'https://linkedin.com/in/stevengonzalez')
+      expect(linkedinButton).toHaveAttribute('href', 'https://www.linkedin.com/in/steven-gonzalez-3999b78/')
     })
   })
 
@@ -127,8 +127,8 @@ describe('Home Page', () => {
       // Promenade POS project details
       expect(screen.getByText(/GraphQL APIs, Stripe reader integration/)).toBeInTheDocument()
       expect(screen.getByText('Enterprise')).toBeInTheDocument()
-      
-      // LexisNexis project details  
+
+      // LexisNexis project details
       expect(screen.getByText(/Government fraud detection system/)).toBeInTheDocument()
       expect(screen.getByText('Government')).toBeInTheDocument()
     })

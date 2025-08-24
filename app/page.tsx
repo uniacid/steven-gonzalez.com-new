@@ -111,7 +111,7 @@ export default function Home() {
                 />
                 <ContactButton
                   type="linkedin"
-                  value="https://linkedin.com/in/stevengonzalez"
+                  value="https://www.linkedin.com/in/steven-gonzalez-3999b78/"
                   variant="ghost"
                   size="lg"
                   className="interactive-hover px-8 py-4 text-lg font-semibold rounded-2xl"

@@ -23,7 +23,7 @@ describe('Footer Component', () => {
     it('includes LinkedIn profile link', () => {
       const linkedinLink = screen.getByRole('link', { name: /linkedin/i })
       expect(linkedinLink).toBeInTheDocument()
-      expect(linkedinLink).toHaveAttribute('href', 'https://linkedin.com/in/stevengonzalez')
+      expect(linkedinLink).toHaveAttribute('href', 'https://www.linkedin.com/in/steven-gonzalez-3999b78/')
       expect(linkedinLink).toHaveAttribute('target', '_blank')
       expect(linkedinLink).toHaveAttribute('rel', 'noopener noreferrer')
     })

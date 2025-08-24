@@ -108,7 +108,7 @@ export default function About() {
                   </CTAButton>
                   <ContactButton
                     type="linkedin"
-                    value="https://linkedin.com/in/stevengonzalez"
+                    value="https://www.linkedin.com/in/steven-gonzalez-3999b78/"
                     variant="outline"
                     size="lg"
                     className="btn-secondary-modern"

@@ -6,11 +6,11 @@ import Contact from '@/app/contact/page'
 jest.mock('next/image', () => ({
   __esModule: true,
   default: ({ src, alt, width, height, className, priority }: any) => (
-    <img 
-      src={src} 
-      alt={alt} 
-      width={width} 
-      height={height} 
+    <img
+      src={src}
+      alt={alt}
+      width={width}
+      height={height}
       className={className}
       data-priority={priority}
     />
@@ -49,7 +49,7 @@ describe('Contact Page', () => {
     it('includes LinkedIn profile link', () => {
       const linkedinLink = screen.getByRole('link', { name: /linkedin/i })
       expect(linkedinLink).toBeInTheDocument()
-      expect(linkedinLink).toHaveAttribute('href', 'https://linkedin.com/in/stevengonzalez')
+      expect(linkedinLink).toHaveAttribute('href', 'https://www.linkedin.com/in/steven-gonzalez-3999b78/')
     })
 
     it('provides phone contact option', () => {
@@ -69,7 +69,7 @@ describe('Contact Page', () => {
       const nameInput = screen.getByLabelText(/name/i)
       const emailInput = screen.getByLabelText(/email/i)
       const messageInput = screen.getByLabelText(/message/i)
-      
+
       expect(nameInput).toBeInTheDocument()
       expect(emailInput).toBeInTheDocument()
       expect(messageInput).toBeInTheDocument()
@@ -87,14 +87,14 @@ describe('Contact Page', () => {
 
     it('validates required fields before submission', async () => {
       const submitButton = screen.getByRole('button', { name: /send message/i })
-      
+
       fireEvent.click(submitButton)
-      
+
       await waitFor(() => {
         const nameError = screen.queryByText(/name is required/i)
         const emailError = screen.queryByText(/email is required/i)
         const messageError = screen.queryByText(/message is required/i)
-        
+
         expect(nameError || emailError || messageError).toBeInTheDocument()
       })
     })
@@ -111,7 +111,7 @@ describe('Contact Page', () => {
       const subjectSelect = screen.getByLabelText(/subject/i)
       const messageInput = screen.getByLabelText(/message/i)
       const submitButton = screen.getByRole('button', { name: /send message/i })
-      
+
       expect(nameInput).toBeInTheDocument()
       expect(emailInput).toBeInTheDocument()
       expect(subjectSelect).toBeInTheDocument()
@@ -168,8 +168,8 @@ describe('Contact Page', () => {
 
     it('provides clear call-to-action for each method', () => {
       const ctaButtons = screen.getAllByRole('link')
-      const contactCTAs = ctaButtons.filter(link => 
-        link.textContent?.includes('Email') || 
+      const contactCTAs = ctaButtons.filter(link =>
+        link.textContent?.includes('Email') ||
         link.textContent?.includes('LinkedIn') ||
         link.textContent?.includes('Call')
       )
@@ -203,7 +203,7 @@ describe('Contact Page', () => {
     it('includes visual hierarchy with headings', () => {
       const h1 = screen.queryByRole('heading', { level: 1 })
       const h2s = screen.queryAllByRole('heading', { level: 2 })
-      
+
       expect(h1).toBeInTheDocument()
       expect(h2s.length).toBeGreaterThan(0)
     })
@@ -248,7 +248,7 @@ describe('Contact Page', () => {
     it('has proper heading hierarchy', () => {
       const h1 = screen.queryByRole('heading', { level: 1 })
       const h2s = screen.queryAllByRole('heading', { level: 2 })
-      
+
       expect(h1).toBeInTheDocument()
       expect(h2s.length).toBeGreaterThan(0)
     })
@@ -257,7 +257,7 @@ describe('Contact Page', () => {
       const nameInput = screen.getByLabelText(/name/i)
       const emailInput = screen.getByLabelText(/email/i)
       const messageInput = screen.getByLabelText(/message/i)
-      
+
       expect(nameInput).toHaveAttribute('id')
       expect(emailInput).toHaveAttribute('id')
       expect(messageInput).toHaveAttribute('id')

@@ -169,7 +169,7 @@ export default function Contact() {
                       Connect professionally and view my complete career history.
                     </p>
                     <a
-                      href="https://linkedin.com/in/stevengonzalez"
+                      href="https://www.linkedin.com/in/steven-gonzalez-3999b78/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-semibold transition-colors text-lg"
@@ -194,7 +194,7 @@ export default function Contact() {
                       Explore my code samples and open source contributions.
                     </p>
                     <a
-                      href="https://github.com/stevengonzalez"
+                      href="https://github.com/uniacid"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-neutral-800 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 font-semibold transition-colors text-lg"
