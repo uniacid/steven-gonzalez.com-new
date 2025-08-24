@@ -1,6 +1,7 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import { CTAButton, ContactButton } from '@/components/CTAButton'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://steven-gonzalez.com'),
@@ -32,155 +33,160 @@ export const metadata: Metadata = {
 
 export default function About() {
   return (
-    <main className="py-12 px-8">
-      <div className="max-w-5xl mx-auto">
+    <div className="relative min-h-screen">
+      {/* Background Elements */}
+      <div className="absolute inset-0 mesh-gradient opacity-40" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.04),transparent_50%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(6,182,212,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_80%_70%,rgba(6,182,212,0.04),transparent_50%)]" />
+      
+      <main className="relative py-16 px-8">
+        <div className="max-w-6xl mx-auto">
         {/* Hero Section */}
-        <section className="text-center mb-16">
-          <h1 className="font-display font-bold tracking-tight text-4xl md:text-5xl lg:text-6xl mb-6 text-gray-900 dark:text-gray-100">
+        <section className="text-center mb-20 animate-fade-in-up">
+          <h1 className="font-display font-black tracking-tight text-5xl md:text-6xl lg:text-7xl xl:text-8xl mb-8 text-gradient-primary">
             About Steven Gonzalez
           </h1>
-          <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto rounded-full mb-6" />
-          <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl mx-auto">
+          <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
+          <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-4xl mx-auto font-light">
             Senior Full-Stack Engineer with over 10 years of experience building scalable web applications, 
             leading development teams, and mentoring the next generation of developers.
           </p>
         </section>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 lg:gap-20">
           {/* Professional Headshot */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-1 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             <div className="sticky top-8">
               <div className="text-center">
                 <div className="relative inline-block mb-6">
-                  <div className="absolute inset-0 bg-primary-500/10 rounded-full blur-3xl scale-110" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-500/20 via-accent-500/20 to-primary-500/20 rounded-full blur-3xl scale-125 animate-pulse-gentle" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-400/10 to-accent-400/10 rounded-full blur-2xl scale-110" />
                   <Image
                     src="/images/headshot.svg"
                     alt="Steven Gonzalez - Senior Full-Stack Engineer and Technology Leader"
-                    width={300}
-                    height={300}
+                    width={320}
+                    height={320}
                     priority
-                    className="relative rounded-full mx-auto border-4 border-white dark:border-gray-800 shadow-2xl"
+                    className="relative rounded-full mx-auto border-4 border-white/80 dark:border-neutral-800/80 shadow-soft-lg backdrop-blur-sm"
                   />
                 </div>
                 
                 {/* Quick Stats */}
-                <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-6 shadow-sm">
-                  <h3 className="font-display font-semibold text-lg mb-4 text-gray-900 dark:text-gray-100">
+                <div className="card-modern p-6 shadow-soft hover:shadow-soft-lg transition-all duration-300">
+                  <h3 className="font-display font-semibold text-xl mb-6 text-gradient-accent">
                     Professional Highlights
                   </h3>
-                  <div className="space-y-3 text-sm">
-                    <div className="flex items-center justify-between">
-                      <span className="text-gray-600 dark:text-gray-400">Experience</span>
-                      <span className="font-semibold text-primary-600 dark:text-primary-400">10+ Years</span>
+                  <div className="space-y-4 text-base">
+                    <div className="flex items-center justify-between p-3 bg-gradient-to-r from-primary-50/50 to-primary-100/30 dark:from-primary-900/10 dark:to-primary-800/10 rounded-xl">
+                      <span className="text-neutral-700 dark:text-neutral-300 font-medium">Experience</span>
+                      <span className="font-bold text-primary-600 dark:text-primary-400">10+ Years</span>
                     </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-gray-600 dark:text-gray-400">Projects Delivered</span>
-                      <span className="font-semibold text-success-600 dark:text-success-400">50+</span>
+                    <div className="flex items-center justify-between p-3 bg-gradient-to-r from-success-50/50 to-success-100/30 dark:from-success-900/10 dark:to-success-800/10 rounded-xl">
+                      <span className="text-neutral-700 dark:text-neutral-300 font-medium">Projects Delivered</span>
+                      <span className="font-bold text-success-600 dark:text-success-400">50+</span>
                     </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-gray-600 dark:text-gray-400">Team Members Led</span>
-                      <span className="font-semibold text-accent-600 dark:text-accent-400">25+</span>
+                    <div className="flex items-center justify-between p-3 bg-gradient-to-r from-accent-50/50 to-accent-100/30 dark:from-accent-900/10 dark:to-accent-800/10 rounded-xl">
+                      <span className="text-neutral-700 dark:text-neutral-300 font-medium">Team Members Led</span>
+                      <span className="font-bold text-accent-600 dark:text-accent-400">25+</span>
                     </div>
-                    <div className="flex items-center justify-between">
-                      <span className="text-gray-600 dark:text-gray-400">Primary Focus</span>
-                      <span className="font-semibold text-gray-900 dark:text-gray-100">Full-Stack</span>
+                    <div className="flex items-center justify-between p-3 bg-gradient-to-r from-neutral-50/50 to-neutral-100/30 dark:from-neutral-800/10 dark:to-neutral-700/10 rounded-xl">
+                      <span className="text-neutral-700 dark:text-neutral-300 font-medium">Primary Focus</span>
+                      <span className="font-bold text-neutral-900 dark:text-neutral-100">Full-Stack</span>
                     </div>
                   </div>
                 </div>
 
                 {/* Contact Quick Links */}
-                <div className="mt-6 flex flex-col gap-3">
-                  <a
+                <div className="mt-8 flex flex-col gap-4">
+                  <CTAButton
                     href="/contact"
-                    className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500 dark:bg-primary-500 dark:hover:bg-primary-600 h-11 px-6 transform hover:scale-105 transition-transform duration-200"
+                    variant="primary"
+                    size="lg"
+                    className="btn-primary-modern"
                   >
                     Get In Touch
-                  </a>
-                  <a
-                    href="https://linkedin.com/in/stevengonzalez"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md border border-gray-300 bg-transparent text-gray-700 hover:bg-gray-50 focus:ring-primary-500 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800 h-11 px-6 transform hover:scale-105 transition-transform duration-200"
-                  >
-                    <svg className="mr-2 h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                    </svg>
-                    LinkedIn
-                  </a>
+                  </CTAButton>
+                  <ContactButton 
+                    type="linkedin" 
+                    value="https://linkedin.com/in/stevengonzalez" 
+                    variant="outline" 
+                    size="lg"
+                    className="btn-secondary-modern"
+                  />
                 </div>
               </div>
             </div>
           </div>
 
           {/* Content */}
-          <div className="lg:col-span-2 space-y-12">
+          <div className="lg:col-span-2 space-y-16 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
             {/* Professional Summary */}
             <section data-testid="professional-summary" className="space-y-6" role="region" aria-labelledby="professional-summary-heading">
-              <h2 id="professional-summary-heading" className="font-display font-semibold text-2xl lg:text-3xl text-gray-900 dark:text-gray-100 mb-6">
+              <h2 id="professional-summary-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 Professional Summary
               </h2>
               
-              <div className="prose prose-lg dark:prose-invert max-w-none">
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+              <div className="prose-custom max-w-none space-y-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   I&apos;m a <strong>Senior Full-Stack Engineer</strong> with over 10 years of experience building scalable, 
                   high-performance web applications. My expertise spans the entire technology stack, from database design 
                   and server-side architecture to modern frontend frameworks and user experience optimization.
                 </p>
 
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   Throughout my career, I&apos;ve specialized in <strong>PHP and TypeScript development</strong>, with deep 
                   expertise in Laravel, React, and GraphQL. I&apos;ve successfully delivered complex projects for enterprises, 
                   government agencies, and fast-growing startups, consistently focusing on code quality, performance, 
                   and maintainability.
                 </p>
 
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   As a technical leader, I&apos;ve guided development teams through challenging projects, established coding 
                   standards, and mentored junior developers to help them grow in their careers. I believe in building 
                   solutions that not only meet today&apos;s requirements but can evolve and scale with future needs.
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-                <div className="bg-gray-50 dark:bg-gray-800/50 rounded-xl p-6">
-                  <h3 className="font-semibold text-lg mb-3 text-gray-900 dark:text-gray-100">Core Expertise</h3>
-                  <ul className="space-y-2 text-gray-700 dark:text-gray-300">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div className="card-modern p-8 card-hover-subtle">
+                  <h3 className="font-display font-semibold text-xl mb-6 text-gradient-accent">Core Expertise</h3>
+                  <ul className="space-y-3 text-neutral-700 dark:text-neutral-300">
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
                       Full-Stack Web Development
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
                       PHP & Laravel Architecture
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
                       TypeScript & React Development
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-primary-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
                       API Design & GraphQL
                     </li>
                   </ul>
                 </div>
                 
-                <div className="bg-gray-50 dark:bg-gray-800/50 rounded-xl p-6">
-                  <h3 className="font-semibold text-lg mb-3 text-gray-900 dark:text-gray-100">Leadership Areas</h3>
-                  <ul className="space-y-2 text-gray-700 dark:text-gray-300">
+                <div className="card-modern p-8 card-hover-subtle">
+                  <h3 className="font-display font-semibold text-xl mb-6 text-gradient-accent">Leadership Areas</h3>
+                  <ul className="space-y-3 text-neutral-700 dark:text-neutral-300">
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-success-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
                       Technical Team Leadership
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-success-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
                       Developer Mentoring
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-success-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
                       Architecture Planning
                     </li>
                     <li className="flex items-center">
-                      <span className="w-2 h-2 bg-success-500 rounded-full mr-3"></span>
+                      <span className="w-3 h-3 bg-gradient-to-r from-success-500 to-success-600 rounded-full mr-4 shadow-glow"></span>
                       Process Optimization
                     </li>
                   </ul>
@@ -190,47 +196,47 @@ export default function About() {
 
             {/* Personal Background */}
             <section data-testid="personal-background" className="space-y-6" role="region" aria-labelledby="personal-background-heading">
-              <h2 id="personal-background-heading" className="font-display font-semibold text-2xl lg:text-3xl text-gray-900 dark:text-gray-100 mb-6">
+              <h2 id="personal-background-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 My Journey
               </h2>
               
-              <div className="prose prose-lg dark:prose-invert max-w-none">
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+              <div className="prose-custom max-w-none space-y-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   My passion for technology began early, but my professional journey started in earnest when I landed 
                   my first development role at a digital agency in Phoenix. Working with small to medium businesses, 
                   I quickly learned that great software isn&apos;t just about clean code—it&apos;s about understanding business 
                   needs and delivering solutions that drive real value.
                 </p>
 
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   Moving from agency work to startups and eventually enterprise environments, I&apos;ve had the privilege 
                   of working across diverse industries—from e-commerce and retail to government and healthcare. Each 
                   environment taught me something new about scalability, security, and the importance of building 
                   systems that can adapt to changing requirements.
                 </p>
 
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
+                <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
                   What drives me most is the opportunity to solve complex problems while helping others grow. Whether 
                   I&apos;m architecting a new system, debugging a critical issue, or mentoring a junior developer, I approach 
                   each challenge with curiosity and a commitment to continuous learning.
                 </p>
               </div>
 
-              <div className="bg-gradient-to-r from-primary-50 to-accent-50 dark:from-primary-900/20 dark:to-accent-900/20 rounded-xl p-6 border border-primary-200 dark:border-primary-800">
-                <h3 className="font-semibold text-lg mb-4 text-gray-900 dark:text-gray-100">
+              <div className="bg-gradient-to-r from-primary-50/80 to-accent-50/80 dark:from-primary-900/20 dark:to-accent-900/20 rounded-2xl p-8 border border-primary-200/50 dark:border-primary-800/30 shadow-soft">
+                <h3 className="font-display font-semibold text-xl mb-6 text-gradient-primary">
                   Current Focus & Values
                 </h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700 dark:text-gray-300">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-neutral-700 dark:text-neutral-300">
                   <div>
-                    <h4 className="font-medium mb-2 text-gray-900 dark:text-gray-100">Professional Focus</h4>
-                    <p className="text-sm leading-relaxed">
+                    <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Professional Focus</h4>
+                    <p className="leading-relaxed">
                       Currently working on high-performance POS and checkout systems, focusing on reliability, 
                       scalability, and user experience in mission-critical applications.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-medium mb-2 text-gray-900 dark:text-gray-100">Core Values</h4>
-                    <p className="text-sm leading-relaxed">
+                    <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Core Values</h4>
+                    <p className="leading-relaxed">
                       I believe in quality over speed, collaboration over competition, and that the best solutions 
                       come from truly understanding the problems we&apos;re trying to solve.
                     </p>
@@ -241,43 +247,43 @@ export default function About() {
 
             {/* Professional Philosophy */}
             <section className="space-y-6" role="region" aria-labelledby="philosophy-heading">
-              <h2 id="philosophy-heading" className="font-display font-semibold text-2xl lg:text-3xl text-gray-900 dark:text-gray-100 mb-6">
+              <h2 id="philosophy-heading" className="font-display font-bold text-3xl lg:text-4xl xl:text-5xl text-gradient-primary mb-8">
                 Professional Philosophy
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
-                  <div className="w-12 h-12 bg-primary-100 dark:bg-primary-900/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="text-center p-8 card-modern card-hover-subtle group">
+                  <div className="w-16 h-16 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
+                    <svg className="w-8 h-8 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                   </div>
-                  <h3 className="font-semibold text-lg mb-2 text-gray-900 dark:text-gray-100">Quality First</h3>
-                  <p className="text-gray-600 dark:text-gray-400 text-sm">
+                  <h3 className="font-display font-semibold text-xl mb-4 text-neutral-900 dark:text-neutral-100">Quality First</h3>
+                  <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed">
                     Building solutions that are maintainable, scalable, and reliable from day one.
                   </p>
                 </div>
                 
-                <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
-                  <div className="w-12 h-12 bg-success-100 dark:bg-success-900/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-6 h-6 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="text-center p-8 card-modern card-hover-subtle group">
+                  <div className="w-16 h-16 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/20 dark:to-success-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
+                    <svg className="w-8 h-8 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z" />
                     </svg>
                   </div>
-                  <h3 className="font-semibold text-lg mb-2 text-gray-900 dark:text-gray-100">Team Growth</h3>
-                  <p className="text-gray-600 dark:text-gray-400 text-sm">
+                  <h3 className="font-display font-semibold text-xl mb-4 text-neutral-900 dark:text-neutral-100">Team Growth</h3>
+                  <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed">
                     Investing in team development and knowledge sharing for long-term success.
                   </p>
                 </div>
                 
-                <div className="text-center p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-shadow">
-                  <div className="w-12 h-12 bg-accent-100 dark:bg-accent-900/20 rounded-xl flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-6 h-6 text-accent-600 dark:text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="text-center p-8 card-modern card-hover-subtle group">
+                  <div className="w-16 h-16 bg-gradient-to-br from-accent-100 to-accent-200 dark:from-accent-900/20 dark:to-accent-800/20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-soft group-hover:shadow-glow transition-all duration-300">
+                    <svg className="w-8 h-8 text-accent-600 dark:text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                     </svg>
                   </div>
-                  <h3 className="font-semibold text-lg mb-2 text-gray-900 dark:text-gray-100">Innovation</h3>
-                  <p className="text-gray-600 dark:text-gray-400 text-sm">
+                  <h3 className="font-display font-semibold text-xl mb-4 text-neutral-900 dark:text-neutral-100">Innovation</h3>
+                  <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed">
                     Staying current with technology while making thoughtful choices about adoption.
                   </p>
                 </div>
@@ -287,30 +293,35 @@ export default function About() {
         </div>
 
         {/* Call to Action */}
-        <section className="text-center mt-16 pt-12 border-t border-gray-200 dark:border-gray-700">
-          <h2 className="font-display font-semibold text-2xl mb-4 text-gray-900 dark:text-gray-100">
+        <section className="text-center mt-24 pt-16 border-t border-neutral-200/50 dark:border-neutral-700/50 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+          <h2 className="font-display font-bold text-3xl lg:text-4xl mb-6 text-gradient-primary">
             Let&apos;s Build Something Great Together
           </h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
+          <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 mb-12 max-w-3xl mx-auto leading-relaxed">
             Whether you&apos;re looking for a senior engineer to lead your development team, architect your next system, 
             or deliver a critical project, I&apos;d love to hear about your challenges and explore how we can work together.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <CTAButton
               href="/contact"
-              className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500 dark:bg-primary-500 dark:hover:bg-primary-600 h-12 px-6 text-lg transform hover:scale-105 transition-transform duration-200"
+              variant="primary"
+              size="lg"
+              className="btn-primary-modern px-8 py-4 text-lg font-semibold"
             >
               Start a Conversation
-            </a>
-            <a
+            </CTAButton>
+            <CTAButton
               href="/experience"
-              className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md border border-gray-300 bg-transparent text-gray-700 hover:bg-gray-50 focus:ring-primary-500 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800 h-12 px-6 text-lg transform hover:scale-105 transition-transform duration-200"
+              variant="outline"
+              size="lg"
+              className="btn-secondary-modern px-8 py-4 text-lg font-semibold"
             >
               View My Experience
-            </a>
+            </CTAButton>
           </div>
         </section>
-      </div>
-    </main>
+        </div>
+      </main>
+    </div>
   )
 }

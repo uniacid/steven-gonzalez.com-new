@@ -1,5 +1,7 @@
 import React from 'react'
 import type { Metadata } from 'next'
+import { CTAButton, DownloadButton } from '@/components/CTAButton'
+import { SkillBadge } from '@/components/SkillBadge'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://steven-gonzalez.com'),
@@ -41,44 +43,44 @@ interface TimelineItemProps {
 
 function TimelineItem({ role, company, dateRange, location, description, technologies, achievements }: TimelineItemProps) {
   return (
-    <div className="relative" data-testid="timeline-item">
+    <div className="relative group" data-testid="timeline-item">
       {/* Timeline connector line */}
       <div 
-        className="absolute left-6 top-12 bottom-0 w-0.5 bg-primary-200 dark:bg-primary-800" 
+        className="absolute left-6 top-16 bottom-0 w-0.5 bg-gradient-to-b from-primary-300 to-primary-200 dark:from-primary-700 dark:to-primary-800" 
         data-testid="timeline-connector"
         aria-hidden="true"
       />
       
       {/* Timeline marker */}
       <div 
-        className="absolute left-4 top-8 w-4 h-4 bg-primary-500 rounded-full border-4 border-white dark:border-gray-900 shadow-lg z-10" 
+        className="absolute left-4 top-12 w-5 h-5 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full border-4 border-white dark:border-neutral-900 shadow-glow z-10 group-hover:scale-110 transition-transform duration-300" 
         data-testid="timeline-marker"
         aria-hidden="true"
       />
       
       {/* Content */}
-      <div className="ml-16 pb-12">
-        <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-6 shadow-sm hover:shadow-md transition-shadow duration-200">
+      <div className="ml-20 pb-16">
+        <div className="card-modern p-8 shadow-soft hover:shadow-soft-lg transition-all duration-500 card-hover-subtle">
           {/* Header */}
-          <div className="mb-4">
-            <h3 className="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-1">
+          <div className="mb-6">
+            <h3 className="font-display font-bold text-2xl lg:text-3xl text-gradient-primary mb-2">
               {role}
             </h3>
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between text-gray-600 dark:text-gray-400 text-sm">
-              <span className="font-medium">{company}</span>
-              <span className="text-xs sm:text-sm">{location}</span>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between text-neutral-600 dark:text-neutral-400 text-base mb-3">
+              <span className="font-semibold text-lg">{company}</span>
+              <span className="text-sm">{location}</span>
             </div>
-            <span className="inline-block mt-2 text-sm font-medium text-primary-600 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/20 px-3 py-1 rounded-full">
+            <span className="inline-block text-base font-semibold text-primary-700 dark:text-primary-300 bg-gradient-to-r from-primary-50 to-primary-100 dark:from-primary-900/20 dark:to-primary-800/20 px-4 py-2 rounded-2xl shadow-soft border border-primary-200/50 dark:border-primary-800/30">
               {dateRange}
             </span>
           </div>
           
           {/* Description */}
-          <div className="mb-4">
-            <ul className="space-y-2 text-gray-700 dark:text-gray-300">
+          <div className="mb-6">
+            <ul className="space-y-3 text-neutral-700 dark:text-neutral-300 text-base">
               {description.map((item, index) => (
                 <li key={index} className="flex items-start">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 bg-primary-500 rounded-full mt-2 mr-3" aria-hidden="true" />
+                  <span className="flex-shrink-0 w-2 h-2 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mt-2.5 mr-4 shadow-glow" aria-hidden="true" />
                   <span className="leading-relaxed">{item}</span>
                 </li>
               ))}
@@ -87,12 +89,12 @@ function TimelineItem({ role, company, dateRange, location, description, technol
           
           {/* Achievements */}
           {achievements && achievements.length > 0 && (
-            <div className="mb-4">
-              <h4 className="font-medium text-gray-900 dark:text-gray-100 mb-2 text-sm">Key Achievements</h4>
-              <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
+            <div className="mb-6">
+              <h4 className="font-semibold text-neutral-900 dark:text-neutral-100 mb-3 text-base">Key Achievements</h4>
+              <ul className="space-y-2 text-neutral-600 dark:text-neutral-400">
                 {achievements.map((achievement, index) => (
                   <li key={index} className="flex items-start">
-                    <span className="flex-shrink-0 text-success-500 mr-2" aria-hidden="true">✓</span>
+                    <span className="flex-shrink-0 text-success-500 mr-3 text-lg" aria-hidden="true">✓</span>
                     <span>{achievement}</span>
                   </li>
                 ))}
@@ -101,15 +103,14 @@ function TimelineItem({ role, company, dateRange, location, description, technol
           )}
           
           {/* Technologies */}
-          <div className="border-t border-gray-100 dark:border-gray-700 pt-4">
-            <div className="flex flex-wrap gap-2">
+          <div className="border-t border-neutral-100 dark:border-neutral-700 pt-6">
+            <div className="flex flex-wrap gap-3">
               {technologies.map((tech, index) => (
-                <span 
+                <SkillBadge
                   key={index}
-                  className="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-medium bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300"
-                >
-                  {tech}
-                </span>
+                  skill={tech}
+                  level="secondary"
+                />
               ))}
             </div>
           </div>
@@ -214,31 +215,37 @@ const experienceData: TimelineItemProps[] = [
 
 export default function Experience() {
   return (
-    <main className="py-12 px-8">
-      <div className="max-w-4xl mx-auto">
+    <div className="relative min-h-screen">
+      {/* Background Elements */}
+      <div className="absolute inset-0 mesh-gradient opacity-40" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_25%,rgba(59,130,246,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_25%_25%,rgba(59,130,246,0.04),transparent_50%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_75%,rgba(6,182,212,0.08),transparent_50%)] dark:bg-[radial-gradient(circle_at_75%_75%,rgba(6,182,212,0.04),transparent_50%)]" />
+      
+      <main className="relative py-16 px-8">
+        <div className="max-w-5xl mx-auto">
         {/* Page Header */}
-        <section className="text-center mb-16">
-          <h1 className="font-display font-bold tracking-tight text-4xl md:text-5xl lg:text-6xl mb-6 text-gray-900 dark:text-gray-100">
+        <section className="text-center mb-20 animate-fade-in-up">
+          <h1 className="font-display font-black tracking-tight text-5xl md:text-6xl lg:text-7xl xl:text-8xl mb-8 text-gradient-primary">
             Professional Experience
           </h1>
-          <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto rounded-full mb-6" />
-          <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl mx-auto">
+          <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
+          <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-4xl mx-auto font-light">
             Over 10 years of full-stack development experience, from startup environments to enterprise-scale systems. 
             Specialized in building reliable, high-performance web applications while leading teams and mentoring developers.
           </p>
         </section>
 
         {/* Timeline */}
-        <section className="relative">
+        <section className="relative animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
           <h2 className="sr-only">Career Timeline</h2>
           <div 
-            className="space-y-0 md:space-y-2 lg:space-y-1" 
+            className="space-y-4" 
             data-testid="experience-timeline"
             role="list"
             aria-label="Professional experience timeline"
           >
             {experienceData.map((item, index) => (
-              <div key={index} role="listitem">
+              <div key={index} role="listitem" className="stagger-animation" style={{ animationDelay: `${0.4 + index * 0.1}s` }}>
                 <TimelineItem {...item} />
               </div>
             ))}
@@ -246,12 +253,12 @@ export default function Experience() {
             {/* Timeline end marker */}
             <div className="relative">
               <div 
-                className="absolute left-4 top-0 w-4 h-4 bg-gray-300 dark:bg-gray-600 rounded-full border-4 border-white dark:border-gray-900 shadow-lg" 
+                className="absolute left-4 top-0 w-4 h-4 bg-gradient-to-r from-neutral-300 to-neutral-400 dark:from-neutral-600 dark:to-neutral-500 rounded-full border-4 border-white dark:border-neutral-900 shadow-soft" 
                 aria-hidden="true"
               />
               <div className="ml-16">
-                <div className="text-center py-8">
-                  <span className="inline-block text-sm font-medium text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 px-4 py-2 rounded-full">
+                <div className="text-center py-12">
+                  <span className="inline-block text-base font-semibold text-neutral-500 dark:text-neutral-400 bg-gradient-to-r from-neutral-100 to-neutral-200 dark:from-neutral-800 dark:to-neutral-700 px-6 py-3 rounded-2xl shadow-soft">
                     Career Journey Continues...
                   </span>
                 </div>
@@ -261,31 +268,33 @@ export default function Experience() {
         </section>
 
         {/* Call to Action */}
-        <section className="text-center mt-16 pt-8 border-t border-gray-200 dark:border-gray-700">
-          <p className="text-gray-600 dark:text-gray-400 mb-6">
+        <section className="text-center mt-24 pt-16 border-t border-neutral-200/50 dark:border-neutral-700/50 animate-fade-in-up" style={{ animationDelay: '0.8s' }}>
+          <h2 className="font-display font-bold text-3xl lg:text-4xl mb-6 text-gradient-primary">
+            Ready to Work Together?
+          </h2>
+          <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 mb-12 max-w-3xl mx-auto leading-relaxed">
             Interested in working together or learning more about my experience?
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <CTAButton
               href="/contact"
-              className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500 dark:bg-primary-500 dark:hover:bg-primary-600 h-12 px-6 text-lg transform hover:scale-105 transition-transform duration-200"
+              variant="primary"
+              size="lg"
+              className="btn-primary-modern px-8 py-4 text-lg font-semibold"
             >
               Get In Touch
-            </a>
-            <a
-              href="/steven-gonzalez-resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer" 
-              className="inline-flex items-center justify-center font-medium focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md border border-gray-300 bg-transparent text-gray-700 hover:bg-gray-50 focus:ring-primary-500 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800 h-12 px-6 text-lg transform hover:scale-105 transition-transform duration-200"
-            >
-              <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-              </svg>
-              Download Resume
-            </a>
+            </CTAButton>
+            <DownloadButton 
+              href="/steven-gonzalez-resume.pdf" 
+              filename="Resume" 
+              variant="outline" 
+              size="lg"
+              className="btn-secondary-modern px-8 py-4 text-lg font-semibold"
+            />
           </div>
         </section>
-      </div>
-    </main>
+        </div>
+      </main>
+    </div>
   )
 }
