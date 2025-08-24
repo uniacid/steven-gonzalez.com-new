@@ -1,0 +1,8 @@
+node_modules
+.agent-os
+.claude
+.cursor
+.cursorrules
+.cursorrules.md
+.specstory
+.vscode
