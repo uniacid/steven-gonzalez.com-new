@@ -124,7 +124,7 @@ export function Footer() {
               <div className="flex items-center space-x-1 text-xs text-gray-400 dark:text-gray-600">
                 <span>Made with</span>
                 <span className="text-red-500">♥</span>
-                <span>in California</span>
+                <span>in Boca Raton, Florida</span>
               </div>
             </div>
           </div>

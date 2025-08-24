@@ -44,7 +44,7 @@ describe('Footer Component', () => {
     it('has social icons with proper accessibility', () => {
       const socialLinks = screen.getAllByTestId(/social-link/)
       expect(socialLinks.length).toBeGreaterThan(0)
-      
+
       socialLinks.forEach(link => {
         expect(link).toHaveAttribute('aria-label')
       })
@@ -76,7 +76,7 @@ describe('Footer Component', () => {
     })
 
     it('displays location information', () => {
-      const location = screen.getAllByText(/california.*remote/i)
+      const location = screen.getAllByText(/Florida.*remote/i)
       expect(location.length).toBeGreaterThan(0)
     })
   })
@@ -85,7 +85,7 @@ describe('Footer Component', () => {
     it('includes quick navigation links', () => {
       const aboutLink = screen.getByRole('link', { name: /about/i })
       const contactLink = screen.getByRole('link', { name: /contact/i })
-      
+
       expect(aboutLink).toBeInTheDocument()
       expect(contactLink).toBeInTheDocument()
     })
