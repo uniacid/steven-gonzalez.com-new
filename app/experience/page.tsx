@@ -2,11 +2,12 @@ import React from 'react'
 import type { Metadata } from 'next'
 import { CTAButton, DownloadButton } from '@/components/CTAButton'
 import { SkillBadge } from '@/components/SkillBadge'
+import { getExperiencesAsTimelineItems, getCareerDuration } from '@/lib/experience'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://steven-gonzalez.com'),
   title: 'Experience - Steven Gonzalez | Senior Full-Stack Engineer',
-  description: 'Professional experience timeline of Steven Gonzalez - 10+ years of full-stack development across fintech, e-commerce, and technology companies.',
+  description: 'Professional experience timeline of Steven Gonzalez - 18+ years of full-stack development across fintech, e-commerce, banking, and technology companies.',
   keywords: 'Steven Gonzalez Experience, Full-Stack Engineer Career, Angular Developer, React Developer, PHP Developer, Node.js Developer, Python Developer, Web Development',
   authors: [{ name: 'Steven Gonzalez' }],
   openGraph: {
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
     url: 'https://steven-gonzalez.com/experience',
     siteName: 'Steven Gonzalez Portfolio',
     title: 'Professional Experience - Steven Gonzalez',
-    description: '10+ years of full-stack development experience with expertise in Angular, React, PHP, Node.js, and Python.',
+    description: '18+ years of full-stack development experience with expertise in Angular, React, PHP, Node.js, Python, and modern web technologies.',
     images: [
       {
         url: '/images/headshot.svg',
@@ -120,82 +121,10 @@ function TimelineItem({ role, company, dateRange, location, description, technol
   )
 }
 
-const experienceData: TimelineItemProps[] = [
-  {
-    role: "Senior Full-Stack Developer",
-    company: "NBKC Bank",
-    dateRange: "2022 - Present",
-    location: "Remote",
-    description: [
-      "Developed and maintained React-based web applications for digital banking platform serving thousands of customers",
-      "Built robust Node.js APIs and microservices to support banking operations and customer management systems",
-      "Implemented secure authentication and authorization systems using modern security best practices",
-      "Collaborated with cross-functional teams including product managers, designers, and QA engineers"
-    ],
-    technologies: ["React", "Node.js", "TypeScript", "MongoDB", "Express.js", "AWS", "Docker", "Jest"],
-    achievements: [
-      "Improved application performance by 40% through code optimization and caching strategies",
-      "Successfully delivered 15+ feature releases with zero production incidents",
-      "Maintained 99.9% uptime across all managed applications"
-    ]
-  },
-  {
-    role: "Full-Stack Developer",
-    company: "NamePros",
-    dateRange: "2020 - 2022",
-    location: "Remote",
-    description: [
-      "Developed and maintained full-stack web applications using Angular, React, PHP, Node.js, and Python",
-      "Built RESTful APIs and integrated third-party services for domain marketplace platform",
-      "Implemented responsive user interfaces and optimized user experience across desktop and mobile",
-      "Participated in code reviews and contributed to technical documentation and best practices"
-    ],
-    technologies: ["Angular", "React", "Node.js", "Python", "PostgreSQL", "Express.js", "JavaScript", "HTML5", "CSS3"],
-    achievements: [
-      "Built 12+ successful web features from concept to production",
-      "Improved page load speeds by 50% through optimization techniques",
-      "Maintained 98% customer satisfaction rating across all projects"
-    ]
-  },
-  {
-    role: "Software Developer",
-    company: "Gemaire Distributors",
-    dateRange: "2018 - 2020",
-    location: "Doral, FL",
-    description: [
-      "Developed e-commerce web applications and B2B solutions using modern web technologies (PHP, MySQL, jQuery, Bootstrap, Linux)",
-      "Built custom integrations and automated workflows to improve business operations",
-      "Worked with databases and implemented data management solutions",
-      "Collaborated with business stakeholders to translate requirements into technical solutions"
-    ],
-    technologies: ["JavaScript", "PHP", "MySQL", "HTML5", "CSS3", "jQuery", "Bootstrap", "Linux", "Magento"],
-    achievements: [
-      "Contributed to 8 successful product launches reaching 5K+ users each",
-      "Reduced manual processing time by 60% through automation",
-      "Implemented monitoring and backup systems improving reliability"
-    ]
-  },
-  {
-    role: "Web Developer",
-    company: "Freelance / Various Clients",
-    dateRange: "2016 - 2018",
-    location: "South Florida",
-    description: [
-      "Built responsive websites and web applications for diverse client base including maritime, precious metals, and technology companies",
-      "Developed custom content management systems and e-commerce solutions",
-      "Provided ongoing maintenance and technical support for client websites",
-      "Learned and applied modern web development frameworks and emerging technologies"
-    ],
-    technologies: ["JavaScript", "PHP", "HTML5", "CSS3", "WordPress", "MySQL", "jQuery", "Bootstrap"],
-    achievements: [
-      "Successfully delivered 30+ client projects on time and within budget",
-      "Achieved 100% client retention rate during freelance period",
-      "Built long-term relationships with clients leading to ongoing partnerships"
-    ]
-  }
-]
 
 export default function Experience() {
+  const timelineItems = getExperiencesAsTimelineItems()
+  
   return (
     <div className="relative min-h-screen">
       {/* Background Elements */}
@@ -212,7 +141,7 @@ export default function Experience() {
           </h1>
           <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
           <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-4xl mx-auto font-light">
-            Over 8 years of full-stack development experience, from startup environments to enterprise-scale systems.
+            Over {getCareerDuration()} years of full-stack development experience, from startup environments to enterprise-scale systems.
             Specialized in building reliable, high-performance web applications using modern technologies.
           </p>
         </section>
@@ -226,7 +155,7 @@ export default function Experience() {
             role="list"
             aria-label="Professional experience timeline"
           >
-            {experienceData.map((item, index) => (
+            {timelineItems.map((item, index) => (
               <div key={index} role="listitem" className="stagger-animation" style={{ animationDelay: `${0.4 + index * 0.1}s` }}>
                 <TimelineItem {...item} />
               </div>
