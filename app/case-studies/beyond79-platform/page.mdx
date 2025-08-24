@@ -1,7 +1,9 @@
-export const metadata = {
-  title: 'Case Study: Beyond79 — API Modernization & Delivery Pipeline | Steven Gonzalez',
-  description: 'Multiple services lacked a consistent API contract and delivery pipeline, causing regressions and slow onboarding.',
-}
+import { generateCaseStudyPageMetadata } from '@/lib/case-study-metadata'
+import { CaseStudyStructuredData } from '@/lib/case-study-metadata'
+
+export const metadata = generateCaseStudyPageMetadata('beyond79-platform')
+
+<CaseStudyStructuredData slug="beyond79-platform" />
 
 <CaseMeta 
   title="Beyond79 — API Modernization & Delivery Pipeline"

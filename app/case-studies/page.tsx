@@ -3,18 +3,26 @@ import type { Metadata } from 'next'
 import { getCaseStudies, getFeaturedCaseStudies } from '@/lib/case-studies'
 import { CaseStudyCard } from '@/components/CaseStudyCard'
 import { CaseStudiesSearch } from '@/components/CaseStudiesSearch'
+import { generateCaseStudiesIndexMetadata, generateWebsiteStructuredData } from '@/lib/metadata'
 import Link from 'next/link'
 
 export default function CaseStudiesPage() {
   const allCaseStudies = getCaseStudies()
   const featuredCaseStudies = getFeaturedCaseStudies()
 
-  const structuredData = {
+  // Enhanced structured data
+  const websiteData = generateWebsiteStructuredData()
+  const collectionData = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Case Studies',
     description: 'Real-world engineering solutions and technical leadership experience from Steven Gonzalez',
     url: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://steven-gonzalez.com'}/case-studies`,
+    author: {
+      '@type': 'Person',
+      name: 'Steven Gonzalez',
+      url: process.env.NEXT_PUBLIC_SITE_URL || 'https://steven-gonzalez.com'
+    },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: allCaseStudies.length,
@@ -27,12 +35,31 @@ export default function CaseStudiesPage() {
           description: caseStudy.problem,
           url: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://steven-gonzalez.com'}/case-studies/${caseStudy.slug}`,
           datePublished: `${caseStudy.dateRange.split('–')[0]}-01-01`,
+          keywords: caseStudy.stack.join(', '),
           author: {
             '@type': 'Person',
-            name: 'Steven Gonzalez'
+            name: 'Steven Gonzalez',
+            jobTitle: caseStudy.role
           }
         }
       }))
+    },
+    breadcrumb: {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: process.env.NEXT_PUBLIC_SITE_URL || 'https://steven-gonzalez.com'
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Case Studies',
+          item: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://steven-gonzalez.com'}/case-studies`
+        }
+      ]
     }
   }
 
@@ -41,7 +68,11 @@ export default function CaseStudiesPage() {
       {/* Structured Data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteData) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionData) }}
       />
 
       <div className="py-12">
@@ -114,15 +145,5 @@ export default function CaseStudiesPage() {
   )
 }
 
-// Metadata for the page  
-export const metadata: Metadata = {
-  title: 'Case Studies | Steven Gonzalez - Senior Full-Stack Engineer',
-  description: 'Explore real-world engineering solutions spanning PHP, JavaScript, cloud platforms, and technical leadership across B2B, government, and enterprise applications.',
-  keywords: 'case studies, software engineering, PHP, JavaScript, React, Angular, Node.js, technical leadership, enterprise applications, B2B solutions, government platforms',
-  openGraph: {
-    title: 'Case Studies | Steven Gonzalez - Senior Full-Stack Engineer',
-    description: 'Real-world engineering solutions and technical leadership experience across diverse technology stacks and industry verticals.',
-    type: 'website',
-    url: 'https://steven-gonzalez.com/case-studies'
-  }
-}
+// Dynamic metadata generation
+export const metadata = generateCaseStudiesIndexMetadata()

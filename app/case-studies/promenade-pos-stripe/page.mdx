@@ -1,7 +1,9 @@
-export const metadata = {
-  title: 'Case Study: Promenade POS API + Stripe Reader Integration | Steven Gonzalez',
-  description: "Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware (card readers, printers, barcode scanners) lacked reliable APIs.",
-}
+import { generateCaseStudyPageMetadata } from '@/lib/case-study-metadata'
+import { CaseStudyStructuredData } from '@/lib/case-study-metadata'
+
+export const metadata = generateCaseStudyPageMetadata('promenade-pos-stripe')
+
+<CaseStudyStructuredData slug="promenade-pos-stripe" />
 
 <CaseMeta 
   title="Promenade POS API + Stripe Reader Integration"

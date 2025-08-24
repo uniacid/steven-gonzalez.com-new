@@ -1,7 +1,9 @@
-export const metadata = {
-  title: 'Case Study: Gemaire — Reusable Magento B2B Modules | Steven Gonzalez',
-  description: "Gemaire's B2B storefront needed scalable, reusable Magento modules to streamline complex account pricing, inventory visibility, and order workflows across multiple customer segments.",
-}
+import { generateCaseStudyPageMetadata } from '@/lib/case-study-metadata'
+import { CaseStudyStructuredData } from '@/lib/case-study-metadata'
+
+export const metadata = generateCaseStudyPageMetadata('gemaire-b2b')
+
+<CaseStudyStructuredData slug="gemaire-b2b" />
 
 <CaseMeta 
   title="Gemaire — Reusable Magento B2B Modules"
