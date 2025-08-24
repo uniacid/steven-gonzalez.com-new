@@ -255,6 +255,68 @@ export default function Home() {
                           {caseStudy.dateRange}
                         </p>
                       </div>
+                    </div>
+                  </div>
+
+                  {/* Title and Description */}
+                  <div className="mb-8">
+                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl xl:text-4xl mb-4 text-gradient-primary group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                      {caseStudy.title.replace(' — ', ' - ')}
+                    </h3>
+                    <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6">
+                      {shortDescription}
+                    </p>
+                    <div className="flex items-center gap-3 text-base text-neutral-500 dark:text-neutral-500">
+                      <svg className="w-5 h-5 text-accent-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                      </svg>
+                      <span className="font-medium">{caseStudy.role}</span>
+                      <span className="text-neutral-400">•</span>
+                      <span className="font-medium">{caseStudy.team}</span>
+                    </div>
+                  </div>
+
+                  {/* Technology Stack */}
+                  <div className="mb-8">
+                    <h4 className="text-base font-semibold mb-4 text-neutral-700 dark:text-neutral-300 flex items-center gap-2">
+                      <svg className="w-4 h-4 text-success-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                      </svg>
+                      Technology Stack
+                    </h4>
+                    <div className="flex flex-wrap gap-3">
+                      {caseStudy.stack.slice(0, 4).map(tech => (
+                        <SkillBadge key={tech} skill={tech} level="secondary" />
+                      ))}
+                      {caseStudy.stack.length > 4 && (
+                        <span className="inline-flex items-center px-4 py-2 rounded-2xl text-sm font-medium bg-gradient-to-r from-neutral-100 to-neutral-200 text-neutral-600 dark:from-neutral-800 dark:to-neutral-700 dark:text-neutral-400 shadow-soft">
+                          +{caseStudy.stack.length - 4} more
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Call to Action */}
+                  <div className="pt-6 border-t border-neutral-100 dark:border-neutral-700">
+                    <CTAButton
+                      href={`/case-studies/${caseStudy.slug}`}
+                      variant="primary"
+                      size="lg"
+                      className="btn-primary-modern w-full group-hover:shadow-glow"
+                    >
+                      <svg className="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                      </svg>
+                      View Case Study
+                      <span className="ml-2 transform group-hover:translate-x-1 transition-transform duration-300">
+                        →
+                      </span>
+                    </CTAButton>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
                   {/* Title and Description */}
                   <div className="mb-8">
                     <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl xl:text-4xl mb-4 text-gradient-primary group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
