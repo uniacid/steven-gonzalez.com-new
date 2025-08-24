@@ -157,12 +157,12 @@ export default function Home() {
                     Primary Stack
                   </h3>
                   <div className="flex flex-wrap justify-center gap-4 md:gap-6">
-                    <SkillBadge skill="PHP 8" level="primary" />
-                    <SkillBadge skill="TypeScript" level="primary" />
-                    <SkillBadge skill="GraphQL" level="primary" />
-                    <SkillBadge skill="Laravel" level="primary" />
                     <SkillBadge skill="React" level="primary" />
-                    <SkillBadge skill="Next.js" level="primary" />
+                    <SkillBadge skill="Node.js" level="primary" />
+                    <SkillBadge skill="Python" level="primary" />
+                    <SkillBadge skill="JavaScript" level="primary" />
+                    <SkillBadge skill="TypeScript" level="primary" />
+                    <SkillBadge skill="React" level="primary" />
                   </div>
                 </div>
                 
@@ -172,8 +172,10 @@ export default function Home() {
                     Additional Expertise
                   </h3>
                   <div className="flex flex-wrap justify-center gap-4 md:gap-6">
+                    <SkillBadge skill="PHP" level="secondary" />
+                    <SkillBadge skill="Laravel" level="secondary" />
                     <SkillBadge skill="Vue.js" level="secondary" />
-                    <SkillBadge skill="Angular" level="secondary" />
+                    <SkillBadge skill="Next.js" level="secondary" />
                     <SkillBadge skill="MySQL" level="secondary" />
                     <SkillBadge skill="PostgreSQL" level="secondary" />
                     <SkillBadge skill="Docker" level="secondary" />
