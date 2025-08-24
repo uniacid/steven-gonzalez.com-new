@@ -492,7 +492,7 @@ export default function Skills() {
         {/* Call to Action */}
         <section className="text-center mt-24 pt-16 border-t border-neutral-200/50 dark:border-neutral-700/50 animate-fade-in-up" style={{ animationDelay: '0.8s' }}>
           <h2 className="font-display font-bold text-3xl lg:text-4xl mb-6 text-gradient-primary">
-            Let's Discuss Your Project
+            Let&apos;s Discuss Your Project
           </h2>
           <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 mb-12 max-w-3xl mx-auto leading-relaxed">
             Looking for someone with these technical skills for your next project?

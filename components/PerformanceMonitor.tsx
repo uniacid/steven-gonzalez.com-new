@@ -126,7 +126,7 @@ function PerformanceDebugOverlay({ pageName }: { pageName: string }) {
             <div key={key} className="flex justify-between">
               <span className="uppercase">{key}:</span>
               <span className={getMetricColor(key, value as number)}>
-                {typeof value === 'number' ? Math.round(value) : value}
+                {typeof value === 'number' ? Math.round(value) : String(value)}
                 {key === 'cls' ? '' : 'ms'}
               </span>
             </div>
@@ -139,7 +139,7 @@ function PerformanceDebugOverlay({ pageName }: { pageName: string }) {
             <div key={key} className="flex justify-between">
               <span className="capitalize">{key.replace(/([A-Z])/g, ' $1')}:</span>
               <span className="text-blue-300">
-                {typeof value === 'number' ? Math.round(value) : value}ms
+                {typeof value === 'number' ? Math.round(value) : String(value)}ms
               </span>
             </div>
           ))}
@@ -281,7 +281,7 @@ export function PerformanceImage({
     onLoad?.(event)
   }
 
-  return <img {...props} onLoad={handleLoad} />
+  return <img {...props} onLoad={handleLoad} alt={props.alt || ''} />
 }
 
 // Performance budget checker component

@@ -1,13 +1,12 @@
 'use client'
 
 import { lazy, Suspense, useState, useRef, useEffect } from 'react'
-import { useIntersectionObserver } from '@/hooks/useIntersectionObserver'
 
 // Lazy-loaded component imports
-const TechnicalDetails = lazy(() => import('./case-study/TechnicalDetails').then(mod => ({ default: mod.TechnicalDetails })))
-const ProjectGallery = lazy(() => import('./case-study/ProjectGallery').then(mod => ({ default: mod.ProjectGallery })))
-const RelatedCaseStudies = lazy(() => import('./case-study/RelatedCaseStudies').then(mod => ({ default: mod.RelatedCaseStudies })))
-const ResultsShowcase = lazy(() => import('./case-study/ResultsShowcase').then(mod => ({ default: mod.ResultsShowcase })))
+const TechnicalDetails = lazy(() => import('./TechnicalDetails').then(mod => ({ default: mod.TechnicalDetails })))
+const ProjectGallery = lazy(() => import('./ProjectGallery').then(mod => ({ default: mod.ProjectGallery })))
+const RelatedCaseStudies = lazy(() => import('./RelatedCaseStudies').then(mod => ({ default: mod.RelatedCaseStudies })))
+const ResultsShowcase = lazy(() => import('./ResultsShowcase').then(mod => ({ default: mod.ResultsShowcase })))
 
 // Loading skeleton components
 function TechnicalDetailsSkeleton() {
@@ -213,7 +212,11 @@ export function LazyTechnicalDetails({ caseStudy, className }: LazyTechnicalDeta
       rootMargin="200px"
     >
       <Suspense fallback={<TechnicalDetailsSkeleton />}>
-        <TechnicalDetails caseStudy={caseStudy} />
+        <TechnicalDetails 
+          architecture={`Built with ${caseStudy.stack?.join(', ')}`}
+          integrations={caseStudy.technologies?.backend}
+          className="space-y-6"
+        />
       </Suspense>
     </LazyComponentWrapper>
   )
@@ -237,7 +240,7 @@ export function LazyProjectGallery({ images, caseStudySlug, className }: LazyPro
       rootMargin="300px"
     >
       <Suspense fallback={<ProjectGallerySkeleton />}>
-        <ProjectGallery images={images} caseStudySlug={caseStudySlug} />
+        <ProjectGallery images={images} />
       </Suspense>
     </LazyComponentWrapper>
   )
@@ -264,7 +267,7 @@ export function LazyRelatedCaseStudies({ relatedStudies, currentSlug, className 
       rootMargin="400px"
     >
       <Suspense fallback={<RelatedCaseStudiesSkeleton />}>
-        <RelatedCaseStudies relatedStudies={relatedStudies} currentSlug={currentSlug} />
+        <RelatedCaseStudies currentSlug={currentSlug} />
       </Suspense>
     </LazyComponentWrapper>
   )
@@ -291,7 +294,7 @@ export function LazyResultsShowcase({ results, className }: LazyResultsShowcaseP
       rootMargin="300px"
     >
       <Suspense fallback={<ResultsShowcaseSkeleton />}>
-        <ResultsShowcase results={results} />
+        <ResultsShowcase businessImpact={results.metrics?.map(m => ({ metric: m.label, value: m.value }))} />
       </Suspense>
     </LazyComponentWrapper>
   )
@@ -319,8 +322,8 @@ export function ProgressiveEnhancement({
     const canEnhance = 
       'IntersectionObserver' in window &&
       'requestIdleCallback' in window &&
-      navigator.connection?.effectiveType !== 'slow-2g' &&
-      !navigator.connection?.saveData
+      (navigator as any).connection?.effectiveType !== 'slow-2g' &&
+      !(navigator as any).connection?.saveData
     
     if (canEnhance && (!triggerCondition || triggerCondition())) {
       // Use requestIdleCallback to avoid blocking critical rendering
@@ -451,12 +454,12 @@ export function usePerformanceAwareLazyLoading() {
     // Check device capabilities and network conditions
     const isHighPerformanceDevice = 
       navigator.hardwareConcurrency > 2 &&
-      navigator.deviceMemory > 2
+      (navigator as any).deviceMemory > 2
     
     const isGoodConnection = 
-      !navigator.connection?.saveData &&
-      navigator.connection?.effectiveType !== 'slow-2g' &&
-      navigator.connection?.effectiveType !== '2g'
+      !(navigator as any).connection?.saveData &&
+      (navigator as any).connection?.effectiveType !== 'slow-2g' &&
+      (navigator as any).connection?.effectiveType !== '2g'
     
     const hasIdleTime = 'requestIdleCallback' in window
     

@@ -167,10 +167,10 @@ export function usePerformanceAwareIntersection<T extends Element = HTMLDivEleme
       const hasSufficientCores = navigator.hardwareConcurrency >= 4
 
       // Device memory (if available)
-      const hasSufficientMemory = !navigator.deviceMemory || navigator.deviceMemory >= 2
+      const hasSufficientMemory = !(navigator as any).deviceMemory || (navigator as any).deviceMemory >= 2
 
       // Connection quality
-      const connection = navigator.connection
+      const connection = (navigator as any).connection
       const hasGoodConnection = 
         !connection ||
         (!connection.saveData && 
@@ -193,11 +193,11 @@ export function usePerformanceAwareIntersection<T extends Element = HTMLDivEleme
     checkPerformanceCapability()
 
     // Listen for connection changes
-    if (navigator.connection) {
-      navigator.connection.addEventListener('change', checkPerformanceCapability)
+    if ((navigator as any).connection) {
+      (navigator as any).connection.addEventListener('change', checkPerformanceCapability)
       
       return () => {
-        navigator.connection?.removeEventListener('change', checkPerformanceCapability)
+        (navigator as any).connection?.removeEventListener('change', checkPerformanceCapability)
       }
     }
   }, [])

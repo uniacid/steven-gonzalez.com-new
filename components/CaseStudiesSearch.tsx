@@ -59,7 +59,7 @@ export function CaseStudiesSearch({ allCaseStudies }: CaseStudiesSearchProps) {
           {searchQuery && (
             <div className="mt-4 text-center">
               <p className="text-base text-neutral-600 dark:text-neutral-400 font-medium">
-                {filteredCaseStudies.length} result{filteredCaseStudies.length !== 1 ? 's' : ''} found for "{searchQuery}"
+                {filteredCaseStudies.length} result{filteredCaseStudies.length !== 1 ? 's' : ''} found for &quot;{searchQuery}&quot;
               </p>
             </div>
           )}

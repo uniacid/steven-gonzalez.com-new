@@ -385,4 +385,3 @@ export function getExperienceStats(): ExperienceStats {
   }
 }
 
-export type { Experience, TimelineItemProps, ExperienceStats }

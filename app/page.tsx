@@ -210,15 +210,15 @@ export default function Home() {
             {/* Enhanced Featured Case Studies Grid */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 max-w-7xl mx-auto">
               {featuredCaseStudies.map((caseStudy, index) => {
-                const getCategoryInfo = (caseStudy: typeof caseStudy) => {
-                  if (caseStudy.team.toLowerCase().includes('government')) {
+                const getCategoryInfo = (study: any) => {
+                  if (study.team.toLowerCase().includes('government')) {
                     return { 
                       label: 'Government', 
                       style: 'from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 border-accent-200 dark:border-accent-800/30',
                       icon: '🏛️'
                     }
                   }
-                  if (caseStudy.team.toLowerCase().includes('enterprise') || caseStudy.team.toLowerCase().includes('platform')) {
+                  if (study.team.toLowerCase().includes('enterprise') || study.team.toLowerCase().includes('platform')) {
                     return { 
                       label: 'Enterprise', 
                       style: 'from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 border-success-200 dark:border-success-800/30',
