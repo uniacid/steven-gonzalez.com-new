@@ -8,29 +8,29 @@ export default function Home() {
     <div className="py-12 px-8">
       <div className="max-w-7xl mx-auto">
         {/* Hero Section */}
-        <div className="text-center mb-12">
-          <div className="mb-6">
+        <section className="text-center mb-20">
+          <div className="mb-8">
             <Image
               src="/images/headshot.svg"
               alt="Steven Gonzalez"
               width={120}
               height={120}
-              className="rounded-full mx-auto mb-4"
+              className="rounded-full mx-auto mb-6 border-2 border-gray-200 dark:border-gray-700"
             />
           </div>
           
-          <h1 className="mb-4">
+          <h1 className="mb-6">
             Steven Gonzalez
           </h1>
-          <p className="text-xl text-muted-foreground mb-6 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-600 dark:text-gray-400 mb-6 max-w-2xl mx-auto">
             Senior Full-Stack Engineer — PHP • TypeScript • GraphQL
           </p>
-          <p className="text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-gray-600 dark:text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
             I build reliable checkout/POS systems, scale legacy stacks, and mentor teams to deliver 
             high-performance web applications with modern development practices.
           </p>
 
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4">
             <CTAButton href="/case-studies/test-mdx" variant="primary" size="lg">
               View Case Studies
             </CTAButton>
@@ -47,12 +47,12 @@ export default function Home() {
               size="lg"
             />
           </div>
-        </div>
+        </section>
 
         {/* Skills Preview */}
-        <div className="mb-12">
-          <h2 className="text-center mb-6">Core Technologies</h2>
-          <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+        <section className="mb-16">
+          <h2 className="text-center mb-8">Core Technologies</h2>
+          <div className="flex flex-wrap justify-center gap-2 max-w-4xl mx-auto">
             <SkillBadge skill="PHP 8" level="primary" />
             <SkillBadge skill="TypeScript" level="primary" />
             <SkillBadge skill="GraphQL" level="primary" />
@@ -66,7 +66,7 @@ export default function Home() {
             <SkillBadge skill="Docker" level="secondary" />
             <SkillBadge skill="AWS" level="secondary" />
           </div>
-        </div>
+        </section>
 
         {/* Progress Card */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">

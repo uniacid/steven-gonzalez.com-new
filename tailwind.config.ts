@@ -13,15 +13,8 @@ export default {
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
         display: ['var(--font-space-grotesk)', 'system-ui', 'sans-serif'],
       },
-      colors: {
-        background: 'hsl(var(--background))',
-        foreground: 'hsl(var(--foreground))',
-        muted: 'hsl(var(--muted))',
-        'muted-foreground': 'hsl(var(--muted-foreground))',
-        accent: 'hsl(var(--accent))',
-        'accent-foreground': 'hsl(var(--accent-foreground))',
-        border: 'hsl(var(--border))',
-      },
+      // Removed custom color properties that were causing conflicts
+      // Using standard Tailwind gray scale instead
       spacing: {
         '18': '4.5rem',
         '88': '22rem',

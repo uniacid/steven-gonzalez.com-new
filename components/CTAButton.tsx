@@ -20,13 +20,13 @@ export function CTAButton({
   className = '',
   ...props 
 }: CTAButtonProps) {
-  const baseClasses = 'inline-flex items-center justify-center font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md'
+  const baseClasses = 'inline-flex items-center justify-center font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none rounded-md'
   
   const variantClasses = {
-    primary: 'bg-foreground text-background hover:bg-foreground/90',
-    secondary: 'bg-accent text-accent-foreground hover:bg-accent/80',
-    outline: 'border border-border bg-background hover:bg-accent hover:text-accent-foreground',
-    ghost: 'hover:bg-accent hover:text-accent-foreground'
+    primary: 'bg-gray-900 text-white hover:bg-gray-800 dark:bg-gray-100 dark:text-gray-900 dark:hover:bg-gray-200',
+    secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700',
+    outline: 'border border-gray-300 bg-transparent hover:bg-gray-50 dark:border-gray-600 dark:hover:bg-gray-800',
+    ghost: 'hover:bg-gray-100 dark:hover:bg-gray-800'
   }
 
   const sizeClasses = {
@@ -90,7 +90,7 @@ export function DownloadButton({ href, filename, ...props }: DownloadButtonProps
   )
 }
 
-interface ContactButtonProps extends Omit<CTAButtonProps, 'children' | 'href'> {
+interface ContactButtonProps extends Omit<CTAButtonProps, 'children' | 'href' | 'type'> {
   type: 'email' | 'phone' | 'linkedin'
   value: string
 }

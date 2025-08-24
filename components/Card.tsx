@@ -21,9 +21,9 @@ export function Card({
   }
 
   const variantClasses = {
-    default: 'bg-muted border border-border',
-    outlined: 'bg-background border border-border',
-    elevated: 'bg-background border border-border shadow-sm'
+    default: 'bg-gray-50 border border-gray-200 dark:bg-gray-900 dark:border-gray-800',
+    outlined: 'bg-white border border-gray-200 dark:bg-gray-900 dark:border-gray-800',
+    elevated: 'bg-white border border-gray-200 shadow-sm dark:bg-gray-900 dark:border-gray-800'
   }
 
   return (
@@ -73,7 +73,7 @@ interface CardFooterProps {
 
 export function CardFooter({ children, className = '' }: CardFooterProps) {
   return (
-    <div className={cn('mt-4 pt-4 border-t border-border', className)}>
+    <div className={cn('mt-4 pt-4 border-t border-gray-200 dark:border-gray-700', className)}>
       {children}
     </div>
   )
