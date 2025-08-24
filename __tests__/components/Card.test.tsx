@@ -10,8 +10,9 @@ describe('Card Components', () => {
       </Card>
     )
     
-    const card = screen.getByText('Card content').closest('div')
-    expect(card).toHaveClass('p-6', 'bg-muted', 'border', 'rounded-lg')
+    const cardContent = screen.getByText('Card content')
+    const card = cardContent.parentElement
+    expect(card).toHaveClass('p-6', 'bg-gray-50', 'border', 'rounded-lg', 'transition-colors')
   })
 
   it('renders Card with different variants', () => {
@@ -21,8 +22,9 @@ describe('Card Components', () => {
       </Card>
     )
     
-    let card = screen.getByText('Outlined card').closest('div')
-    expect(card).toHaveClass('bg-background', 'border')
+    let cardContent = screen.getByText('Outlined card')
+    let card = cardContent.parentElement
+    expect(card).toHaveClass('bg-white', 'border', 'rounded-lg')
 
     rerender(
       <Card variant="elevated">
@@ -30,8 +32,9 @@ describe('Card Components', () => {
       </Card>
     )
     
-    card = screen.getByText('Elevated card').closest('div')
-    expect(card).toHaveClass('bg-background', 'border', 'shadow-sm')
+    cardContent = screen.getByText('Elevated card')
+    card = cardContent.parentElement
+    expect(card).toHaveClass('bg-white', 'border', 'shadow-sm', 'rounded-lg')
   })
 
   it('renders CardHeader, CardContent, and CardFooter', () => {
