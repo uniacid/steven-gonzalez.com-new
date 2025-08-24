@@ -11,43 +11,43 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: 'nbkc-digital-banking',
-    title: 'NBKC Bank Digital Banking Platform',
-    dateRange: '2022–Present',
-    role: 'Senior Full-Stack Engineer',
-    team: 'Digital Banking',
-    stack: ['React', 'Node.js', 'TypeScript', 'MongoDB', 'Express.js', 'AWS', 'Docker', 'Jest'],
-    problem: "NBKC Bank needed to modernize their digital banking platform to provide customers with seamless online banking experiences while maintaining security and compliance standards.",
+    slug: 'promenade-pos-stripe',
+    title: 'Promenade POS API + Stripe Reader Integration',
+    dateRange: '2021–2025',
+    role: 'Senior Software Engineer',
+    team: 'Platform/POS',
+    stack: ['PHP 8', 'Symfony (Magento wrapper)', 'GraphQL', 'Stripe', 'React', 'Docker', 'JMeter'],
+    problem: "Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.",
     featured: true
   },
   {
-    slug: 'namepros-marketplace',
-    title: 'NamePros Domain Marketplace Platform',
-    dateRange: '2020–2022',
-    role: 'Full-Stack Engineer',
-    team: 'Platform Development',
-    stack: ['React', 'Node.js', 'Python', 'PostgreSQL', 'Express.js', 'JavaScript', 'HTML5', 'CSS3'],
-    problem: 'NamePros needed to enhance their domain marketplace platform with modern features while maintaining performance for thousands of daily users.',
+    slug: 'lexisnexis-fraud-risk',
+    title: 'LexisNexis Fraud/Risk Platform Delivery',
+    dateRange: '2018–2021',
+    role: 'Senior Software Engineer', 
+    team: 'Government Risk Platforms',
+    stack: ['Angular 9/10', 'Laravel/Lumen', 'Node.js', 'PHPUnit', 'Swagger', 'Postman', 'AWS GovCloud'],
+    problem: 'Government fraud and risk platforms required new feature delivery at high velocity while maintaining stability across legacy and modern stacks.',
     featured: true
   },
   {
-    slug: 'gemaire-ecommerce',
-    title: 'Gemaire E-commerce Platform Enhancement',
-    dateRange: '2018–2020',
-    role: 'Software Developer',
-    team: 'E-commerce Development',
-    stack: ['JavaScript', 'PHP', 'MySQL', 'HTML5', 'CSS3', 'jQuery', 'Bootstrap', 'Linux'],
-    problem: "Gemaire Distributors needed to enhance their B2B e-commerce platform with modern features and improved user experience for their HVAC contractor customers.",
+    slug: 'gemaire-b2b',
+    title: 'Gemaire — Reusable Magento B2B Modules',
+    dateRange: '2017–2018',
+    role: 'Senior PHP Engineer',
+    team: 'E‑Commerce (B2B)',
+    stack: ['PHP 7', 'Magento EE', 'MySQL', 'Redis', 'Knockout/RequireJS', 'Nginx', 'CI/CD'],
+    problem: "Gemaire's B2B storefront needed scalable, reusable Magento modules to streamline complex account pricing, inventory visibility, and order workflows across multiple customer segments.",
     featured: false
   },
   {
-    slug: 'freelance-projects',
-    title: 'Freelance Web Development Projects',
+    slug: 'beyond79-platform',
+    title: 'Beyond79 — API Modernization & Delivery Pipeline',
     dateRange: '2016–2017',
-    role: 'Web Developer',
-    team: 'Independent',
-    stack: ['JavaScript', 'PHP', 'HTML5', 'CSS3', 'WordPress', 'MySQL', 'jQuery', 'Bootstrap'],
-    problem: 'Various clients across maritime, precious metals, and technology industries needed modern, responsive websites and custom web applications.',
+    role: 'Senior Software Engineer',
+    team: 'Platform',
+    stack: ['PHP', 'Node.js', 'PostgreSQL', 'Docker', 'Nginx', 'Jest', 'PHPUnit', 'CI/CD'],
+    problem: 'Multiple services lacked a consistent API contract and delivery pipeline, causing regressions and slow onboarding.',
     featured: false
   }
 ]
@@ -58,15 +58,15 @@ export function getCaseStudies(): CaseStudy[] {
     const getEndYear = (dateRange: string) => parseInt(dateRange.split('–')[1] || dateRange)
     const aYear = getEndYear(a.dateRange)
     const bYear = getEndYear(b.dateRange)
-
+    
     if (aYear !== bYear) {
       return bYear - aYear
     }
-
+    
     // If same year, featured studies first
     if (a.featured && !b.featured) return -1
     if (!a.featured && b.featured) return 1
-
+    
     return 0
   })
 }
@@ -80,7 +80,7 @@ export function getFeaturedCaseStudies(): CaseStudy[] {
 
 export function searchCaseStudies(query: string): CaseStudy[] {
   if (!query.trim()) return getCaseStudies()
-
+  
   const searchTerm = query.toLowerCase()
   return caseStudies.filter(cs =>
     cs.title.toLowerCase().includes(searchTerm) ||
@@ -93,7 +93,7 @@ export function searchCaseStudies(query: string): CaseStudy[] {
 
 export function filterCaseStudiesByTech(technology: string): CaseStudy[] {
   if (!technology.trim()) return getCaseStudies()
-
+  
   const techTerm = technology.toLowerCase()
   return caseStudies.filter(cs =>
     cs.stack.some(tech => tech.toLowerCase().includes(techTerm))
