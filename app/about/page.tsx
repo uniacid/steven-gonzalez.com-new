@@ -232,7 +232,7 @@ export default function About() {
                     <h4 className="font-semibold mb-3 text-lg text-neutral-900 dark:text-neutral-100">Professional Focus</h4>
                     <p className="leading-relaxed">
                       Currently focused on building modern web applications with React and PHP or Node.js, developing
-                      Python-based backend services, and implementing scalable solutions for fintech, e-commerce, and technology companies.
+                      Python-based backend services, and implementing scalable solutions for e-commerce, and growing businesses.
                     </p>
                   </div>
                   <div>

@@ -77,11 +77,11 @@ export default function Home() {
                 Senior Full-Stack Engineer
               </p>
               <div className="flex flex-wrap justify-center items-center gap-3 md:gap-4 text-xl lg:text-2xl text-primary-600 dark:text-primary-400 font-semibold">
-                <span>React</span>
+                <span>PHP</span>
                 <span className="text-neutral-400 animate-pulse">•</span>
-                <span>Node.js</span>
+                <span>TypeScript</span>
                 <span className="text-neutral-400 animate-pulse">•</span>
-                <span>Python</span>
+                <span>GraphQL</span>
               </div>
             </div>
 
