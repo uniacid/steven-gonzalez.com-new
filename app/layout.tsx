@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Inter, Space_Grotesk } from 'next/font/google'
 import './globals.css'
 import { ThemeProvider } from '@/components/ThemeProvider'
-import { Header } from '@/components/Header'
+import { Navigation } from '@/components/Navigation'
 import { Footer } from '@/components/Footer'
 
 const inter = Inter({ 
@@ -34,7 +34,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <ThemeProvider>
           <div className="flex min-h-screen flex-col">
-            <Header />
+            <Navigation />
             <main className="flex-1">
               {children}
             </main>
