@@ -110,6 +110,12 @@ const skillsData: SkillCategory[] = [
         description: 'Hooks, Context API, performance optimization, and component architecture'
       },
       {
+        name: 'Angular',
+        level: 'expert',
+        years: 6,
+        description: 'Components, Directives, Pipes, and Dependency Injection'
+      },
+      {
         name: 'JavaScript (ES6+)',
         level: 'expert',
         years: 8,
@@ -149,25 +155,25 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Python',
         level: 'advanced',
-        years: 4,
-        description: 'FastAPI, Django, data processing, and automation scripts'
+        years: 8,
+        description: 'Flask, Django, data processing, and automation scripts'
       },
       {
         name: 'Express.js',
         level: 'advanced',
-        years: 5,
+        years: 6,
         description: 'RESTful APIs, middleware, authentication, and server-side logic'
       },
       {
         name: 'PHP',
-        level: 'intermediate',
-        years: 3,
-        description: 'Object-oriented programming, MVC patterns, and web development'
+        level: 'expert',
+        years: 15,
+        description: 'Object-oriented programming, MVC patterns, and web development using Laravel, Symfony and Magento'
       },
       {
         name: 'RESTful APIs',
         level: 'expert',
-        years: 6,
+        years: 15,
         description: 'API design, versioning, authentication, rate limiting, and documentation'
       }
     ]
@@ -179,32 +185,32 @@ const skillsData: SkillCategory[] = [
     skills: [
       {
         name: 'MongoDB',
-        level: 'expert',
+        level: 'advanced',
         years: 6,
         description: 'Document modeling, aggregation pipelines, indexing, and performance tuning'
       },
       {
         name: 'PostgreSQL',
         level: 'advanced',
-        years: 4,
+        years: 10,
         description: 'Advanced queries, JSON operations, and performance optimization'
       },
       {
         name: 'Redis',
         level: 'advanced',
-        years: 4,
+        years: 6,
         description: 'Caching strategies, session management, and pub/sub patterns'
       },
       {
         name: 'MySQL',
-        level: 'intermediate',
-        years: 3,
+        level: 'expert',
+        years: 15,
         description: 'Query optimization, stored procedures, and database design'
       },
       {
         name: 'Database Design',
         level: 'expert',
-        years: 6,
+        years: 15,
         description: 'Schema design, relationships, migration strategies, and optimization'
       }
     ]
@@ -217,19 +223,25 @@ const skillsData: SkillCategory[] = [
       {
         name: 'AWS',
         level: 'advanced',
-        years: 4,
+        years: 15,
         description: 'EC2, S3, Lambda, CloudFormation, and serverless architecture'
+      },
+      {
+        name: 'Azure',
+        level: 'advanced',
+        years: 5,
+        description: 'Azure Functions, Azure Storage, and Azure DevOps'
       },
       {
         name: 'Docker',
         level: 'advanced',
-        years: 4,
+        years: 10,
         description: 'Containerization, Docker Compose, multi-stage builds, and optimization'
       },
       {
         name: 'Linux/Unix',
         level: 'advanced',
-        years: 5,
+        years: 15,
         description: 'Command line, shell scripting, system administration, and server management'
       },
       {
@@ -240,8 +252,20 @@ const skillsData: SkillCategory[] = [
       },
       {
         name: 'Nginx',
-        level: 'intermediate',
-        years: 3,
+        level: 'expert',
+        years: 15,
+        description: 'Web server configuration, reverse proxy setup, and load balancing'
+      },
+      {
+        name: 'Apache',
+        level: 'expert',
+        years: 15,
+        description: 'Web server configuration, reverse proxy setup, and load balancing'
+      },
+      {
+        name: 'IIS',
+        level: 'expert',
+        years: 15,
         description: 'Web server configuration, reverse proxy setup, and load balancing'
       }
     ]
@@ -251,6 +275,12 @@ const skillsData: SkillCategory[] = [
     icon: '🧪',
     description: 'Testing frameworks, quality assurance, and code reliability practices',
     skills: [
+      {
+        name: 'PHPUnit',
+        level: 'expert',
+        years: 15,
+        description: 'PHP testing framework, fixtures, and test automation'
+      },
       {
         name: 'Jest',
         level: 'advanced',
@@ -266,7 +296,13 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Cypress',
         level: 'intermediate',
-        years: 2,
+        years: 4,
+        description: 'End-to-end testing, visual testing, and API testing'
+      },
+      {
+        name: 'Playwright',
+        level: 'intermediate',
+        years: 4,
         description: 'End-to-end testing, visual testing, and API testing'
       },
       {
@@ -278,7 +314,7 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Code Quality',
         level: 'expert',
-        years: 6,
+        years: 15,
         description: 'ESLint, Prettier, code reviews, and maintaining coding standards'
       }
     ]
@@ -328,13 +364,13 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Agile/Scrum',
         level: 'advanced',
-        years: 6,
+        years: 8,
         description: 'Sprint planning, daily standups, retrospectives, and iterative development'
       },
       {
         name: 'GraphQL',
-        level: 'intermediate',
-        years: 2,
+        level: 'expert',
+        years: 6,
         description: 'Schema design, resolvers, and API optimization'
       },
       {
@@ -346,7 +382,7 @@ const skillsData: SkillCategory[] = [
       {
         name: 'Responsive Design',
         level: 'advanced',
-        years: 6,
+        years: 10,
         description: 'Mobile-first design, CSS Grid, Flexbox, and cross-browser compatibility'
       },
       {
