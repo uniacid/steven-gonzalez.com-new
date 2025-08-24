@@ -6,7 +6,7 @@ import { CTAButton, ContactButton } from '@/components/CTAButton'
 export const metadata: Metadata = {
   metadataBase: new URL('https://steven-gonzalez.com'),
   title: 'About Steven Gonzalez | Senior Full-Stack Engineer & Tech Leader',
-  description: 'Learn about Steven Gonzalez - a senior full-stack engineer with 10+ years experience in PHP, TypeScript, and team leadership, passionate about building scalable solutions and mentoring developers.',
+  description: 'Learn about Steven Gonzalez - a senior full-stack engineer with 18+ years experience in PHP, TypeScript, and team leadership, passionate about building scalable solutions and mentoring developers.',
   keywords: 'Steven Gonzalez About, Senior Full-Stack Engineer, Tech Leader, PHP Expert, TypeScript Developer, Team Leadership, Software Engineering Career',
   authors: [{ name: 'Steven Gonzalez' }],
   openGraph: {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: 'https://steven-gonzalez.com/about',
     siteName: 'Steven Gonzalez Portfolio',
     title: 'About Steven Gonzalez - Senior Full-Stack Engineer',
-    description: 'Senior full-stack engineer with 10+ years experience, specializing in scalable web applications and team leadership.',
+    description: 'Senior full-stack engineer with 18+ years experience, specializing in scalable web applications and team leadership.',
     images: [
       {
         url: '/images/headshot.svg',
@@ -48,7 +48,7 @@ export default function About() {
           </h1>
           <div className="h-1.5 w-32 bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500 mx-auto rounded-full shadow-glow animate-pulse-gentle mb-8" />
           <p className="text-xl md:text-2xl lg:text-3xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-4xl mx-auto font-light">
-            Senior Full-Stack Engineer with 10+ years of experience building scalable web applications,
+            Senior Full-Stack Engineer with 18+ years of experience building scalable web applications,
             developing robust APIs, and creating exceptional user experiences across diverse industries.
           </p>
         </section>
@@ -79,7 +79,7 @@ export default function About() {
                   <div className="space-y-4 text-base">
                     <div className="flex items-center justify-between p-3 bg-gradient-to-r from-primary-50/50 to-primary-100/30 dark:from-primary-900/10 dark:to-primary-800/10 rounded-xl">
                       <span className="text-neutral-700 dark:text-neutral-300 font-medium">Experience</span>
-                      <span className="font-bold text-primary-600 dark:text-primary-400">10+ Years</span>
+                      <span className="font-bold text-primary-600 dark:text-primary-400">18+ Years</span>
                     </div>
                     <div className="flex items-center justify-between p-3 bg-gradient-to-r from-success-50/50 to-success-100/30 dark:from-success-900/10 dark:to-success-800/10 rounded-xl">
                       <span className="text-neutral-700 dark:text-neutral-300 font-medium">Projects Delivered</span>
@@ -128,7 +128,7 @@ export default function About() {
 
               <div className="prose-custom max-w-none space-y-6">
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  I&apos;m a <strong>Senior Full-Stack Engineer</strong> with over 10 years of experience building scalable,
+                  I&apos;m a <strong>Senior Full-Stack Engineer</strong> with over 18 years of experience building scalable,
                   high-performance web applications. My expertise spans the entire technology stack, from database design
                   and server-side architecture to modern frontend frameworks and user experience optimization.
                 </p>
@@ -203,23 +203,27 @@ export default function About() {
 
               <div className="prose-custom max-w-none space-y-6">
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  My passion for technology began early, but my professional journey started in earnest when I landed
-                  my first development role at a digital agency in Phoenix. Working with small to medium businesses,
-                  I quickly learned that great software isn&apos;t just about clean code—it&apos;s about understanding business
-                  needs and delivering solutions that drive real value.
+                  My journey began in Boca Raton, Florida, where my passion for technology evolved into a professional
+                  career spanning over 18 years. Starting with small companies in South Florida, I quickly discovered
+                  that exceptional software isn&apos;t just about elegant code, it&apos;s about deeply understanding business
+                  challenges and crafting solutions that deliver measurable impact.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  Moving from agency work to startups and eventually enterprise environments, I&apos;ve had the privilege
-                  of working across diverse industries—from e-commerce and retail to government and healthcare. Each
-                  environment taught me something new about scalability, security, and the importance of building
-                  systems that can adapt to changing requirements.
+                  My career has taken me through fascinating industries: from maritime and precious metals at companies
+                  like Maritime Executive and Beyond79, to HVAC distribution at Gemaire (Watsco), government and enterprise
+                  solutions at LexisNexis Risk, and modern e-commerce platforms at Promenade Group. In 2016, I founded
+                  Sync Development, Inc., my consulting company, which has allowed me to work with banking institutions
+                  like NBKC and domain marketplace platforms while maintaining the flexibility to take on diverse challenges.
                 </p>
 
                 <p className="text-lg lg:text-xl text-neutral-700 dark:text-neutral-300 leading-relaxed">
-                  What drives me most is the opportunity to solve complex problems while helping others grow. Whether
-                  I&apos;m architecting a new system, debugging a critical issue, or mentoring a junior developer, I approach
-                  each challenge with curiosity and a commitment to continuous learning.
+                  Each industry taught me something invaluable: maritime work showed me the importance of reliability under
+                  pressure, precious metals taught me about security and precision, HVAC distribution revealed the power
+                  of B2B automation, government work emphasized compliance and scalability, and e-commerce highlighted the
+                  need for seamless user experiences. What drives me most is architecting complex systems, leading technical
+                  initiatives, and mentoring developers. I always approach each challenge with curiosity and a commitment
+                  to continuous growth.
                 </p>
               </div>
 
