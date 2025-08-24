@@ -7,9 +7,14 @@ const AUTHOR_NAME = 'Steven Gonzalez'
 const TWITTER_HANDLE = '@steven_gonzalez'
 
 export function generateCaseStudyMetadata(caseStudy: CaseStudy): Metadata {
-  const title = `Case Study: ${caseStudy.title} | Steven Gonzalez`
+  // Optimize title for SEO - keep under 60 characters
+  const maxTitleLength = 35 // Leave room for " | Steven Gonzalez" (20 chars)
+  const shortTitle = caseStudy.title.length > maxTitleLength 
+    ? caseStudy.title.substring(0, maxTitleLength).trim() + '...' 
+    : caseStudy.title
+  const title = `${shortTitle} | Steven Gonzalez`
   const description = caseStudy.problem.length > 157 
-    ? caseStudy.problem.substring(0, 157) + '...'
+    ? caseStudy.problem.substring(0, 156) + '...'
     : caseStudy.problem
   
   const url = `${SITE_URL}/case-studies/${caseStudy.slug}`

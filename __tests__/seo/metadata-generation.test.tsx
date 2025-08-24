@@ -1,4 +1,5 @@
 import { getCaseStudies } from '@/lib/case-studies'
+import { generateCaseStudyMetadata } from '@/lib/metadata'
 
 describe('SEO Metadata Generation', () => {
   const mockCaseStudy = {
@@ -14,13 +15,13 @@ describe('SEO Metadata Generation', () => {
 
   describe('Dynamic Metadata Generation', () => {
     it('should generate proper page title for case studies', () => {
-      const generateTitle = (caseStudy: typeof mockCaseStudy) => {
-        return `Case Study: ${caseStudy.title} | Steven Gonzalez`
-      }
+      const metadata = generateCaseStudyMetadata(mockCaseStudy)
+      const title = metadata.title as string
 
-      const title = generateTitle(mockCaseStudy)
-      expect(title).toBe('Case Study: Promenade POS API + Stripe Reader Integration | Steven Gonzalez')
+      // Should be optimized for SEO (under 60 characters)
       expect(title.length).toBeLessThan(60) // SEO best practice
+      expect(title).toContain('Steven Gonzalez')
+      expect(title).toContain('Promenade POS API + Stripe Reader I...') // Shortened title
     })
 
     it('should generate SEO-optimized descriptions', () => {
@@ -290,15 +291,14 @@ describe('SEO Metadata Generation', () => {
 
   describe('Performance and Accessibility', () => {
     it('should validate meta tag limits for performance', () => {
-      const metaTags = {
-        title: 'Case Study: Promenade POS API + Stripe Reader Integration | Steven Gonzalez',
-        description: "Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend.",
-        keywords: 'case study, php, stripe, react, software engineering'
-      }
+      const metadata = generateCaseStudyMetadata(mockCaseStudy)
+      const title = metadata.title as string
+      const description = metadata.description as string
+      const keywords = metadata.keywords as string
 
-      expect(metaTags.title.length).toBeLessThan(60)
-      expect(metaTags.description.length).toBeLessThan(160)
-      expect(metaTags.keywords.split(',').length).toBeLessThan(20)
+      expect(title.length).toBeLessThan(60)
+      expect(description.length).toBeLessThan(160)
+      expect(keywords.split(',').length).toBeLessThan(20)
     })
 
     it('should ensure all images have alt text for accessibility', () => {
