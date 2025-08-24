@@ -9,7 +9,7 @@ interface CaseMetaProps {
 export function CaseMeta({ title, dateRange, role, team, stack }: CaseMetaProps) {
   return (
     <div className="bg-muted border border-border rounded-lg p-6 mb-8">
-      <h1 className="mb-4">{title}</h1>
+      <h1 className="font-display font-semibold tracking-tight text-4xl mb-4">{title}</h1>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
         <div>
           <h4 className="font-semibold mb-2">Project Details</h4>

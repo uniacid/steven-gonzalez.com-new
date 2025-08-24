@@ -16,32 +16,69 @@
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 
+  /* Enhanced Typography System */
   h1, h2, h3, h4, h5, h6 {
-    @apply font-display font-semibold tracking-tight;
+    @apply font-display font-semibold tracking-tight text-gray-900 dark:text-gray-100;
+    line-height: 1.2;
   }
 
   h1 {
-    @apply text-4xl lg:text-5xl;
+    @apply text-4xl lg:text-5xl xl:text-6xl;
+    font-weight: 700;
   }
 
   h2 {
-    @apply text-3xl lg:text-4xl;
+    @apply text-3xl lg:text-4xl xl:text-5xl;
+    font-weight: 600;
   }
 
   h3 {
-    @apply text-2xl lg:text-3xl;
+    @apply text-2xl lg:text-3xl xl:text-4xl;
+    font-weight: 600;
   }
 
   h4 {
-    @apply text-xl lg:text-2xl;
+    @apply text-xl lg:text-2xl xl:text-3xl;
+    font-weight: 600;
   }
 
   h5 {
-    @apply text-lg lg:text-xl;
+    @apply text-lg lg:text-xl xl:text-2xl;
+    font-weight: 500;
   }
 
   h6 {
-    @apply text-base lg:text-lg;
+    @apply text-base lg:text-lg xl:text-xl;
+    font-weight: 500;
+  }
+
+  /* Improved paragraph and text styles */
+  p {
+    @apply text-gray-700 dark:text-gray-300;
+    line-height: 1.6;
+  }
+
+  .text-large {
+    @apply text-xl lg:text-2xl;
+    line-height: 1.5;
+  }
+
+  .text-small {
+    @apply text-sm lg:text-base;
+    line-height: 1.5;
+  }
+
+  /* Professional text hierarchy */
+  .text-primary {
+    @apply text-gray-900 dark:text-gray-100;
+  }
+
+  .text-secondary {
+    @apply text-gray-600 dark:text-gray-400;
+  }
+
+  .text-muted {
+    @apply text-gray-500 dark:text-gray-500;
   }
 }
 
@@ -73,5 +110,72 @@
 
   .prose-custom blockquote {
     @apply border-l-4 border-accent pl-4 italic text-muted-foreground;
+  }
+
+  /* Enhanced section transitions and visual flow */
+  .section-transition {
+    @apply transition-all duration-700 ease-out;
+  }
+
+  .section-divider {
+    @apply relative;
+  }
+  
+  .section-divider::after {
+    content: '';
+    @apply absolute left-1/2 -translate-x-1/2 bottom-0 w-24 h-px bg-gradient-to-r from-transparent via-gray-300 to-transparent dark:via-gray-600;
+  }
+
+  /* Enhanced hover effects for interactive elements */
+  .interactive-hover {
+    @apply transition-all duration-300 ease-out transform hover:scale-105 hover:shadow-lg;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 ease-out hover:shadow-2xl hover:-translate-y-1;
+  }
+
+  /* Subtle animations for visual emphasis */
+  .fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .stagger-animation {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  .stagger-animation:nth-child(1) { animation-delay: 0.1s; }
+  .stagger-animation:nth-child(2) { animation-delay: 0.2s; }
+  .stagger-animation:nth-child(3) { animation-delay: 0.3s; }
+  .stagger-animation:nth-child(4) { animation-delay: 0.4s; }
+  .stagger-animation:nth-child(5) { animation-delay: 0.5s; }
+
+  /* Enhanced gradient backgrounds */
+  .hero-gradient {
+    @apply bg-gradient-to-br from-primary-50 via-white to-accent-50;
+  }
+
+  .dark .hero-gradient {
+    @apply bg-gradient-to-br from-primary-900/20 via-gray-900 to-accent-900/20;
+  }
+
+  /* Professional text gradients */
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary-600 via-primary-700 to-primary-800 bg-clip-text text-transparent;
+  }
+
+  .dark .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary-400 via-primary-300 to-primary-200 bg-clip-text text-transparent;
   }
 }

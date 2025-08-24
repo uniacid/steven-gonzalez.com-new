@@ -1,3 +1,4 @@
+import React from 'react'
 import { render, screen } from '@testing-library/react'
 import { ThemeProvider } from 'next-themes'
 import { ThemeToggle } from '@/components/ThemeToggle'
