@@ -6,25 +6,10 @@ import rehypeHighlight from 'rehype-highlight'
 const nextConfig = {
   reactStrictMode: true,
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx'],
-  experimental: {
-    // Enable React 19 compatibility
-    ppr: false,
-    reactCompiler: false,
-    // Improve stability with React 19
-    optimizePackageImports: ['react', 'react-dom'],
-  },
-  // Fix workUnitAsyncStorage issues
-  serverExternalPackages: [],
-  // Add webpack config to handle potential module resolution issues
-  webpack: (config, { isServer }) => {
-    // Fix potential module resolution issues
-    if (!isServer) {
-      config.resolve.fallback = {
-        ...config.resolve.fallback,
-        fs: false,
-      }
-    }
-    return config
+  // Standard configuration for bolt.net compatibility
+  swcMinify: true,
+  images: {
+    domains: [],
   },
 }
 

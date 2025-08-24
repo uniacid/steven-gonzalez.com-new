@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
-  
+
   const socialLinks = [
     {
       name: 'LinkedIn',
@@ -57,11 +57,11 @@ export function Footer() {
               </span>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4 max-w-md">
-              Senior Full-Stack Engineer specializing in PHP, TypeScript, and modern web technologies. 
+              Senior Full-Stack Engineer specializing in PHP, TypeScript, and modern web technologies.
               Building scalable solutions with over 10 years of experience in team leadership and enterprise development.
             </p>
             <p className="text-gray-500 dark:text-gray-500 text-sm">
-              📍 California, Remote Available
+              📍 Boca Raton, Florida | Remote Available
             </p>
           </div>
 
