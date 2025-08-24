@@ -194,140 +194,161 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Featured Content Section */}
-        <section className="py-20">
+        {/* Featured Case Studies Section */}
+        <section className="py-24">
           <div className="text-center mb-20 animate-fade-in-up">
             <h2 className="font-display font-bold tracking-tight text-4xl lg:text-5xl xl:text-6xl mb-6 text-gradient-primary">
-              Recent Work & Progress
+              Featured Case Studies
             </h2>
             <p className="text-neutral-600 dark:text-neutral-400 text-xl lg:text-2xl max-w-3xl mx-auto font-light">
-              Current portfolio development and featured case studies showcasing technical expertise
+              Real-world engineering solutions demonstrating technical expertise and problem-solving across diverse technology stacks
             </p>
             <div className="h-1 w-24 bg-gradient-to-r from-primary-500 to-accent-500 mx-auto mt-6 rounded-full shadow-glow" />
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-            {/* Progress Card with enhanced design */}
-            <Card variant="elevated" padding="lg" className="card-modern group card-hover-subtle border-l-4 border-l-success-500 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-              <CardHeader>
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="p-3 bg-gradient-to-br from-success-100 to-success-200 dark:from-success-900/20 dark:to-success-800/20 rounded-xl shadow-soft">
-                    <svg className="h-6 w-6 text-success-600 dark:text-success-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl">Portfolio Development</h3>
-                    <p className="text-success-600 dark:text-success-400 font-semibold text-lg">
-                      Phase 1: Foundation & Scaffold — Complete ✅
-                    </p>
-                  </div>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
-                    <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-base font-medium">Next.js 15 + TypeScript Foundation</span>
-                  </div>
-                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
-                    <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-base font-medium">Tailwind CSS Design System</span>
-                  </div>
-                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
-                    <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-base font-medium">MDX Infrastructure & Theme System</span>
-                  </div>
-                  <div className="flex items-center gap-3 p-4 bg-gradient-to-r from-success-50 to-success-100/50 dark:from-success-900/10 dark:to-success-800/10 rounded-xl border border-success-200/50 dark:border-success-800/30">
-                    <div className="w-3 h-3 bg-success-500 rounded-full flex-shrink-0"></div>
-                    <span className="text-base font-medium">Responsive Layout Components</span>
-                  </div>
-                </div>
-              </CardContent>
-              <CardFooter>
-                <div className="bg-gradient-to-r from-primary-50 to-primary-100/50 dark:from-primary-900/20 dark:to-primary-800/20 p-6 rounded-xl border border-primary-200/50 dark:border-primary-800/30">
-                  <p className="text-base font-semibold text-primary-700 dark:text-primary-300">
-                    🚀 Ready for Phase 2: Core Pages & Content
-                  </p>
-                </div>
-              </CardFooter>
-            </Card>
 
-            {/* Case Studies Card with enhanced design */}
-            <Card variant="outlined" padding="lg" className="card-modern group card-hover-subtle border-l-4 border-l-primary-500 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-              <CardHeader>
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="p-3 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-xl shadow-soft">
-                    <svg className="h-6 w-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl">Featured Case Studies</h3>
-                    <p className="text-neutral-600 dark:text-neutral-400 text-lg">
-                      Real-world projects demonstrating technical expertise
-                    </p>
-                  </div>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-6">
-                  {featuredCaseStudies.slice(0, 2).map((caseStudy, index) => {
-                    const getCategoryInfo = (caseStudy: typeof caseStudy) => {
-                      if (caseStudy.team.toLowerCase().includes('government')) {
-                        return { label: 'Government', style: 'from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 border-accent-200 dark:border-accent-800/30' }
-                      }
-                      if (caseStudy.team.toLowerCase().includes('enterprise') || caseStudy.team.toLowerCase().includes('platform')) {
-                        return { label: 'Enterprise', style: 'from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 border-success-200 dark:border-success-800/30' }
-                      }
-                      return { label: 'B2B', style: 'from-primary-100 to-primary-200 text-primary-700 dark:from-primary-900/20 dark:to-primary-800/20 dark:text-primary-400 border-primary-200 dark:border-primary-800/30' }
-                    }
+          {/* Enhanced Featured Case Studies Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 max-w-7xl mx-auto">
+            {featuredCaseStudies.map((caseStudy, index) => {
+              const getCategoryInfo = (caseStudy: typeof caseStudy) => {
+                if (caseStudy.team.toLowerCase().includes('government')) {
+                  return { 
+                    label: 'Government', 
+                    style: 'from-accent-100 to-accent-200 text-accent-700 dark:from-accent-900/20 dark:to-accent-800/20 dark:text-accent-400 border-accent-200 dark:border-accent-800/30',
+                    icon: '🏛️'
+                  }
+                }
+                if (caseStudy.team.toLowerCase().includes('enterprise') || caseStudy.team.toLowerCase().includes('platform')) {
+                  return { 
+                    label: 'Enterprise', 
+                    style: 'from-success-100 to-success-200 text-success-700 dark:from-success-900/20 dark:to-success-800/20 dark:text-success-400 border-success-200 dark:border-success-800/30',
+                    icon: '🏢'
+                  }
+                }
+                return { 
+                  label: 'B2B', 
+                  style: 'from-primary-100 to-primary-200 text-primary-700 dark:from-primary-900/20 dark:to-primary-800/20 dark:text-primary-400 border-primary-200 dark:border-primary-800/30',
+                  icon: '💼'
+                }
+              }
 
-                    const categoryInfo = getCategoryInfo(caseStudy)
-                    const shortDescription = caseStudy.problem.length > 120 ? caseStudy.problem.substring(0, 120) + '...' : caseStudy.problem
+              const categoryInfo = getCategoryInfo(caseStudy)
+              const shortDescription = caseStudy.problem.length > 140 ? caseStudy.problem.substring(0, 140) + '...' : caseStudy.problem
 
-                    return (
-                      <CTAButton
-                        key={caseStudy.slug}
-                        href={`/case-studies/${caseStudy.slug}`}
-                        variant="ghost"
-                        className="group/item border border-neutral-200 dark:border-neutral-700 rounded-2xl p-6 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 hover:shadow-soft bg-gradient-to-br from-white to-neutral-50/50 dark:from-neutral-900 dark:to-neutral-800/50 w-full text-left h-auto"
-                      >
-                        <div className="flex items-start justify-between mb-3">
-                          <h4 className="font-bold text-xl text-primary-700 dark:text-primary-400 group-hover/item:text-primary-600 dark:group-hover/item:text-primary-300 transition-colors">
-                            {caseStudy.title.replace(' — ', ' - ')}
-                          </h4>
-                          <span className={`text-sm bg-gradient-to-r ${categoryInfo.style} px-3 py-1.5 rounded-full font-semibold border flex-shrink-0 ml-4`}>
-                            {categoryInfo.label}
-                          </span>
-                        </div>
-                        <p className="text-base text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
-                          {shortDescription}
+              return (
+                <div
+                  key={caseStudy.slug}
+                  className="group card-modern p-10 shadow-soft hover:shadow-soft-lg transition-all duration-500 card-hover-subtle border-l-4 border-l-primary-500 bg-gradient-to-br from-white/90 to-primary-50/30 dark:from-neutral-900/90 dark:to-primary-950/20 backdrop-blur-sm animate-fade-in-up"
+                  style={{ animationDelay: `${0.2 + index * 0.2}s` }}
+                >
+                  {/* Header with Category Badge */}
+                  <div className="flex items-start justify-between mb-8">
+                    <div className="flex items-center gap-4">
+                      <div className="w-16 h-16 bg-gradient-to-br from-primary-100 to-primary-200 dark:from-primary-900/20 dark:to-primary-800/20 rounded-2xl flex items-center justify-center shadow-soft group-hover:shadow-glow transition-all duration-300">
+                        <span className="text-3xl">{categoryInfo.icon}</span>
+                      </div>
+                      <div>
+                        <span className={`inline-flex items-center text-sm bg-gradient-to-r ${categoryInfo.style} px-4 py-2 rounded-2xl font-semibold border shadow-soft`}>
+                          {categoryInfo.label}
+                        </span>
+                        <p className="text-neutral-500 dark:text-neutral-400 text-sm mt-2 font-medium">
+                          {caseStudy.dateRange}
                         </p>
-                        <div className="flex flex-wrap gap-3">
-                          {caseStudy.stack.slice(0, 3).map(tech => (
-                            <SkillBadge key={tech} skill={tech} level="secondary" />
-                          ))}
-                          {caseStudy.stack.length > 3 && (
-                            <span className="text-sm text-neutral-500 dark:text-neutral-400 px-2 py-1">
-                              +{caseStudy.stack.length - 3} more
-                            </span>
-                          )}
-                        </div>
-                      </CTAButton>
-                    )
-                  })}
+                      </div>
+                  {/* Title and Description */}
+                  <div className="mb-8">
+                    <h3 className="font-display font-bold tracking-tight text-2xl lg:text-3xl xl:text-4xl mb-4 text-gradient-primary group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+                      {caseStudy.title.replace(' — ', ' - ')}
+                    </h3>
+                    <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6">
+                      {shortDescription}
+                    </p>
+                    <div className="flex items-center gap-3 text-base text-neutral-500 dark:text-neutral-500">
+                      <svg className="w-5 h-5 text-accent-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                      </svg>
+                      <span className="font-medium">{caseStudy.role}</span>
+                      <span className="text-neutral-400">•</span>
+                      <span className="font-medium">{caseStudy.team}</span>
+                    </div>
+                  </div>
+                    </div>
+                  {/* Technology Stack */}
+                  <div className="mb-8">
+                    <h4 className="text-base font-semibold mb-4 text-neutral-700 dark:text-neutral-300 flex items-center gap-2">
+                      <svg className="w-4 h-4 text-success-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                      </svg>
+                      Technology Stack
+                    </h4>
+                    <div className="flex flex-wrap gap-3">
+                      {caseStudy.stack.slice(0, 4).map(tech => (
+                        <SkillBadge key={tech} skill={tech} level="secondary" />
+                      ))}
+                      {caseStudy.stack.length > 4 && (
+                        <span className="inline-flex items-center px-4 py-2 rounded-2xl text-sm font-medium bg-gradient-to-r from-neutral-100 to-neutral-200 text-neutral-600 dark:from-neutral-800 dark:to-neutral-700 dark:text-neutral-400 shadow-soft">
+                          +{caseStudy.stack.length - 4} more
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  </div>
+                  {/* Call to Action */}
+                  <div className="pt-6 border-t border-neutral-100 dark:border-neutral-700">
+                    <CTAButton
+                      href={`/case-studies/${caseStudy.slug}`}
+                      variant="primary"
+                      size="lg"
+                      className="btn-primary-modern w-full group-hover:shadow-glow"
+                    >
+                      <svg className="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                      </svg>
+                      View Case Study
+                      <span className="ml-2 transform group-hover:translate-x-1 transition-transform duration-300">
+                        →
+                      </span>
+                    </CTAButton>
+                  </div>
                 </div>
-              </CardContent>
-              <CardFooter>
-                <CTAButton href="/case-studies" variant="outline" className="w-full btn-secondary-modern group-hover:bg-primary-50 dark:group-hover:bg-primary-900/10 transition-colors">
-                  <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              )
+            })}
+          </div>
+
+          {/* View All Case Studies CTA */}
+          <div className="text-center mt-20 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+            <div className="card-modern p-12 shadow-soft hover:shadow-soft-lg transition-all duration-500 bg-gradient-to-br from-primary-50/80 to-accent-50/80 dark:from-primary-900/20 dark:to-accent-900/20 border border-primary-200/50 dark:border-primary-800/30 max-w-4xl mx-auto">
+              <h3 className="font-display font-bold text-3xl lg:text-4xl mb-6 text-gradient-primary">
+                Explore All Projects
+              </h3>
+              <p className="text-lg lg:text-xl text-neutral-600 dark:text-neutral-400 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Discover more engineering solutions and technical challenges across {featuredCaseStudies.length + 2} detailed case studies
+              </p>
+              <div className="flex flex-col sm:flex-row gap-6 justify-center">
+                <CTAButton
+                  href="/case-studies"
+                  variant="primary"
+                  size="lg"
+                  className="btn-primary-modern px-8 py-4 text-lg font-semibold"
+                >
+                  <svg className="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                   </svg>
-                  View All Case Studies ({featuredCaseStudies.length + 2} Total)
+                  View All Case Studies
                 </CTAButton>
-              </CardFooter>
-            </Card>
+                <CTAButton
+                  href="/experience"
+                  variant="outline"
+                  size="lg"
+                  className="btn-secondary-modern px-8 py-4 text-lg font-semibold"
+                >
+                  <svg className="mr-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  View Experience
+                </CTAButton>
+              </div>
+            </div>
           </div>
         </section>
       </div>
