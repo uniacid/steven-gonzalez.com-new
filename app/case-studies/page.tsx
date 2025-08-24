@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { getCaseStudies, getFeaturedCaseStudies } from '@/lib/case-studies'
 import { CaseStudyCard } from '@/components/CaseStudyCard'
 import { CaseStudiesSearch } from '@/components/CaseStudiesSearch'
+import { CTAButton } from '@/components/CTAButton'
 import { generateCaseStudiesIndexMetadata, generateWebsiteStructuredData } from '@/lib/metadata'
 import Link from 'next/link'
 
