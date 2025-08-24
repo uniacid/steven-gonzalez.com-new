@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <main className="min-h-screen p-8">
+    <div className="py-12 px-8">
       <div className="max-w-7xl mx-auto">
         <h1 className="mb-4">
           Steven Gonzalez
@@ -23,12 +23,16 @@ export default function Home() {
               <span className="text-sm">Tailwind CSS Design System ✓</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-yellow-500 rounded-full"></div>
-              <span className="text-sm">Theme Toggle (in progress)</span>
+              <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+              <span className="text-sm">MDX Infrastructure ✓</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+              <span className="text-sm">Theme System ✓</span>
             </div>
           </div>
         </div>
       </div>
-    </main>
+    </div>
   )
 }

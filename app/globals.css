@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "highlight.js/styles/github.css" layer(base);
+@import "highlight.js/styles/github-dark.css" layer(base) (prefers-color-scheme: dark);
 
 @layer base {
   :root {
@@ -19,6 +21,14 @@
     --accent: 0 0% 14.9%;
     --accent-foreground: 0 0% 98%;
     --border: 0 0% 14.9%;
+  }
+
+  * {
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  }
+
+  html {
+    transition: background-color 0.2s ease-in-out;
   }
 
   body {
