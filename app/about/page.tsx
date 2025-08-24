@@ -157,15 +157,15 @@ export default function About() {
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      PHP & Laravel Architecture
+                      React & Node.js Development
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      TypeScript & React Development
+                      Python & Backend Systems
                     </li>
                     <li className="flex items-center">
                       <span className="w-3 h-3 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full mr-4 shadow-glow"></span>
-                      API Design & GraphQL
+                      Cloud Infrastructure & DevOps
                     </li>
                   </ul>
                 </div>
