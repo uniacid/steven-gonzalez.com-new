@@ -81,13 +81,37 @@ export default function Contact() {
     setIsSubmitting(true)
 
     try {
-      // Simulate form submission - replace with actual implementation
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      // Determine the API endpoint based on environment
+      const apiEndpoint = process.env.NODE_ENV === 'development' 
+        ? 'http://localhost:3000/api/send-email.php'
+        : '/api/send-email.php'
 
-      setIsSubmitted(true)
-      setFormData({ name: '', email: '', subject: '', message: '' })
+      const response = await fetch(apiEndpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+      })
+
+      const result = await response.json()
+
+      if (response.ok && result.success) {
+        setIsSubmitted(true)
+        setFormData({ name: '', email: '', subject: '', message: '' })
+      } else {
+        // Handle error response
+        const errorMessage = result.message || 'Failed to send message. Please try again.'
+        setErrors({ 
+          message: errorMessage 
+        })
+        console.error('Form submission error:', result)
+      }
     } catch (error) {
       console.error('Error submitting form:', error)
+      setErrors({ 
+        message: 'Network error. Please check your connection and try again.' 
+      })
     } finally {
       setIsSubmitting(false)
     }
@@ -274,6 +298,27 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-8" data-testid="contact-form">
+                {/* General Form Error */}
+                {errors.message && !errors.name && !errors.email && !errors.subject && (
+                  <div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-2xl p-6">
+                    <div className="flex items-start gap-4">
+                      <svg className="w-6 h-6 text-red-600 dark:text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      </svg>
+                      <div>
+                        <h3 className="font-semibold text-red-800 dark:text-red-200 mb-2">Unable to Send Message</h3>
+                        <p className="text-red-700 dark:text-red-300">{errors.message}</p>
+                        <p className="text-sm text-red-600 dark:text-red-400 mt-2">
+                          You can also email me directly at{' '}
+                          <a href="mailto:steven@steven-gonzalez.com" className="underline font-semibold">
+                            steven@steven-gonzalez.com
+                          </a>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   {/* Name */}
                   <div>
