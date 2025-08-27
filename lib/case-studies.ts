@@ -11,6 +11,16 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: 'dmbg-crm',
+    title: 'Delta Medicare Benefits Group CRM',
+    dateRange: '2023–2025',
+    role: 'Lead Full Stack Developer',
+    team: 'Full Stack Development',
+    stack: ['Python', 'Flask', 'PostgreSQL', 'Redis', 'Socket.IO', 'Twilio', 'Docker', 'SQLAlchemy', 'Bootstrap 5', 'JavaScript'],
+    problem: 'Medicare insurance sales required complex lead management, enrollment tracking, and commission calculations with strict regulatory compliance. Traditional CRM systems lacked specialized features for Medicare-specific workflows.',
+    featured: true
+  },
+  {
     slug: 'promenade-pos-stripe',
     title: 'Promenade POS API + Stripe Reader Integration',
     dateRange: '2021–2025',
