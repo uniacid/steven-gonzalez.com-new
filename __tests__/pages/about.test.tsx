@@ -35,7 +35,7 @@ describe('About Page', () => {
     })
 
     it('includes page introduction or subtitle', () => {
-      const intro = screen.getByText(/Senior Full-Stack Engineer with over 10 years of experience/i)
+      const intro = screen.getByText(/Senior Full-Stack Engineer with 18\+ years of experience/i)
       expect(intro).toBeInTheDocument()
     })
   })
@@ -171,7 +171,7 @@ describe('About Page', () => {
   describe('Responsive Design', () => {
     it('has responsive layout classes', () => {
       // Check for responsive classes in the page content
-      const container = screen.getByRole('main').querySelector('.max-w-5xl')
+      const container = screen.getByRole('main').querySelector('.max-w-6xl')
       expect(container).toBeInTheDocument()
     })
 
@@ -192,8 +192,12 @@ describe('About Page', () => {
 
   describe('Theme Support', () => {
     it('includes dark mode classes', () => {
+      // The heading uses the text-gradient-primary utility, whose dark variant lives in globals.css
       const heading = screen.getByRole('heading', { level: 1 })
-      expect(heading.className).toMatch(/dark:/)
+      expect(heading).toHaveClass('text-gradient-primary')
+
+      const intro = heading.parentElement?.querySelector('p')
+      expect(intro?.className).toMatch(/dark:/)
     })
 
     it('has theme-aware content styling', () => {
