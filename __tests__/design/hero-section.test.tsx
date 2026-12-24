@@ -40,7 +40,7 @@ function HeroSectionTestComponent() {
       </p>
 
       <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4">
-        <a href="/case-studies/test-mdx" className="btn-primary">
+        <a href="/case-studies" className="btn-primary">
           View Case Studies
         </a>
         <a href="/steven-gonzalez-resume.pdf" className="btn-outline">
