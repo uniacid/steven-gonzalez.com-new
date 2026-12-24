@@ -1,5 +1,5 @@
 import React from 'react'
-import { render, screen, fireEvent, waitFor } from '@testing-library/react'
+import { render, screen, fireEvent, waitFor, within } from '@testing-library/react'
 import { useRouter } from 'next/navigation'
 import { getCaseStudies, getCaseStudyBySlug } from '@/lib/case-studies'
 
@@ -60,40 +60,89 @@ describe('Case Study Integration Flows', () => {
     )
   })
 
-  describe('Case Studies Index Flow', () => {
-    // Mock the case studies index page component
-    const CaseStudiesIndex = () => {
-      const caseStudies = getCaseStudies()
-      
-      return (
-        <main role="main">
-          <h1>Case Studies</h1>
-          <div data-testid="case-studies-grid" className="grid">
-            {caseStudies.map(caseStudy => (
-              <article key={caseStudy.slug} data-testid={`case-study-${caseStudy.slug}`}>
-                <h2>
-                  <button 
-                    onClick={() => mockRouter.push(`/case-studies/${caseStudy.slug}`)}
-                  >
-                    {caseStudy.title}
-                  </button>
-                </h2>
-                <p>{caseStudy.problem}</p>
-                <div data-testid={`tech-stack-${caseStudy.slug}`}>
-                  {caseStudy.stack.map(tech => (
-                    <span key={tech} className="tech-badge">{tech}</span>
-                  ))}
-                </div>
-                {caseStudy.featured && (
-                  <span data-testid={`featured-${caseStudy.slug}`}>Featured</span>
-                )}
-              </article>
-            ))}
-          </div>
-        </main>
-      )
+  // Mock page components shared by every flow below
+  // Mock the case studies index page component
+  const CaseStudiesIndex = () => {
+    const caseStudies = getCaseStudies()
+    
+    return (
+      <main role="main">
+        <h1>Case Studies</h1>
+        <div data-testid="case-studies-grid" className="grid">
+          {caseStudies.map(caseStudy => (
+            <article key={caseStudy.slug} data-testid={`case-study-${caseStudy.slug}`}>
+              <h2>
+                <button 
+                  onClick={() => mockRouter.push(`/case-studies/${caseStudy.slug}`)}
+                >
+                  {caseStudy.title}
+                </button>
+              </h2>
+              <p>{caseStudy.problem}</p>
+              <div data-testid={`tech-stack-${caseStudy.slug}`}>
+                {caseStudy.stack.map(tech => (
+                  <span key={tech} className="tech-badge">{tech}</span>
+                ))}
+              </div>
+              {caseStudy.featured && (
+                <span data-testid={`featured-${caseStudy.slug}`}>Featured</span>
+              )}
+            </article>
+          ))}
+        </div>
+      </main>
+    )
+  }
+
+  // Mock individual case study component
+  const CaseStudyDetail = ({ slug }: { slug: string }) => {
+    const caseStudy = getCaseStudyBySlug(slug)
+    
+    if (!caseStudy) {
+      return <div data-testid="not-found">Case study not found</div>
     }
 
+    return (
+      <article role="main">
+        <nav aria-label="Breadcrumb" data-testid="breadcrumb">
+          <ol>
+            <li><button onClick={() => mockRouter.push('/')}>Home</button></li>
+            <li><button onClick={() => mockRouter.push('/case-studies')}>Case Studies</button></li>
+            <li>{caseStudy.title}</li>
+          </ol>
+        </nav>
+        
+        <header>
+          <h1>{caseStudy.title}</h1>
+          <div data-testid="case-meta">
+            <span data-testid="date-range">{caseStudy.dateRange}</span>
+            <span data-testid="role">{caseStudy.role}</span>
+            <span data-testid="team">{caseStudy.team}</span>
+          </div>
+        </header>
+        
+        <section data-testid="problem-section">
+          <h2>Challenge</h2>
+          <p>{caseStudy.problem}</p>
+        </section>
+        
+        <section data-testid="tech-section">
+          <h2>Technology Stack</h2>
+          <ul>
+            {caseStudy.stack.map(tech => (
+              <li key={tech}>{tech}</li>
+            ))}
+          </ul>
+        </section>
+        
+        <footer data-testid="case-study-footer">
+          <button onClick={() => mockRouter.back()}>← Back to Case Studies</button>
+        </footer>
+      </article>
+    )
+  }
+
+  describe('Case Studies Index Flow', () => {
     it('renders case studies index with all case studies', () => {
       render(<CaseStudiesIndex />)
       
@@ -115,8 +164,9 @@ describe('Case Study Integration Flows', () => {
         const techStack = screen.getByTestId(`tech-stack-${caseStudy.slug}`)
         expect(techStack).toBeInTheDocument()
         
+        // Technologies repeat across case studies, so look inside each stack
         caseStudy.stack.forEach(tech => {
-          expect(screen.getByText(tech)).toBeInTheDocument()
+          expect(within(techStack).getByText(tech)).toBeInTheDocument()
         })
       })
     })
@@ -149,54 +199,6 @@ describe('Case Study Integration Flows', () => {
   })
 
   describe('Individual Case Study Flow', () => {
-    // Mock individual case study component
-    const CaseStudyDetail = ({ slug }: { slug: string }) => {
-      const caseStudy = getCaseStudyBySlug(slug)
-      
-      if (!caseStudy) {
-        return <div data-testid="not-found">Case study not found</div>
-      }
-
-      return (
-        <article role="main">
-          <nav aria-label="Breadcrumb" data-testid="breadcrumb">
-            <ol>
-              <li><button onClick={() => mockRouter.push('/')}>Home</button></li>
-              <li><button onClick={() => mockRouter.push('/case-studies')}>Case Studies</button></li>
-              <li>{caseStudy.title}</li>
-            </ol>
-          </nav>
-          
-          <header>
-            <h1>{caseStudy.title}</h1>
-            <div data-testid="case-meta">
-              <span data-testid="date-range">{caseStudy.dateRange}</span>
-              <span data-testid="role">{caseStudy.role}</span>
-              <span data-testid="team">{caseStudy.team}</span>
-            </div>
-          </header>
-          
-          <section data-testid="problem-section">
-            <h2>Challenge</h2>
-            <p>{caseStudy.problem}</p>
-          </section>
-          
-          <section data-testid="tech-section">
-            <h2>Technology Stack</h2>
-            <ul>
-              {caseStudy.stack.map(tech => (
-                <li key={tech}>{tech}</li>
-              ))}
-            </ul>
-          </section>
-          
-          <footer data-testid="case-study-footer">
-            <button onClick={() => mockRouter.back()}>← Back to Case Studies</button>
-          </footer>
-        </article>
-      )
-    }
-
     it('renders individual case study with all sections', () => {
       const slug = 'promenade-pos-stripe'
       const caseStudy = mockCaseStudies.find(cs => cs.slug === slug)!
@@ -350,7 +352,9 @@ describe('Case Study Integration Flows', () => {
       
       render(<CaseStudyDetail slug="incomplete-case" />)
       
-      expect(screen.getByText('Incomplete Case Study')).toBeInTheDocument()
+      // The title is rendered in both the breadcrumb and the page heading
+      expect(screen.getByRole('heading', { level: 1, name: 'Incomplete Case Study' })).toBeInTheDocument()
+      expect(within(screen.getByTestId('breadcrumb')).getByText('Incomplete Case Study')).toBeInTheDocument()
       expect(screen.getByText('Test problem')).toBeInTheDocument()
       
       // Should handle empty stack gracefully
@@ -361,14 +365,18 @@ describe('Case Study Integration Flows', () => {
     it('maintains state during rapid navigation', async () => {
       render(<CaseStudiesIndex />)
       
-      // Rapid clicks should not cause issues
+      // Rapid clicks should not cause issues (the index has one button per case study)
       const buttons = screen.getAllByRole('button')
-      buttons.slice(0, 3).forEach(button => {
+      expect(buttons).toHaveLength(mockCaseStudies.length)
+      ;[buttons[0], buttons[1], buttons[0]].forEach(button => {
         fireEvent.click(button)
       })
       
       // Should still have called router for each click
       expect(mockRouter.push).toHaveBeenCalledTimes(3)
+      expect(mockRouter.push).toHaveBeenNthCalledWith(1, `/case-studies/${mockCaseStudies[0].slug}`)
+      expect(mockRouter.push).toHaveBeenNthCalledWith(2, `/case-studies/${mockCaseStudies[1].slug}`)
+      expect(mockRouter.push).toHaveBeenNthCalledWith(3, `/case-studies/${mockCaseStudies[0].slug}`)
     })
   })
 
