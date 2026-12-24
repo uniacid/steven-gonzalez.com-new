@@ -58,7 +58,7 @@ describe('Home Page', () => {
     it('displays View Case Studies button with correct link', () => {
       const caseStudiesButton = screen.getByRole('link', { name: /view case studies/i })
       expect(caseStudiesButton).toBeInTheDocument()
-      expect(caseStudiesButton).toHaveAttribute('href', '/case-studies/test-mdx')
+      expect(caseStudiesButton).toHaveAttribute('href', '/case-studies')
     })
 
     it('shows resume download button', () => {
@@ -136,7 +136,7 @@ describe('Home Page', () => {
     it('includes View Detailed Case Studies CTA button', () => {
       const detailedButton = screen.getByRole('link', { name: /view detailed case studies/i })
       expect(detailedButton).toBeInTheDocument()
-      expect(detailedButton).toHaveAttribute('href', '/case-studies/test-mdx')
+      expect(detailedButton).toHaveAttribute('href', '/case-studies')
     })
   })
 

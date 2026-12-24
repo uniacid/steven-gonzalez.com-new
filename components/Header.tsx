@@ -44,7 +44,7 @@ export function Header() {
 
           <div className="flex items-center space-x-4">
             <Link 
-              href="/case-studies/test-mdx" 
+              href="/case-studies" 
               className="hidden sm:inline-flex items-center px-3 py-1.5 text-sm bg-gray-100 text-gray-900 rounded-md hover:bg-gray-200 transition-colors dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700"
             >
               View Case Studies
