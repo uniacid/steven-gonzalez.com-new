@@ -95,22 +95,25 @@ describe('Performance Optimization', () => {
       expect(report.customMetrics.imageLoadTime).toBe(600)
     })
 
-    it('tracks case study specific metrics', () => {
+    it('tracks case study specific metrics', async () => {
       // Start and end a timer
       caseStudyPerformanceTracker.startTimer('page-load')
       
-      // Simulate some loading time
-      const startTime = performance.now()
-      setTimeout(() => {
-        const duration = caseStudyPerformanceTracker.endTimer('page-load')
-        expect(duration).toBeGreaterThan(0)
-        expect(duration).toBeLessThan(100) // Should be very fast in tests
-      }, 10)
+      // Simulate some loading time, and wait for it so the assertions run
+      // inside this test instead of leaking into a later one
+      await new Promise(resolve => setTimeout(resolve, 10))
+
+      const duration = caseStudyPerformanceTracker.endTimer('page-load')
+      expect(duration).toBeGreaterThan(0)
+      expect(duration).toBeLessThan(100) // Should be very fast in tests
+      expect(caseStudyPerformanceTracker.getMetric('page-load')).toBe(duration)
     })
 
     it('tracks data fetch performance', () => {
       const url = '/api/case-studies'
-      const startTime = performance.now()
+      // Fixed timestamps: performance.now() is fractional, so now + 250 - now
+      // is not always exactly 250
+      const startTime = 1000
       const endTime = startTime + 250
       
       caseStudyPerformanceTracker.trackDataFetch(url, startTime, endTime)
@@ -415,7 +418,8 @@ describe('Performance Optimization', () => {
         dataFetchTime: 180       // 10% improvement
       }
       
-      const regressions = detectRegressions(baselineMetrics, currentMetrics, 0.25) // 25% threshold
+      // 10% threshold: the 20% image regression has to be reported as well
+      const regressions = detectRegressions(baselineMetrics, currentMetrics, 0.1)
       
       expect(regressions).toHaveLength(2)
       expect(regressions[0].metric).toBe('caseStudyLoadTime')
