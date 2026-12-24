@@ -181,8 +181,12 @@ describe('Skills Page', () => {
 
   describe('Theme Support', () => {
     it('includes dark mode classes', () => {
+      // The heading uses the text-gradient-primary utility, whose dark variant lives in globals.css
       const heading = screen.getByRole('heading', { level: 1 })
-      expect(heading.className).toMatch(/dark:/)
+      expect(heading).toHaveClass('text-gradient-primary')
+
+      const intro = heading.parentElement?.querySelector('p')
+      expect(intro?.className).toMatch(/dark:/)
     })
 
     it('has proper theme-aware colors for skill badges', () => {

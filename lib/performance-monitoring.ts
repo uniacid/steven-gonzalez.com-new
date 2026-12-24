@@ -223,11 +223,17 @@ export class PerformanceCollector {
   }
 
   public getReport(): PerformanceReport {
-    const resourceTiming = typeof window !== 'undefined' 
+    // Same feature check as initializeObservers: not every environment that has
+    // a window implements the Performance Timeline API (jsdom does not)
+    const hasTimeline = typeof window !== 'undefined'
+      && 'performance' in window
+      && 'getEntriesByType' in performance
+
+    const resourceTiming = hasTimeline
       ? (performance.getEntriesByType('resource') as PerformanceResourceTiming[])
       : []
     
-    const navigationTiming = typeof window !== 'undefined'
+    const navigationTiming = hasTimeline
       ? (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming || null)
       : null
 

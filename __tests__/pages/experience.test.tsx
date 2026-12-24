@@ -1,5 +1,5 @@
 import React from 'react'
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import Experience from '@/app/experience/page'
 
 // Mock Next.js Image component
@@ -71,9 +71,15 @@ describe('Experience Page', () => {
     })
 
     it('displays achievements or key accomplishments', () => {
-      // Look for achievement indicators or metrics
-      const achievements = screen.getAllByText(/improved|increased|reduced|delivered|launched/i)
-      expect(achievements.length).toBeGreaterThan(0)
+      // Every role in the timeline lists its key achievements
+      const roles = screen.getAllByTestId('timeline-item')
+      roles.forEach(role => {
+        expect(within(role).getByRole('heading', { level: 4, name: 'Key Achievements' })).toBeInTheDocument()
+      })
+
+      // Spot-check achievements from the resume data
+      expect(screen.getByText(/Stripe Card Reader Integration: Architected and executed/)).toBeInTheDocument()
+      expect(screen.getByText(/Led a 3-person team to rewrite Zend PHP based application/)).toBeInTheDocument()
     })
   })
 
@@ -91,8 +97,17 @@ describe('Experience Page', () => {
 
   describe('Responsive Design', () => {
     it('has responsive layout classes', () => {
+      // The timeline is a single column at every width; the responsive classes
+      // sit on the page heading and on each role card inside the timeline
+      const heading = screen.getByRole('heading', { level: 1 })
+      expect(heading).toHaveClass('text-5xl', 'md:text-6xl', 'lg:text-7xl', 'xl:text-8xl')
+
       const timeline = screen.getByTestId('experience-timeline')
-      expect(timeline.className).toMatch(/md:|lg:/)
+      const roles = within(timeline).getAllByTestId('timeline-item')
+      roles.forEach(role => {
+        expect(role.querySelector('h3')).toHaveClass('text-2xl', 'lg:text-3xl')
+        expect(role.querySelector('.sm\\:flex-row')).toBeInTheDocument()
+      })
     })
 
     it('includes mobile-optimized spacing and typography', () => {
@@ -103,8 +118,12 @@ describe('Experience Page', () => {
 
   describe('Theme Support', () => {
     it('includes dark mode classes', () => {
+      // The heading uses the text-gradient-primary utility, whose dark variant lives in globals.css
       const heading = screen.getByRole('heading', { level: 1 })
-      expect(heading.className).toMatch(/dark:/)
+      expect(heading).toHaveClass('text-gradient-primary')
+
+      const intro = heading.parentElement?.querySelector('p')
+      expect(intro?.className).toMatch(/dark:/)
     })
 
     it('has proper contrast and readability', () => {

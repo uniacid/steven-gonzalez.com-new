@@ -8,6 +8,7 @@ interface CTAButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, '
   size?: 'sm' | 'md' | 'lg'
   href?: string
   external?: boolean
+  download?: boolean | string
   className?: string
 }
 
@@ -17,6 +18,7 @@ export function CTAButton({
   size = 'md',
   href,
   external = false,
+  download,
   className = '',
   ...props 
 }: CTAButtonProps) {
@@ -50,6 +52,7 @@ export function CTAButton({
           className={classes}
           target="_blank"
           rel="noopener noreferrer"
+          download={download}
         >
           {children}
           <svg className="ml-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -81,7 +84,7 @@ interface DownloadButtonProps extends Omit<CTAButtonProps, 'children' | 'href'> 
 
 export function DownloadButton({ href, filename, ...props }: DownloadButtonProps) {
   return (
-    <CTAButton {...props} href={href} external>
+    <CTAButton {...props} href={href} external download>
       <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
       </svg>
