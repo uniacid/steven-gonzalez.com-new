@@ -1,0 +1,5630 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Case Study Visual Regression Tests Animation States captures focus state styling: case-study-card-focus-classes 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Animation States captures hover state styling (pseudo-elements): case-study-card-hover-classes 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Studies Grid Layout renders empty grid state: case-studies-grid-empty 1`] = `
+<div
+  class="case-studies-grid"
+>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  />
+</div>
+`;
+
+exports[`Case Study Visual Regression Tests Case Studies Grid Layout renders grid with single case study: case-studies-grid-single 1`] = `
+<div
+  class="case-studies-grid"
+>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  >
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Promenade Retail
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Retail Technology
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+  </div>
+</div>
+`;
+
+exports[`Case Study Visual Regression Tests Case Studies Grid Layout renders grid with three case studies (full row): case-studies-grid-three 1`] = `
+<div
+  class="case-studies-grid"
+>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  >
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Promenade Retail
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Retail Technology
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Beyond79 Multi-Tenant Platform project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/beyond79-platform/thumbnail.jpg"
+        />
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Beyond79 Multi-Tenant Platform
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Beyond79
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                SaaS Platform
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2019–2021
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="LexisNexis Fraud & Risk Management API project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/lexisnexis-fraud-risk/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            LexisNexis Fraud & Risk Management API
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                LexisNexis
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Financial Services
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2018–2019
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+  </div>
+</div>
+`;
+
+exports[`Case Study Visual Regression Tests Case Studies Grid Layout renders grid with two case studies: case-studies-grid-two 1`] = `
+<div
+  class="case-studies-grid"
+>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  >
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Promenade Retail
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Retail Technology
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Beyond79 Multi-Tenant Platform project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/beyond79-platform/thumbnail.jpg"
+        />
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Beyond79 Multi-Tenant Platform
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Beyond79
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                SaaS Platform
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2019–2021
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+  </div>
+</div>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts handles long titles and descriptions properly: case-study-card-long-text 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Very Long Case Study Title That Should Wrap Properly Across Multiple Lines project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Very Long Case Study Title That Should Wrap Properly Across Multiple Lines
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      This is a very long problem description that should be truncated properly with line clamping to ensure consistent card heights across the grid layout. It should show exactly three lines and then add ellipsis.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts renders card with extensive tech stack: case-study-card-extensive-stack 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          React
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          TypeScript
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Node.js
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PostgreSQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          4
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts renders card with minimal tech stack: case-study-card-minimal-stack 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          React
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          TypeScript
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts renders case study card with proper layout and styling: case-study-card-default 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts renders featured case study card with badge: case-study-card-featured 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Card Layouts renders non-featured case study card: case-study-card-non-featured 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Hero Section renders hero section with complete data: case-study-hero-complete 1`] = `
+<section
+  class="case-study-hero relative py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+    >
+      <div
+        class="hero-content"
+      >
+        <div
+          class="mb-6"
+        >
+          <div
+            class="inline-flex items-center px-4 py-2 rounded-full bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-medium mb-4"
+          >
+            Retail Technology
+          </div>
+          <h1
+            class="font-display font-black text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h1>
+          <p
+            class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed"
+          >
+            Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+          </p>
+        </div>
+        <div
+          class="hero-metrics grid grid-cols-2 md:grid-cols-4 gap-6 mb-8"
+        >
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              4 years
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Duration
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              3-5 engineers
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Team Size
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              7
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Technologies
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              95%
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Error Reduction
+            </div>
+          </div>
+        </div>
+        <div
+          class="hero-meta bg-white dark:bg-gray-800 rounded-xl p-6 shadow-soft"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm"
+          >
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Client:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Promenade Retail
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Role:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Senior Software Engineer
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Team:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Platform/POS
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Timeline:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-image"
+      >
+        <div
+          class="relative aspect-video rounded-xl overflow-hidden shadow-2xl"
+        >
+          <img
+            alt="Promenade POS API + Stripe Reader Integration - Project overview"
+            class="w-full h-full object-cover"
+            loading="eager"
+            src="/case-studies/promenade-pos-stripe/hero.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Hero Section renders hero with long title: case-study-hero-long-title 1`] = `
+<section
+  class="case-study-hero relative py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+    >
+      <div
+        class="hero-content"
+      >
+        <div
+          class="mb-6"
+        >
+          <div
+            class="inline-flex items-center px-4 py-2 rounded-full bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-medium mb-4"
+          >
+            Retail Technology
+          </div>
+          <h1
+            class="font-display font-black text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+          >
+            Very Long Case Study Title That Should Wrap Properly in the Hero Section
+          </h1>
+          <p
+            class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed"
+          >
+            Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+          </p>
+        </div>
+        <div
+          class="hero-metrics grid grid-cols-2 md:grid-cols-4 gap-6 mb-8"
+        >
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              4 years
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Duration
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              3-5 engineers
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Team Size
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              7
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Technologies
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              95%
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Error Reduction
+            </div>
+          </div>
+        </div>
+        <div
+          class="hero-meta bg-white dark:bg-gray-800 rounded-xl p-6 shadow-soft"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm"
+          >
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Client:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Promenade Retail
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Role:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Senior Software Engineer
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Team:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Platform/POS
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Timeline:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-image"
+      >
+        <div
+          class="relative aspect-video rounded-xl overflow-hidden shadow-2xl"
+        >
+          <img
+            alt="Very Long Case Study Title That Should Wrap Properly in the Hero Section - Project overview"
+            class="w-full h-full object-cover"
+            loading="eager"
+            src="/case-studies/promenade-pos-stripe/hero.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Case Study Hero Section renders hero with minimal data: case-study-hero-minimal 1`] = `
+<section
+  class="case-study-hero relative py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+    >
+      <div
+        class="hero-content"
+      >
+        <div
+          class="mb-6"
+        >
+          <div
+            class="inline-flex items-center px-4 py-2 rounded-full bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-medium mb-4"
+          >
+            Retail Technology
+          </div>
+          <h1
+            class="font-display font-black text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h1>
+          <p
+            class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed"
+          >
+            Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+          </p>
+        </div>
+        <div
+          class="hero-metrics grid grid-cols-2 md:grid-cols-4 gap-6 mb-8"
+        >
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              1 year
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Duration
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              1-2
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Team Size
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              1
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Technologies
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              95%
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Error Reduction
+            </div>
+          </div>
+        </div>
+        <div
+          class="hero-meta bg-white dark:bg-gray-800 rounded-xl p-6 shadow-soft"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm"
+          >
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Client:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Promenade Retail
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Role:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Senior Software Engineer
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Team:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Platform/POS
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Timeline:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-image"
+      >
+        <div
+          class="relative aspect-video rounded-xl overflow-hidden shadow-2xl"
+        >
+          <img
+            alt="Promenade POS API + Stripe Reader Integration - Project overview"
+            class="w-full h-full object-cover"
+            loading="eager"
+            src="/case-studies/promenade-pos-stripe/hero.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Complete Index Page Layout renders complete case studies index page: case-studies-index-complete 1`] = `
+<main
+  class="case-studies-index min-h-screen bg-gray-50 dark:bg-gray-900"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"
+  >
+    <header
+      class="text-center mb-16"
+    >
+      <h1
+        class="font-display font-black text-5xl md:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+      >
+        Case Studies
+      </h1>
+      <p
+        class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed"
+      >
+        Real-world engineering solutions spanning PHP, JavaScript, cloud platforms, and technical leadership across B2B, government, and enterprise applications.
+      </p>
+    </header>
+    <div
+      class="filters mb-12"
+    >
+      <div
+        class="flex flex-wrap justify-center gap-4"
+      >
+        <button
+          class="px-6 py-3 bg-primary-600 text-white rounded-full font-medium hover:bg-primary-700 transition-colors"
+        >
+          All Projects
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Frontend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Backend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Full-Stack
+        </button>
+      </div>
+    </div>
+    <div
+      class="case-studies-grid"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+      >
+        <article
+          class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+        >
+          <div
+            class="case-study-image relative aspect-video overflow-hidden"
+          >
+            <img
+              alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              loading="lazy"
+              src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+            />
+            <div
+              class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+            >
+              Featured
+            </div>
+          </div>
+          <div
+            class="case-study-content p-6"
+          >
+            <header
+              class="mb-4"
+            >
+              <h3
+                class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+              >
+                Promenade POS API + Stripe Reader Integration
+              </h3>
+              <div
+                class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+              >
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Promenade Retail
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    Retail Technology
+                  </span>
+                </div>
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Senior Software Engineer
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    2021–2025
+                  </span>
+                </div>
+              </div>
+            </header>
+            <p
+              class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+            >
+              Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+            </p>
+            <div
+              class="case-study-tech mb-4"
+            >
+              <div
+                class="flex flex-wrap gap-2"
+              >
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  PHP 8
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Symfony
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  GraphQL
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Stripe
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+                >
+                  +
+                  3
+                   more
+                </span>
+              </div>
+            </div>
+            <footer
+              class="flex items-center justify-between"
+            >
+              <button
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+              >
+                View Case Study
+                <svg
+                  class="ml-2 w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                4 years
+              </div>
+            </footer>
+          </div>
+        </article>
+        <article
+          class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+        >
+          <div
+            class="case-study-image relative aspect-video overflow-hidden"
+          >
+            <img
+              alt="Beyond79 Multi-Tenant Platform project thumbnail"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              loading="lazy"
+              src="/case-studies/beyond79-platform/thumbnail.jpg"
+            />
+          </div>
+          <div
+            class="case-study-content p-6"
+          >
+            <header
+              class="mb-4"
+            >
+              <h3
+                class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+              >
+                Beyond79 Multi-Tenant Platform
+              </h3>
+              <div
+                class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+              >
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Beyond79
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    SaaS Platform
+                  </span>
+                </div>
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Senior Software Engineer
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    2019–2021
+                  </span>
+                </div>
+              </div>
+            </header>
+            <p
+              class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+            >
+              Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+            </p>
+            <div
+              class="case-study-tech mb-4"
+            >
+              <div
+                class="flex flex-wrap gap-2"
+              >
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  PHP 8
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Symfony
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  GraphQL
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Stripe
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+                >
+                  +
+                  3
+                   more
+                </span>
+              </div>
+            </div>
+            <footer
+              class="flex items-center justify-between"
+            >
+              <button
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+              >
+                View Case Study
+                <svg
+                  class="ml-2 w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                4 years
+              </div>
+            </footer>
+          </div>
+        </article>
+        <article
+          class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+        >
+          <div
+            class="case-study-image relative aspect-video overflow-hidden"
+          >
+            <img
+              alt="LexisNexis Fraud & Risk Management API project thumbnail"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              loading="lazy"
+              src="/case-studies/lexisnexis-fraud-risk/thumbnail.jpg"
+            />
+            <div
+              class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+            >
+              Featured
+            </div>
+          </div>
+          <div
+            class="case-study-content p-6"
+          >
+            <header
+              class="mb-4"
+            >
+              <h3
+                class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+              >
+                LexisNexis Fraud & Risk Management API
+              </h3>
+              <div
+                class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+              >
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    LexisNexis
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    Financial Services
+                  </span>
+                </div>
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Senior Software Engineer
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    2018–2019
+                  </span>
+                </div>
+              </div>
+            </header>
+            <p
+              class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+            >
+              Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+            </p>
+            <div
+              class="case-study-tech mb-4"
+            >
+              <div
+                class="flex flex-wrap gap-2"
+              >
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  PHP 8
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Symfony
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  GraphQL
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Stripe
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+                >
+                  +
+                  3
+                   more
+                </span>
+              </div>
+            </div>
+            <footer
+              class="flex items-center justify-between"
+            >
+              <button
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+              >
+                View Case Study
+                <svg
+                  class="ml-2 w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                4 years
+              </div>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div
+      class="text-center mt-16"
+    >
+      <p
+        class="text-gray-600 dark:text-gray-400 mb-6"
+      >
+        Interested in working together on similar challenges?
+      </p>
+      <button
+        class="inline-flex items-center px-8 py-4 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-colors shadow-soft hover:shadow-glow"
+      >
+        Get In Touch
+        <svg
+          class="ml-2 w-5 h-5"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</main>
+`;
+
+exports[`Case Study Visual Regression Tests Complete Index Page Layout renders index page with no case studies: case-studies-index-empty 1`] = `
+<main
+  class="case-studies-index min-h-screen bg-gray-50 dark:bg-gray-900"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"
+  >
+    <header
+      class="text-center mb-16"
+    >
+      <h1
+        class="font-display font-black text-5xl md:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+      >
+        Case Studies
+      </h1>
+      <p
+        class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed"
+      >
+        Real-world engineering solutions spanning PHP, JavaScript, cloud platforms, and technical leadership across B2B, government, and enterprise applications.
+      </p>
+    </header>
+    <div
+      class="filters mb-12"
+    >
+      <div
+        class="flex flex-wrap justify-center gap-4"
+      >
+        <button
+          class="px-6 py-3 bg-primary-600 text-white rounded-full font-medium hover:bg-primary-700 transition-colors"
+        >
+          All Projects
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Frontend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Backend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Full-Stack
+        </button>
+      </div>
+    </div>
+    <div
+      class="case-studies-grid"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+      />
+    </div>
+    <div
+      class="text-center mt-16"
+    >
+      <p
+        class="text-gray-600 dark:text-gray-400 mb-6"
+      >
+        Interested in working together on similar challenges?
+      </p>
+      <button
+        class="inline-flex items-center px-8 py-4 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-colors shadow-soft hover:shadow-glow"
+      >
+        Get In Touch
+        <svg
+          class="ml-2 w-5 h-5"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</main>
+`;
+
+exports[`Case Study Visual Regression Tests Complete Index Page Layout renders index page with single case study: case-studies-index-single 1`] = `
+<main
+  class="case-studies-index min-h-screen bg-gray-50 dark:bg-gray-900"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"
+  >
+    <header
+      class="text-center mb-16"
+    >
+      <h1
+        class="font-display font-black text-5xl md:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+      >
+        Case Studies
+      </h1>
+      <p
+        class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto leading-relaxed"
+      >
+        Real-world engineering solutions spanning PHP, JavaScript, cloud platforms, and technical leadership across B2B, government, and enterprise applications.
+      </p>
+    </header>
+    <div
+      class="filters mb-12"
+    >
+      <div
+        class="flex flex-wrap justify-center gap-4"
+      >
+        <button
+          class="px-6 py-3 bg-primary-600 text-white rounded-full font-medium hover:bg-primary-700 transition-colors"
+        >
+          All Projects
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Frontend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Backend
+        </button>
+        <button
+          class="px-6 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-200 dark:border-gray-600"
+        >
+          Full-Stack
+        </button>
+      </div>
+    </div>
+    <div
+      class="case-studies-grid"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+      >
+        <article
+          class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+        >
+          <div
+            class="case-study-image relative aspect-video overflow-hidden"
+          >
+            <img
+              alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              loading="lazy"
+              src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+            />
+            <div
+              class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+            >
+              Featured
+            </div>
+          </div>
+          <div
+            class="case-study-content p-6"
+          >
+            <header
+              class="mb-4"
+            >
+              <h3
+                class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+              >
+                Promenade POS API + Stripe Reader Integration
+              </h3>
+              <div
+                class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+              >
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Promenade Retail
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    Retail Technology
+                  </span>
+                </div>
+                <div
+                  class="flex items-center gap-4"
+                >
+                  <span>
+                    Senior Software Engineer
+                  </span>
+                  <span>
+                    •
+                  </span>
+                  <span>
+                    2021–2025
+                  </span>
+                </div>
+              </div>
+            </header>
+            <p
+              class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+            >
+              Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+            </p>
+            <div
+              class="case-study-tech mb-4"
+            >
+              <div
+                class="flex flex-wrap gap-2"
+              >
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  PHP 8
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Symfony
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  GraphQL
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+                >
+                  Stripe
+                </span>
+                <span
+                  class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+                >
+                  +
+                  3
+                   more
+                </span>
+              </div>
+            </div>
+            <footer
+              class="flex items-center justify-between"
+            >
+              <button
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+              >
+                View Case Study
+                <svg
+                  class="ml-2 w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+              >
+                <svg
+                  class="w-4 h-4 mr-1"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  />
+                </svg>
+                4 years
+              </div>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div
+      class="text-center mt-16"
+    >
+      <p
+        class="text-gray-600 dark:text-gray-400 mb-6"
+      >
+        Interested in working together on similar challenges?
+      </p>
+      <button
+        class="inline-flex items-center px-8 py-4 bg-primary-600 text-white rounded-xl font-medium hover:bg-primary-700 transition-colors shadow-soft hover:shadow-glow"
+      >
+        Get In Touch
+        <svg
+          class="ml-2 w-5 h-5"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+    </div>
+  </div>
+</main>
+`;
+
+exports[`Case Study Visual Regression Tests Dark Mode Variations renders case study card in dark mode: case-study-card-dark-mode 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Dark Mode Variations renders hero section in dark mode: case-study-hero-dark-mode 1`] = `
+<section
+  class="case-study-hero relative py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+    >
+      <div
+        class="hero-content"
+      >
+        <div
+          class="mb-6"
+        >
+          <div
+            class="inline-flex items-center px-4 py-2 rounded-full bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-medium mb-4"
+          >
+            Retail Technology
+          </div>
+          <h1
+            class="font-display font-black text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h1>
+          <p
+            class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed"
+          >
+            Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+          </p>
+        </div>
+        <div
+          class="hero-metrics grid grid-cols-2 md:grid-cols-4 gap-6 mb-8"
+        >
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              4 years
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Duration
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              3-5 engineers
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Team Size
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              7
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Technologies
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              95%
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Error Reduction
+            </div>
+          </div>
+        </div>
+        <div
+          class="hero-meta bg-white dark:bg-gray-800 rounded-xl p-6 shadow-soft"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm"
+          >
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Client:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Promenade Retail
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Role:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Senior Software Engineer
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Team:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Platform/POS
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Timeline:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-image"
+      >
+        <div
+          class="relative aspect-video rounded-xl overflow-hidden shadow-2xl"
+        >
+          <img
+            alt="Promenade POS API + Stripe Reader Integration - Project overview"
+            class="w-full h-full object-cover"
+            loading="eager"
+            src="/case-studies/promenade-pos-stripe/hero.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Dark Mode Variations renders technical details in dark mode: technical-details-dark-mode 1`] = `
+<section
+  class="technical-details py-16 bg-white dark:bg-gray-900"
+>
+  <div
+    class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="text-center mb-12"
+    >
+      <h2
+        class="font-display font-bold text-3xl text-gray-900 dark:text-gray-100 mb-4"
+      >
+        Technology Stack & Architecture
+      </h2>
+      <p
+        class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
+      >
+        A comprehensive look at the technologies and architectural decisions that powered this solution.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+    >
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Backend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PHP 8
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Symfony
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            GraphQL
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PostgreSQL
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Frontend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            React
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Vue.js
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            TypeScript
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Infrastructure
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Docker
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            AWS
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Redis
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Payments
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Terminal
+          </span>
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Connect
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="architecture-diagram bg-gradient-to-br from-gray-50 to-white dark:from-gray-800 dark:to-gray-700 rounded-xl p-8"
+    >
+      <h3
+        class="font-semibold text-xl text-gray-900 dark:text-gray-100 mb-6 text-center"
+      >
+        System Architecture Overview
+      </h3>
+      <div
+        class="relative"
+      >
+        <img
+          alt="System architecture diagram showing API gateway, microservices, and database connections"
+          class="w-full max-w-4xl mx-auto"
+          src="/case-studies/promenade-pos-stripe/architecture.svg"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Edge Cases and Error States handles empty tech stack: case-study-card-no-tech 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      />
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Edge Cases and Error States handles extremely long content gracefully: case-study-card-extreme-content 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Extremely Long Case Study Title That Goes On And On And Should Test The Limits Of Our Layout System project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Extremely Long Case Study Title That Goes On And On And Should Test The Limits Of Our Layout System
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      This is an extremely long problem description that should test our text truncation and layout systems to ensure they handle edge cases gracefully without breaking the overall design. It should maintain proper spacing and visual hierarchy even with excessive content.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Edge Cases and Error States handles missing image gracefully: case-study-card-no-image 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Responsive Layout Variations renders layouts at desktop viewport (1200px): case-study-hero-desktop 1`] = `
+<section
+  class="case-study-hero relative py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800"
+>
+  <div
+    class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+    >
+      <div
+        class="hero-content"
+      >
+        <div
+          class="mb-6"
+        >
+          <div
+            class="inline-flex items-center px-4 py-2 rounded-full bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400 text-sm font-medium mb-4"
+          >
+            Retail Technology
+          </div>
+          <h1
+            class="font-display font-black text-4xl md:text-5xl lg:text-6xl text-gray-900 dark:text-gray-100 mb-6"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h1>
+          <p
+            class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed"
+          >
+            Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+          </p>
+        </div>
+        <div
+          class="hero-metrics grid grid-cols-2 md:grid-cols-4 gap-6 mb-8"
+        >
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              4 years
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Duration
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              3-5 engineers
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Team Size
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              7
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Technologies
+            </div>
+          </div>
+          <div
+            class="metric text-center"
+          >
+            <div
+              class="metric-value font-display font-bold text-2xl text-primary-600 dark:text-primary-400"
+            >
+              95%
+            </div>
+            <div
+              class="metric-label text-sm text-gray-600 dark:text-gray-400"
+            >
+              Error Reduction
+            </div>
+          </div>
+        </div>
+        <div
+          class="hero-meta bg-white dark:bg-gray-800 rounded-xl p-6 shadow-soft"
+        >
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm"
+          >
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Client:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Promenade Retail
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Role:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Senior Software Engineer
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Team:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                Platform/POS
+              </span>
+            </div>
+            <div>
+              <span
+                class="font-medium text-gray-900 dark:text-gray-100"
+              >
+                Timeline:
+              </span>
+              <span
+                class="ml-2 text-gray-600 dark:text-gray-400"
+              >
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="hero-image"
+      >
+        <div
+          class="relative aspect-video rounded-xl overflow-hidden shadow-2xl"
+        >
+          <img
+            alt="Promenade POS API + Stripe Reader Integration - Project overview"
+            class="w-full h-full object-cover"
+            loading="eager"
+            src="/case-studies/promenade-pos-stripe/hero.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Responsive Layout Variations renders layouts at mobile viewport (375px): case-study-card-mobile 1`] = `
+<article
+  class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+>
+  <div
+    class="case-study-image relative aspect-video overflow-hidden"
+  >
+    <img
+      alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+      loading="lazy"
+      src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+    />
+    <div
+      class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+    >
+      Featured
+    </div>
+  </div>
+  <div
+    class="case-study-content p-6"
+  >
+    <header
+      class="mb-4"
+    >
+      <h3
+        class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+      >
+        Promenade POS API + Stripe Reader Integration
+      </h3>
+      <div
+        class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+      >
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Promenade Retail
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            Retail Technology
+          </span>
+        </div>
+        <div
+          class="flex items-center gap-4"
+        >
+          <span>
+            Senior Software Engineer
+          </span>
+          <span>
+            •
+          </span>
+          <span>
+            2021–2025
+          </span>
+        </div>
+      </div>
+    </header>
+    <p
+      class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+    >
+      Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+    </p>
+    <div
+      class="case-study-tech mb-4"
+    >
+      <div
+        class="flex flex-wrap gap-2"
+      >
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          PHP 8
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Symfony
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          GraphQL
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+        >
+          Stripe
+        </span>
+        <span
+          class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+        >
+          +
+          3
+           more
+        </span>
+      </div>
+    </div>
+    <footer
+      class="flex items-center justify-between"
+    >
+      <button
+        class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+      >
+        View Case Study
+        <svg
+          class="ml-2 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M17 8l4 4m0 0l-4 4m4-4H3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+      </button>
+      <div
+        class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        <svg
+          class="w-4 h-4 mr-1"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+          />
+        </svg>
+        4 years
+      </div>
+    </footer>
+  </div>
+</article>
+`;
+
+exports[`Case Study Visual Regression Tests Responsive Layout Variations renders layouts at tablet viewport (768px): case-studies-grid-tablet 1`] = `
+<div
+  class="case-studies-grid"
+>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  >
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Promenade POS API + Stripe Reader Integration project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/promenade-pos-stripe/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Promenade POS API + Stripe Reader Integration
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Promenade Retail
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Retail Technology
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2021–2025
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="Beyond79 Multi-Tenant Platform project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/beyond79-platform/thumbnail.jpg"
+        />
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            Beyond79 Multi-Tenant Platform
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Beyond79
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                SaaS Platform
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2019–2021
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+    <article
+      class="case-study-card bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-glow transition-all duration-300 overflow-hidden group"
+    >
+      <div
+        class="case-study-image relative aspect-video overflow-hidden"
+      >
+        <img
+          alt="LexisNexis Fraud & Risk Management API project thumbnail"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+          loading="lazy"
+          src="/case-studies/lexisnexis-fraud-risk/thumbnail.jpg"
+        />
+        <div
+          class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-medium"
+        >
+          Featured
+        </div>
+      </div>
+      <div
+        class="case-study-content p-6"
+      >
+        <header
+          class="mb-4"
+        >
+          <h3
+            class="font-display font-semibold text-xl text-gray-900 dark:text-gray-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors"
+          >
+            LexisNexis Fraud & Risk Management API
+          </h3>
+          <div
+            class="case-study-meta text-sm text-gray-600 dark:text-gray-400 space-y-1"
+          >
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                LexisNexis
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                Financial Services
+              </span>
+            </div>
+            <div
+              class="flex items-center gap-4"
+            >
+              <span>
+                Senior Software Engineer
+              </span>
+              <span>
+                •
+              </span>
+              <span>
+                2018–2019
+              </span>
+            </div>
+          </div>
+        </header>
+        <p
+          class="text-gray-700 dark:text-gray-300 mb-4 line-clamp-3"
+        >
+          Promenade's in-store POS/checkout flow was fragmented across a legacy Magento 1 backend and new React/Vue POS frontend. Payments and hardware lacked reliable APIs.
+        </p>
+        <div
+          class="case-study-tech mb-4"
+        >
+          <div
+            class="flex flex-wrap gap-2"
+          >
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              PHP 8
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Symfony
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              GraphQL
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-400"
+            >
+              Stripe
+            </span>
+            <span
+              class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300"
+            >
+              +
+              3
+               more
+            </span>
+          </div>
+        </div>
+        <footer
+          class="flex items-center justify-between"
+        >
+          <button
+            class="inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium text-sm transition-colors"
+          >
+            View Case Study
+            <svg
+              class="ml-2 w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+          </button>
+          <div
+            class="flex items-center text-gray-500 dark:text-gray-400 text-sm"
+          >
+            <svg
+              class="w-4 h-4 mr-1"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            4 years
+          </div>
+        </footer>
+      </div>
+    </article>
+  </div>
+</div>
+`;
+
+exports[`Case Study Visual Regression Tests Technical Details Section renders technical details with complete technology breakdown: technical-details-complete 1`] = `
+<section
+  class="technical-details py-16 bg-white dark:bg-gray-900"
+>
+  <div
+    class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="text-center mb-12"
+    >
+      <h2
+        class="font-display font-bold text-3xl text-gray-900 dark:text-gray-100 mb-4"
+      >
+        Technology Stack & Architecture
+      </h2>
+      <p
+        class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
+      >
+        A comprehensive look at the technologies and architectural decisions that powered this solution.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+    >
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Backend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PHP 8
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Symfony
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            GraphQL
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PostgreSQL
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Frontend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            React
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Vue.js
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            TypeScript
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Infrastructure
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Docker
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            AWS
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Redis
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Payments
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Terminal
+          </span>
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Connect
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="architecture-diagram bg-gradient-to-br from-gray-50 to-white dark:from-gray-800 dark:to-gray-700 rounded-xl p-8"
+    >
+      <h3
+        class="font-semibold text-xl text-gray-900 dark:text-gray-100 mb-6 text-center"
+      >
+        System Architecture Overview
+      </h3>
+      <div
+        class="relative"
+      >
+        <img
+          alt="System architecture diagram showing API gateway, microservices, and database connections"
+          class="w-full max-w-4xl mx-auto"
+          src="/case-studies/promenade-pos-stripe/architecture.svg"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Technical Details Section renders technical details with extensive technologies: technical-details-extensive 1`] = `
+<section
+  class="technical-details py-16 bg-white dark:bg-gray-900"
+>
+  <div
+    class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="text-center mb-12"
+    >
+      <h2
+        class="font-display font-bold text-3xl text-gray-900 dark:text-gray-100 mb-4"
+      >
+        Technology Stack & Architecture
+      </h2>
+      <p
+        class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
+      >
+        A comprehensive look at the technologies and architectural decisions that powered this solution.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+    >
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Backend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PHP 8
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Symfony
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            GraphQL
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PostgreSQL
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Redis
+          </span>
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Laravel
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Frontend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            React
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Vue.js
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            TypeScript
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Next.js
+          </span>
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Tailwind CSS
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Infrastructure
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Docker
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            AWS
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Redis
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Kubernetes
+          </span>
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Terraform
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Payments
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Terminal
+          </span>
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe Connect
+          </span>
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PayPal
+          </span>
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Square
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="architecture-diagram bg-gradient-to-br from-gray-50 to-white dark:from-gray-800 dark:to-gray-700 rounded-xl p-8"
+    >
+      <h3
+        class="font-semibold text-xl text-gray-900 dark:text-gray-100 mb-6 text-center"
+      >
+        System Architecture Overview
+      </h3>
+      <div
+        class="relative"
+      >
+        <img
+          alt="System architecture diagram showing API gateway, microservices, and database connections"
+          class="w-full max-w-4xl mx-auto"
+          src="/case-studies/promenade-pos-stripe/architecture.svg"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+exports[`Case Study Visual Regression Tests Technical Details Section renders technical details with minimal technologies: technical-details-minimal 1`] = `
+<section
+  class="technical-details py-16 bg-white dark:bg-gray-900"
+>
+  <div
+    class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"
+  >
+    <div
+      class="text-center mb-12"
+    >
+      <h2
+        class="font-display font-bold text-3xl text-gray-900 dark:text-gray-100 mb-4"
+      >
+        Technology Stack & Architecture
+      </h2>
+      <p
+        class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
+      >
+        A comprehensive look at the technologies and architectural decisions that powered this solution.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"
+    >
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Backend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            PHP
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Frontend
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            React
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"
+            />
+          </svg>
+          Infrastructure
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Docker
+          </span>
+        </div>
+      </div>
+      <div
+        class="tech-category bg-gray-50 dark:bg-gray-800 rounded-xl p-6"
+      >
+        <h3
+          class="font-semibold text-lg text-gray-900 dark:text-gray-100 mb-4 flex items-center"
+        >
+          <svg
+            class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+          >
+            <path
+              clip-rule="evenodd"
+              d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z"
+              fill-rule="evenodd"
+            />
+          </svg>
+          Payments
+        </h3>
+        <div
+          class="space-y-2"
+        >
+          <span
+            class="inline-block bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400 px-3 py-1 rounded-full text-sm mr-2 mb-2"
+          >
+            Stripe
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="architecture-diagram bg-gradient-to-br from-gray-50 to-white dark:from-gray-800 dark:to-gray-700 rounded-xl p-8"
+    >
+      <h3
+        class="font-semibold text-xl text-gray-900 dark:text-gray-100 mb-6 text-center"
+      >
+        System Architecture Overview
+      </h3>
+      <div
+        class="relative"
+      >
+        <img
+          alt="System architecture diagram showing API gateway, microservices, and database connections"
+          class="w-full max-w-4xl mx-auto"
+          src="/case-studies/promenade-pos-stripe/architecture.svg"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+`;
