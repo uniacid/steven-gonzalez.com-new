@@ -184,7 +184,7 @@ describe('Contact Page', () => {
     })
 
     it('mentions project types or collaboration areas', () => {
-      const projectTypes = screen.getByText(/technical leadership.*full-stack development.*consulting/i)
+      const projectTypes = screen.getByText(/full-stack development.*React expertise.*backend API development/i)
       expect(projectTypes).toBeInTheDocument()
     })
 
@@ -211,13 +211,13 @@ describe('Contact Page', () => {
     it('uses grid layout for contact methods', () => {
       const contactGrid = screen.getByTestId('contact-grid')
       expect(contactGrid).toBeInTheDocument()
-      expect(contactGrid.className).toMatch(/space-y-6/)
+      expect(contactGrid.className).toMatch(/space-y-8/)
     })
   })
 
   describe('Responsive Design', () => {
     it('has responsive layout classes', () => {
-      const container = screen.getByRole('main').querySelector('.max-w-7xl')
+      const container = screen.getByRole('main').querySelector('.max-w-8xl')
       expect(container).toBeInTheDocument()
     })
 
@@ -234,8 +234,12 @@ describe('Contact Page', () => {
 
   describe('Theme Support', () => {
     it('includes dark mode classes', () => {
+      // The heading uses the text-gradient-primary utility, whose dark variant lives in globals.css
       const heading = screen.getByRole('heading', { level: 1 })
-      expect(heading.className).toMatch(/dark:/)
+      expect(heading).toHaveClass('text-gradient-primary')
+
+      const intro = heading.parentElement?.querySelector('p')
+      expect(intro?.className).toMatch(/dark:/)
     })
 
     it('has theme-aware form styling', () => {

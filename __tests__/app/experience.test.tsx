@@ -224,11 +224,27 @@ describe('Experience Page', () => {
       expect(screen.getByText('LexisNexis Risk')).toBeInTheDocument()
     })
 
-    it('should display accurate career duration', () => {
-      render(<Experience />)
-      
-      // Should show 18 years (from lib/experience calculation)
-      expect(screen.getByText(/Over 18 years/)).toBeInTheDocument()
+    describe('career duration', () => {
+      // The duration is derived from the current year (career start: 2007),
+      // so pin the clock instead of depending on when the suite runs
+      afterEach(() => {
+        jest.useRealTimers()
+      })
+
+      it('should display accurate career duration', () => {
+        jest.useFakeTimers({ now: new Date('2025-08-24T12:00:00Z') })
+        render(<Experience />)
+
+        // Should show 18 years (from lib/experience calculation)
+        expect(screen.getByText(/Over 18 years/)).toBeInTheDocument()
+      })
+
+      it('should advance the career duration with the calendar year', () => {
+        jest.useFakeTimers({ now: new Date('2026-12-23T12:00:00Z') })
+        render(<Experience />)
+
+        expect(screen.getByText(/Over 19 years/)).toBeInTheDocument()
+      })
     })
   })
 })
