@@ -168,7 +168,7 @@ const ProjectGallery = ({ images }: { images: Array<{ src: string; alt: string; 
 const RelatedCaseStudies = ({ relatedStudies }: { relatedStudies: typeof mockCaseStudy[] }) => (
   <section className="related-case-studies" aria-labelledby="related-heading">
     <h2 id="related-heading">Related Case Studies</h2>
-    <div className="related-grid" role="region" aria-label="Related case studies">
+    <div className="related-grid">
       {relatedStudies.map(study => (
         <article key={study.slug} className="related-card">
           <h3>
@@ -201,9 +201,11 @@ describe('Case Study Components Accessibility', () => {
     it('uses proper semantic markup for metadata', () => {
       render(<CaseMeta caseStudy={mockCaseStudy} />)
       
-      // Should use description list for structured data
-      const descriptionList = screen.getByRole('definition')
-      expect(descriptionList).toBeInTheDocument()
+      // Should use description list for structured data: one definition per term
+      const terms = screen.getAllByRole('term')
+      const definitions = screen.getAllByRole('definition')
+      expect(terms).toHaveLength(7)
+      expect(definitions).toHaveLength(terms.length)
       
       // Should have proper region role
       const region = screen.getByRole('region', { name: 'Project Information' })
@@ -242,7 +244,8 @@ describe('Case Study Components Accessibility', () => {
     it('provides accessible image with proper alt text', () => {
       render(<CaseStudyHero caseStudy={mockCaseStudy} />)
       
-      const heroImage = screen.getByAltText(new RegExp(mockCaseStudy.title))
+      // The title contains "+", so match it as a literal substring rather than a regex
+      const heroImage = screen.getByAltText(mockCaseStudy.title, { exact: false })
       expect(heroImage).toBeInTheDocument()
       expect(heroImage).toHaveAttribute('loading', 'lazy')
       expect(heroImage).toHaveAttribute('width')
@@ -389,8 +392,10 @@ describe('Case Study Components Accessibility', () => {
         expect(link).toBeInTheDocument()
         expect(link).toHaveAttribute('href', `/case-studies/${study.slug}`)
         
-        const description = screen.getByText(study.problem)
-        expect(description).toBeInTheDocument()
+        // Both studies share the same problem text, so check each link's own description
+        const description = document.getElementById(`desc-${study.slug}`)
+        expect(description).toHaveTextContent(study.problem)
+        expect(link).toHaveAccessibleDescription(study.problem)
       })
     })
 
