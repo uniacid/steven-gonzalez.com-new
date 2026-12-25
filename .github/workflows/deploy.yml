@@ -1,0 +1,211 @@
+name: Deploy
+
+# Started by hand only. There is deliberately no push, pull_request or
+# schedule trigger: merging a change never publishes it.
+# Setup and usage: docs/deploy.md
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: list what would be uploaded without changing the server"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# One deploy at a time. A second run waits for the first instead of
+# cancelling it part way through an upload.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  BUILD_DIR: out
+  SITE_URL: https://steven-gonzalez.com/
+
+jobs:
+  deploy:
+    name: Build and upload
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      # Only whether each setting exists is passed in here, never its value.
+      - name: Check required settings
+        shell: bash
+        env:
+          HAS_FTP_USERNAME: ${{ secrets.FTP_USERNAME != '' }}
+          HAS_FTP_PASSWORD: ${{ secrets.FTP_PASSWORD != '' }}
+          HAS_FTP_SERVER: ${{ vars.FTP_SERVER != '' }}
+          HAS_FTP_REMOTE_DIR: ${{ vars.FTP_REMOTE_DIR != '' }}
+        run: |
+          set -euo pipefail
+          missing=0
+          check() {
+            if [ "$2" != "true" ]; then
+              echo "::error::Missing repository $1. Create it under Settings > Secrets and variables > Actions (see docs/deploy.md)."
+              missing=1
+            fi
+          }
+          check "secret FTP_USERNAME" "$HAS_FTP_USERNAME"
+          check "secret FTP_PASSWORD" "$HAS_FTP_PASSWORD"
+          check "variable FTP_SERVER" "$HAS_FTP_SERVER"
+          check "variable FTP_REMOTE_DIR" "$HAS_FTP_REMOTE_DIR"
+          if [ "$missing" -ne 0 ]; then
+            exit 1
+          fi
+          echo "All four deploy settings are present."
+
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The repo has no .nvmrc or engines field, so use the current LTS.
+      # No dependency cache: a deploy should not trust a shared cache.
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: lts/*
+          package-manager-cache: false
+
+      # No FTP setting is in the environment of the install and build steps.
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Check the build folder
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -f "$BUILD_DIR/index.html" ]; then
+            echo "::error::$BUILD_DIR/index.html is missing, so the build did not produce a site."
+            exit 1
+          fi
+          # The contact form config holds secrets and lives only on the server.
+          if [ -n "$(find "$BUILD_DIR" -path '*/api/config.php' -print -quit)" ]; then
+            echo "::error::$BUILD_DIR contains api/config.php. Refusing to deploy: that file must never be built or uploaded."
+            exit 1
+          fi
+          if [ -n "$(find "$BUILD_DIR" -name '.env' -print -quit -o -name '.env.*' -print -quit)" ]; then
+            echo "::error::$BUILD_DIR contains a .env file. Refusing to deploy."
+            exit 1
+          fi
+          files=$(find "$BUILD_DIR" -type f | wc -l | tr -d ' ')
+          size=$(du -sh "$BUILD_DIR" | cut -f1)
+          echo "Build folder: $files files, $size."
+          {
+            echo "### Build"
+            echo "- Commit: \`$GITHUB_SHA\` (\`$GITHUB_REF_NAME\`)"
+            echo "- Build folder: $files files, $size"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Install lftp
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends lftp ca-certificates
+          lftp --version | head -n 1
+
+      # Explicit FTP over TLS, certificate checked against the system CA
+      # store, add-and-overwrite only. There is no --delete: this never
+      # removes anything from the server. --overwrite replaces a file in
+      # place instead of removing it first. --transfer-all uploads every
+      # built file rather than trusting a timestamp comparison with the
+      # server, which could silently skip a changed file.
+      #
+      # The password reaches lftp only through LFTP_PASSWORD, and the user
+      # name only through the script on stdin, so neither is ever on a
+      # command line. Shell tracing (set -x) and lftp debug stay off.
+      - name: Upload
+        shell: bash
+        env:
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER: ${{ vars.FTP_SERVER }}
+          FTP_REMOTE_DIR: ${{ vars.FTP_REMOTE_DIR }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+
+          # These values are pasted into the lftp script below, so refuse
+          # anything that could change what the script means.
+          if [[ ! "$FTP_SERVER" =~ ^[A-Za-z0-9]([A-Za-z0-9.-]*[A-Za-z0-9])?$ ]]; then
+            echo "::error::Variable FTP_SERVER must be a bare host name (no ftp://, no path, no port)."
+            exit 1
+          fi
+          if [[ ! "$FTP_REMOTE_DIR" =~ ^[A-Za-z0-9._~/-]+$ ]]; then
+            echo "::error::Variable FTP_REMOTE_DIR may only contain letters, digits and . _ ~ / -"
+            exit 1
+          fi
+          if [[ "$FTP_USERNAME" =~ [[:space:][:cntrl:]\"\\] ]]; then
+            echo "::error::Secret FTP_USERNAME contains a space, quote, backslash or control character."
+            exit 1
+          fi
+
+          # Anything other than an explicit "false" is treated as a dry run.
+          mode_flag="--dry-run"
+          if [ "$DRY_RUN" = "false" ]; then
+            mode_flag="--verbose=1"
+            echo "Uploading $BUILD_DIR to the server."
+          else
+            echo "Dry run: listing what would be uploaded. The server is not changed."
+          fi
+
+          # lftp prints server URLs that include the user name. Strip the
+          # user and host from everything it prints before it reaches the log.
+          # Dry run lines are also shortened to the path inside the build folder.
+          local_root="file:$(pwd -P)/$BUILD_DIR/"
+          scrub() {
+            sed -u -E \
+              -e 's#ftps?://[^/[:space:]]*#<server>#g' \
+              -e "s#^get -O [^ ]+ ${local_root}#would upload: #"
+          }
+
+          lftp --norc 2>&1 <<LFTP_SCRIPT | scrub
+          set cmd:fail-exit true
+          set cmd:interactive false
+          set xfer:make-backup false
+          set net:max-retries 3
+          set net:timeout 30
+          set net:reconnect-interval-base 5
+          set ftp:passive-mode true
+          set ftp:ssl-allow true
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ftp:ssl-protect-list true
+          set ssl:verify-certificate yes
+          set ssl:check-hostname yes
+          set ssl:ca-file /etc/ssl/certs/ca-certificates.crt
+          open -B --env-password --user "$FTP_USERNAME" ftp://$FTP_SERVER
+          cd "$FTP_REMOTE_DIR"
+          mirror --reverse $mode_flag --transfer-all --overwrite --no-perms --no-symlinks --exclude '(^|/)api/config\.php$' --exclude '(^|/)\.env(\.[^/]*)?/?$' "$BUILD_DIR" .
+          LFTP_SCRIPT
+
+          if [ "$DRY_RUN" = "false" ]; then
+            echo "Upload finished."
+            echo "- Upload: finished, nothing was deleted on the server" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Dry run finished. Nothing was changed on the server."
+            echo "- Dry run only: nothing was changed on the server" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Check the live site
+        if: ${{ !inputs.dry_run }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=$(curl --silent --show-error --location \
+            --proto '=https' --proto-redir '=https' \
+            --retry 3 --retry-delay 5 --max-time 30 \
+            --output /dev/null --write-out '%{http_code}' "$SITE_URL") || status="failed"
+          if [ "$status" != "200" ]; then
+            echo "::error::$SITE_URL returned $status after the upload, expected 200."
+            exit 1
+          fi
+          echo "$SITE_URL returned 200."
+          echo "- Live check: $SITE_URL returned 200" >> "$GITHUB_STEP_SUMMARY"
